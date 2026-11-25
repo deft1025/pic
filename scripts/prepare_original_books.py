@@ -72,14 +72,20 @@ def remove_typesetting(image, regions):
 def prepare(source_dir, art_only=False, books=None):
     from PIL import Image
     config = json.loads((ROOT / 'config/original_art.json').read_text())
-    evidence = json.loads((SOURCE / 'sources.json').read_text())
+    evidence_path = SOURCE / 'sources.json'
+    if not evidence_path.exists():
+        raise ValueError(f'缺少本机 Book Dash 来源证据：{evidence_path}；来源资料不随 Git 分发，请先补齐并核验。')
+    evidence = json.loads(evidence_path.read_text())
     selected = books or list(PROFILES)
     for book_id in selected:
         if book_id not in evidence or book_id not in config:
             raise ValueError('未找到原画来源或清理配置：' + book_id)
         if not art_only and book_id not in PROFILES:
             raise ValueError('此书的正文与对白直接维护 content/books/' + book_id + '.json；整理图片请使用 --art-only')
-        story = json.loads((SOURCE / (book_id.removeprefix('bd-') + '.json')).read_text())
+        story_path = SOURCE / (book_id.removeprefix('bd-') + '.json')
+        if not story_path.exists():
+            raise ValueError(f'缺少此书的本机原文核验资料：{story_path}；请先补齐并核验，再制作图片。')
+        story = json.loads(story_path.read_text())
         output = ROOT / 'web/assets/books' / book_id
         output.mkdir(parents=True, exist_ok=True)
         asset_hash = hashlib.sha256()

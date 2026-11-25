@@ -130,9 +130,6 @@ class DatabaseMaterialTests(unittest.TestCase):
         boards = json.loads((ROOT/'config/illustrations.json').read_text())
         (self.root/'config').mkdir()
         (self.root/'config/illustrations.json').write_text(json.dumps({book['id']: boards[book['id']]}))
-        source = self.root/'content/sources/bookdash-originals/sources.json'
-        source.parent.mkdir(parents=True)
-        source.write_text('{}')
         store = MemoryDatabase(book)
         with patch.object(materials, 'ROOT', self.root):
             materials.make_art(store, book['id'])
@@ -144,6 +141,19 @@ class DatabaseMaterialTests(unittest.TestCase):
                 self.assertEqual(a.get(key), b.get(key))
         self.assertEqual(len(list((self.root/'web/assets/books'/book['id']).glob('*.svg'))), 13)
         self.assertFalse((self.root/'content/books').exists())
+
+    def test_original_art_without_local_sources_does_not_write_database_or_assets(self):
+        book = copy.deepcopy(self.book)
+        book['id'] = 'bd-little-sock'
+        (self.root/'config').mkdir()
+        (self.root/'config/original_art.json').write_text(json.dumps({book['id']: {}}))
+        store = MemoryDatabase(book)
+        with patch.object(materials, 'ROOT', self.root):
+            with self.assertRaisesRegex(ValueError, '缺少此书的本机 Book Dash 来源证据'):
+                materials.make_art(store, book['id'])
+        self.assertEqual(store.saved, 0)
+        self.assertEqual(store.book, book)
+        self.assertFalse((self.root/'web').exists())
 
 
 if __name__ == '__main__':

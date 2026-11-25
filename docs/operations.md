@@ -19,6 +19,8 @@ Codex将内容在内存中生成，通过标准输入传给 `go run ./cmd/materi
 
 先补齐逐本来源证据和原图，再执行指定书制作；缺少来源配置时先重新核验准备，不假定历史文件仍在。StoryBloom制作要求在 `content/sources/storybloom/sources.json` 登记来源和逐页哈希，经 `scripts/storybloom_art.py` 核验后原样保留WebP。书目、图像描述与角色对白只维护MySQL。陌生ID不能靠 `art` 自动获得完整插画。
 
+`content/sources/bookdash-originals/` 仅在本机保留，整个目录由 Git 忽略，不随代码提交或部署。已有文件不删除；新检出的工作区制作这些原画书前，须先补齐并核验对应来源证据、原文和原图。缺失资料时制图明确报错，不改用其他插画；不依赖它的制作流程正常运行。来源核验测试在缺少对应本机资料时明确跳过，不等于完成内容核验；网站日常运行仍只查 MySQL。
+
 ```sh
 python3 scripts/materials.py art --book 书ID
 python3 scripts/materials.py audio --book 书ID

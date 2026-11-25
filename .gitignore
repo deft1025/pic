@@ -56,11 +56,14 @@ htmlcov/
 /mysql-data/
 
 # 独立上传的绘本物料、试听、上传副本及压缩包
-# 保留 content/sources、自动生成的测试夹具和 web/assets/hero.svg
+# 保留自动生成的测试夹具和 web/assets/hero.svg
 /web/assets/books/
 /web/assets/audio-previews/
 /upload-*/
 *.tar.gz
+
+# Book Dash 原文、来源证据与原图仅本机保留
+/content/sources/bookdash-originals/
 
 # 本地校对总览图；docs 中的需求、建表 SQL 和说明文档继续提交
 /docs/materials-review/

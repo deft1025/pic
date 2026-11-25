@@ -101,12 +101,17 @@ def package(store, book_id, root=None):
 def make_art(store, book_id, source_dir=None):
     snapshot = store.read(book_id)
     book = snapshot['book']
-    evidence = json.loads((ROOT/'content/sources/bookdash-originals/sources.json').read_text())
+    evidence_path = ROOT/'content/sources/bookdash-originals/sources.json'
+    evidence = json.loads(evidence_path.read_text()) if evidence_path.exists() else {}
+    original_config_path = ROOT/'config/original_art.json'
+    original_config = json.loads(original_config_path.read_text()) if original_config_path.exists() else {}
     storybloom_path = ROOT/'content/sources/storybloom/sources.json'
     storybloom = json.loads(storybloom_path.read_text()) if storybloom_path.exists() else {}
     if book_id in storybloom:
         book = module('storybloom_art').prepare(book, source_dir)
-    elif book_id in evidence:
+    elif book_id in evidence or book_id in original_config:
+        if book_id not in evidence:
+            raise ValueError(f'缺少此书的本机 Book Dash 来源证据：{evidence_path}；请先补齐并核验来源资料，再制作图片。')
         if not source_dir:
             source_dir = ROOT/'docs/materials-review'/('original-sources-' + evidence[book_id]['downloaded_on'].replace('-', ''))
         module('prepare_original_books').prepare(Path(source_dir), art_only=True, books=[book_id])

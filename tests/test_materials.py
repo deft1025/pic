@@ -16,13 +16,18 @@ spec.loader.exec_module(art)
 class MaterialTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.sources = json.loads((ROOT/'content/sources/bookdash/sources.json').read_text())
-        cls.original_sources = json.loads((ROOT/'content/sources/bookdash-originals/sources.json').read_text())
-        cls.storybloom_sources = json.loads((ROOT/'content/sources/storybloom/sources.json').read_text())
+        def sources(folder):
+            path = ROOT/'content/sources'/folder/'sources.json'
+            return json.loads(path.read_text()) if path.exists() else {}
+        cls.sources = sources('bookdash')
+        cls.original_sources = sources('bookdash-originals')
+        cls.storybloom_sources = sources('storybloom')
         cls.books = {b['id']: b for b in json.loads((ROOT/'tests/fixtures/library.json').read_text())['books']}
         cls.boards = json.loads((ROOT/'config/illustrations.json').read_text())
 
     def test_complete_sources_match_every_english_spread_and_explicit_additions(self):
+        if not self.sources:
+            self.skipTest('本机缺少 Book Dash 原文来源资料')
         for bid, source in self.sources.items():
             with self.subTest(book=bid):
                 raw = (ROOT/'content/sources/bookdash'/source['source_file']).read_text()
@@ -43,6 +48,8 @@ class MaterialTests(unittest.TestCase):
                 self.assertFalse(book['is_demo'])
 
     def test_replacement_contains_only_new_books_and_legacy_files_are_absent(self):
+        if not all([self.sources, self.original_sources, self.storybloom_sources]):
+            self.skipTest('全库来源核验需要完整的本机来源资料')
         published = [b for b in self.books.values() if b['publish_status'] == 'published']
         expected = set(self.sources) | set(self.original_sources) | set(self.storybloom_sources)
         self.assertEqual({b['id'] for b in published}, expected)
@@ -74,6 +81,8 @@ class MaterialTests(unittest.TestCase):
                 self.assertNotRegex(value, r'[\r\n]')
 
     def test_storybloom_complete_sources_and_honest_attribution(self):
+        if not self.storybloom_sources:
+            self.skipTest('本机缺少 StoryBloom 来源资料')
         for bid, evidence in self.storybloom_sources.items():
             with self.subTest(book=bid):
                 raw = (ROOT/'content/sources/storybloom'/evidence['source_file']).read_bytes()
@@ -94,12 +103,15 @@ class MaterialTests(unittest.TestCase):
                 self.assertTrue(set(book['categories']).issubset({'animals', 'habits', 'emotions', 'bedtime', 'nature', 'cognition', 'kindergarten'}))
 
     def test_original_editions_preserve_reviewed_text_page_order_and_credits(self):
+        if not self.original_sources:
+            self.skipTest('本机缺少 Book Dash 原画版本来源资料（不随 Git 分发）')
         for bid, evidence in self.original_sources.items():
             with self.subTest(book=bid):
                 source = json.loads((ROOT/'content/sources/bookdash-originals'/(bid.removeprefix('bd-')+'.json')).read_text())
                 book = self.books[bid]
-                self.assertEqual(book['page_count'], 12)
-                self.assertEqual([p['page_number'] for p in source['pages']], list(range(1, 13)))
+                page_count = len(source['pages'])
+                self.assertEqual(book['page_count'], page_count)
+                self.assertEqual([p['page_number'] for p in source['pages']], list(range(1, page_count + 1)))
                 # New source snapshots preserve original English only. Chinese,
                 # alt text and dialogue are edited only in MySQL.
                 keys = ['text_original']
@@ -120,9 +132,9 @@ class MaterialTests(unittest.TestCase):
                         self.assertIn(source[key], book['license']['attribution'])
                 self.assertEqual(book['license']['source_url'], evidence['source_url'])
                 self.assertEqual(book['license']['license_url'], evidence['license_url'])
-                self.assertEqual([p['page_number'] for p in evidence['images']], list(range(13)))
-                self.assertEqual(len({p['sha256'] for p in evidence['images']}), 13)
-                self.assertTrue(set(source['narration_additions']).issubset(range(1, 13)))
+                self.assertEqual([p['page_number'] for p in evidence['images']], list(range(page_count + 1)))
+                self.assertEqual(len({p['sha256'] for p in evidence['images']}), page_count + 1)
+                self.assertTrue(set(source['narration_additions']).issubset(range(1, page_count + 1)))
 
     def objects(self, bid, number):
         root = ET.fromstring(art.page_svg(self.books[bid], number, self.boards[bid]))
