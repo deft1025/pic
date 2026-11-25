@@ -1,1 +1,31 @@
-<view class="page tab-page"><view class="hero"><view class="eyebrow">LITTLE PICTURE BOOK LIBRARY</view><view class="title">小小绘本馆</view><view class="subtitle">每天一个小故事，陪孩子慢慢长大。</view><view class="actions"><button class="primary" bindtap="library">发现双语绘本</button></view></view><view wx:if="{{error}}" class="error">{{error}}<button bindtap="load">重新加载</button></view><view wx:if="{{loading}}" class="empty">正在寻找好故事…</view><view wx:if="{{featured.length}}" class="section">今天读什么</view><view class="grid"><book-card wx:for="{{featured}}" wx:key="id" book="{{item}}"/></view><view wx:if="{{recent.length}}" class="section">还有这些新朋友</view><view class="grid"><book-card wx:for="{{recent}}" wx:key="id" book="{{item}}"/></view></view>
+<view class="page tab-page">
+ <view class="hero">
+  <view class="eyebrow">LITTLE PICTURE BOOK LIBRARY</view>
+  <view class="hero-heading">
+   <view class="title">小小绘本馆</view>
+   <button class="share-button" bindtap="openShare" aria-label="分享小小绘本馆" aria-haspopup="dialog">
+    <view class="wechat-icon" aria-hidden="true"><view class="chat-back"><text class="chat-eye"></text><text class="chat-eye"></text></view><view class="chat-front"><text class="chat-eye"></text><text class="chat-eye"></text></view></view>
+    <text>分享</text>
+   </button>
+  </view>
+  <view class="subtitle">每天一个小故事，陪孩子慢慢长大。</view>
+  <view class="actions"><button class="primary" bindtap="library">发现双语绘本</button></view>
+ </view>
+ <view wx:if="{{error}}" class="error">{{error}}<button bindtap="load">重新加载</button></view>
+ <view wx:if="{{loading}}" class="empty">正在寻找好故事…</view>
+ <view wx:if="{{featured.length}}" class="section">今天读什么</view>
+ <view class="grid"><book-card wx:for="{{featured}}" wx:key="id" book="{{item}}"/></view>
+ <view wx:if="{{recent.length}}" class="section">还有这些新朋友</view>
+ <view class="grid"><book-card wx:for="{{recent}}" wx:key="id" book="{{item}}"/></view>
+</view>
+<view wx:if="{{shareOpen}}" class="share-backdrop" bindtap="closeShare">
+ <view class="share-sheet" catchtap="keepShare" role="dialog" aria-label="分享小小绘本馆" aria-modal="true">
+  <view class="share-heading">把好故事分享出去</view>
+  <view class="share-options">
+   <button class="share-option" open-type="share"><view class="share-option-icon friend-icon" aria-hidden="true"><view class="wechat-icon"><view class="chat-back"><text class="chat-eye"></text><text class="chat-eye"></text></view><view class="chat-front"><text class="chat-eye"></text><text class="chat-eye"></text></view></view></view><text>微信好友</text></button>
+   <button class="share-option" bindtap="shareTimeline"><view class="share-option-icon timeline-icon" aria-hidden="true"><view class="timeline-mark"></view></view><text>朋友圈</text></button>
+  </view>
+  <view class="share-note">朋友圈分享请使用微信右上角「···」菜单</view>
+  <button class="share-cancel" bindtap="closeShare">取消</button>
+ </view>
+</view>

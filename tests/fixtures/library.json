@@ -7730,6 +7730,574 @@
       ]
     },
     {
+      "id": "bd-little-sock",
+      "title_zh": "小袜子和小小伙伴",
+      "title_original": "Little Sock and the Tiny Creatures",
+      "author": "Jon Keevy",
+      "illustrator": "Lili Probart",
+      "description_zh": "小袜子掉出了洗衣篮，得自己找回家。机器人、老鼠和蜘蛛虽然不知道路，却都愿意帮一点忙。重复的问路句和温柔的小意外，适合亲子一起预测、复述；书末保留由大人协助的袜子手工。",
+      "reading_value": "跟着小袜子练习开口问路与求助",
+      "age_ranges": [
+        "3-4"
+      ],
+      "categories": [
+        "kindergarten",
+        "emotions"
+      ],
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "cover": "/assets/books/bd-little-sock/cover.jpg",
+      "page_count": 12,
+      "reading_minutes": 4,
+      "featured_order": 0,
+      "published_at": "2026-11-24T03:37:47Z",
+      "publish_status": "published",
+      "content_version": "materials-661378fba3c99b29a371a6c3035969a1fa3a73233839074533f43b7714c6dc42",
+      "is_demo": false,
+      "license": {
+        "type": "CC BY 4.0 · 原画整理与双语翻译版",
+        "source_url": "https://bookdash.org/books/little-sock-and-the-tiny-creatures/",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "原作《Little Sock and the Tiny Creatures》由Book Dash发布，作者Jon Keevy，插画Lili Probart，设计Chani Coetzee。许可为CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。本版由小小绘本馆AI辅助中文翻译，原插画清理了英文排版，双语文字与角色气泡在阅读器呈现，封面保留原文书名。未重绘原画；不表示原作者或Book Dash为本产品背书。保留原作11个故事跨页和第12页亲子手工；针线操作由大人完成。",
+        "review_status": "pending",
+        "commercial_use": true,
+        "self_hosting": true,
+        "translation_allowed": true,
+        "audio_derivative_allowed": true
+      },
+      "voices": {
+        "en": {
+          "provider": "edge-tts",
+          "voice_id": "en-US-JennyNeural",
+          "generated_at": "2026-11-24T06:56:32.901Z",
+          "review_status": "pending"
+        },
+        "zh": {
+          "provider": "edge-tts",
+          "voice_id": "zh-CN-XiaoxiaoNeural",
+          "generated_at": "2026-11-24T06:55:54.697Z",
+          "review_status": "pending"
+        }
+      },
+      "pages": [
+        {
+          "page_number": 1,
+          "image": "/assets/books/bd-little-sock/page-001.jpg",
+          "image_alt": "几只彩色袜子挤在蓝色格子的洗衣篮里，小袜子探出头来。",
+          "text_zh": "今天是袜子一家洗衣服的日子。",
+          "text_original": "It’s wash day for the Socks.",
+          "audio_zh": "/assets/books/bd-little-sock/audio/zh/52be174b263fae4f/page-001.mp3",
+          "audio_original": "/assets/books/bd-little-sock/audio/en/108f1d56ce9ba135/page-001.mp3"
+        },
+        {
+          "page_number": 2,
+          "image": "/assets/books/bd-little-sock/page-002.jpg",
+          "image_alt": "蓝绿色条纹的小袜子从篮子边掉下来，又站在地上，抬头想着远处的伙伴。",
+          "text_zh": "哎呀，不好啦！小袜子掉出来了！\n“我得回家去。”小袜子说。",
+          "text_original": "OH NO! Little Sock falls out! “I have to get home,” says Little Sock.",
+          "audio_zh": "/assets/books/bd-little-sock/audio/zh/52be174b263fae4f/page-002.mp3",
+          "audio_original": "/assets/books/bd-little-sock/audio/en/108f1d56ce9ba135/page-002.mp3",
+          "dialogue": {
+            "aspect_ratio": [
+              2,
+              1
+            ],
+            "length": {
+              "en": 69,
+              "zh": 29
+            },
+            "text_sha256": {
+              "en": "b1ad3b48c4b09b61bfc6d60a5f44666cc8869d34581cd730b813b8a3117b4d6e",
+              "zh": "c4b7837d511675bf14b8dd66039024b7ee715dd6de3739be4d1e1342b86e0367"
+            },
+            "parts": [
+              {
+                "start": {
+                  "en": 30,
+                  "zh": 16
+                },
+                "end": {
+                  "en": 51,
+                  "zh": 24
+                },
+                "speaker": {
+                  "en": "Little Sock",
+                  "zh": "小袜子"
+                },
+                "x": 51,
+                "y": 33,
+                "width": 31,
+                "target": [
+                  90,
+                  60
+                ]
+              }
+            ],
+            "text_regions": [
+              [
+                51,
+                33,
+                31,
+                38
+              ]
+            ]
+          }
+        },
+        {
+          "page_number": 3,
+          "image": "/assets/books/bd-little-sock/page-003.jpg",
+          "image_alt": "小袜子站在积木和机器人面前，仰着头向它们问路。",
+          "text_zh": "“你知道回家的路吗？”小袜子问。",
+          "text_original": "“Do you know the way home?” asks Little Sock.",
+          "audio_zh": "/assets/books/bd-little-sock/audio/zh/52be174b263fae4f/page-003.mp3",
+          "audio_original": "/assets/books/bd-little-sock/audio/en/108f1d56ce9ba135/page-003.mp3",
+          "dialogue": {
+            "aspect_ratio": [
+              1.998730964467005,
+              1
+            ],
+            "length": {
+              "en": 45,
+              "zh": 16
+            },
+            "text_sha256": {
+              "en": "6ad6e686448be9dd6a4bde822e8d47f550244a00fff01c59875aa2c7bc84eff1",
+              "zh": "43fe1f9b932855c174a780b2949a34ad241501693aac73bcfa08f8df301d9647"
+            },
+            "parts": [
+              {
+                "start": {
+                  "en": 0,
+                  "zh": 0
+                },
+                "end": {
+                  "en": 27,
+                  "zh": 11
+                },
+                "speaker": {
+                  "en": "Little Sock",
+                  "zh": "小袜子"
+                },
+                "x": 5,
+                "y": 12,
+                "width": 34,
+                "target": [
+                  25,
+                  68
+                ]
+              }
+            ],
+            "text_regions": [
+              [
+                5,
+                12,
+                34,
+                36
+              ]
+            ]
+          }
+        },
+        {
+          "page_number": 4,
+          "image": "/assets/books/bd-little-sock/page-004.jpg",
+          "image_alt": "机器人递出一块小饼干，小袜子坐进粉红色玩具车，车上装着小物件。",
+          "text_zh": "“不知道，不过，带上这个吧。”机器人说。",
+          "text_original": "“No, but take this,” says the Robot.",
+          "audio_zh": "/assets/books/bd-little-sock/audio/zh/52be174b263fae4f/page-004.mp3",
+          "audio_original": "/assets/books/bd-little-sock/audio/en/108f1d56ce9ba135/page-004.mp3",
+          "dialogue": {
+            "aspect_ratio": [
+              1.998730964467005,
+              1
+            ],
+            "length": {
+              "en": 36,
+              "zh": 20
+            },
+            "text_sha256": {
+              "en": "15c9dfc03315e915dbd9f068d5f7d38a722082039759d1cbf2d75638308c771c",
+              "zh": "0ac2a6a9460042af60e973daf71121e396a695036beef106524b5b3a6656a8ea"
+            },
+            "parts": [
+              {
+                "start": {
+                  "en": 0,
+                  "zh": 0
+                },
+                "end": {
+                  "en": 20,
+                  "zh": 15
+                },
+                "speaker": {
+                  "en": "Robot",
+                  "zh": "机器人"
+                },
+                "x": 33,
+                "y": 9,
+                "width": 40,
+                "target": [
+                  12,
+                  56
+                ]
+              }
+            ],
+            "text_regions": [
+              [
+                33,
+                9,
+                40,
+                37
+              ]
+            ]
+          }
+        },
+        {
+          "page_number": 5,
+          "image": "/assets/books/bd-little-sock/page-005.jpg",
+          "image_alt": "小袜子弯下身，向站在右边、手拿纸牌的小老鼠问路。",
+          "text_zh": "“你知道回家的路吗？”小袜子问。",
+          "text_original": "“Do you know the way home?” asks Little Sock.",
+          "audio_zh": "/assets/books/bd-little-sock/audio/zh/52be174b263fae4f/page-005.mp3",
+          "audio_original": "/assets/books/bd-little-sock/audio/en/108f1d56ce9ba135/page-005.mp3",
+          "dialogue": {
+            "aspect_ratio": [
+              1.998730964467005,
+              1
+            ],
+            "length": {
+              "en": 45,
+              "zh": 16
+            },
+            "text_sha256": {
+              "en": "6ad6e686448be9dd6a4bde822e8d47f550244a00fff01c59875aa2c7bc84eff1",
+              "zh": "43fe1f9b932855c174a780b2949a34ad241501693aac73bcfa08f8df301d9647"
+            },
+            "parts": [
+              {
+                "start": {
+                  "en": 0,
+                  "zh": 0
+                },
+                "end": {
+                  "en": 27,
+                  "zh": 11
+                },
+                "speaker": {
+                  "en": "Little Sock",
+                  "zh": "小袜子"
+                },
+                "x": 5,
+                "y": 8,
+                "width": 44,
+                "target": [
+                  32,
+                  60
+                ]
+              }
+            ],
+            "text_regions": [
+              [
+                5,
+                8,
+                44,
+                34
+              ]
+            ]
+          }
+        },
+        {
+          "page_number": 6,
+          "image": "/assets/books/bd-little-sock/page-006.jpg",
+          "image_alt": "老鼠把一块黄色的奶酪递给小袜子，小袜子伸着身体接过去。",
+          "text_zh": "“不知道，不过，带上这个吧。”老鼠说。",
+          "text_original": "“No, but take this,” says the Mouse.",
+          "audio_zh": "/assets/books/bd-little-sock/audio/zh/52be174b263fae4f/page-006.mp3",
+          "audio_original": "/assets/books/bd-little-sock/audio/en/108f1d56ce9ba135/page-006.mp3",
+          "dialogue": {
+            "aspect_ratio": [
+              1.998730964467005,
+              1
+            ],
+            "length": {
+              "en": 36,
+              "zh": 19
+            },
+            "text_sha256": {
+              "en": "dd0d979da8152dbbba493862abf63e385f405ae6b0b25751d6ea1446602ae052",
+              "zh": "fc73aee1f6ae451daf3099810e0dc92f424211ff5316837bbe0ce89d53c03725"
+            },
+            "parts": [
+              {
+                "start": {
+                  "en": 0,
+                  "zh": 0
+                },
+                "end": {
+                  "en": 20,
+                  "zh": 15
+                },
+                "speaker": {
+                  "en": "Mouse",
+                  "zh": "老鼠"
+                },
+                "x": 40,
+                "y": 8,
+                "width": 43,
+                "target": [
+                  83,
+                  52
+                ]
+              }
+            ],
+            "text_regions": [
+              [
+                40,
+                8,
+                43,
+                34
+              ]
+            ]
+          }
+        },
+        {
+          "page_number": 7,
+          "image": "/assets/books/bd-little-sock/page-007.jpg",
+          "image_alt": "小袜子抬头向蜘蛛问路，蜘蛛挂在缀满纽扣的蓝色蛛网上。",
+          "text_zh": "“你知道回家的路吗？”小袜子问。",
+          "text_original": "“Do you know the way home?” asks Little Sock.",
+          "audio_zh": "/assets/books/bd-little-sock/audio/zh/52be174b263fae4f/page-007.mp3",
+          "audio_original": "/assets/books/bd-little-sock/audio/en/108f1d56ce9ba135/page-007.mp3",
+          "dialogue": {
+            "aspect_ratio": [
+              1.9990999099909992,
+              1
+            ],
+            "length": {
+              "en": 45,
+              "zh": 16
+            },
+            "text_sha256": {
+              "en": "6ad6e686448be9dd6a4bde822e8d47f550244a00fff01c59875aa2c7bc84eff1",
+              "zh": "43fe1f9b932855c174a780b2949a34ad241501693aac73bcfa08f8df301d9647"
+            },
+            "parts": [
+              {
+                "start": {
+                  "en": 0,
+                  "zh": 0
+                },
+                "end": {
+                  "en": 27,
+                  "zh": 11
+                },
+                "speaker": {
+                  "en": "Little Sock",
+                  "zh": "小袜子"
+                },
+                "x": 52,
+                "y": 8,
+                "width": 39,
+                "target": [
+                  71,
+                  53
+                ]
+              }
+            ],
+            "text_regions": [
+              [
+                52,
+                8,
+                39,
+                31
+              ]
+            ]
+          }
+        },
+        {
+          "page_number": 8,
+          "image": "/assets/books/bd-little-sock/page-008.jpg",
+          "image_alt": "蜘蛛在蛛网下面望着滚远的蓝色玻璃弹珠，小袜子从右边探出头来。",
+          "text_zh": "“不知道，不过，带上……哎呀！”",
+          "text_original": "\"No, but take... OOPS!!!”",
+          "audio_zh": "/assets/books/bd-little-sock/audio/zh/52be174b263fae4f/page-008.mp3",
+          "audio_original": "/assets/books/bd-little-sock/audio/en/108f1d56ce9ba135/page-008.mp3",
+          "dialogue": {
+            "aspect_ratio": [
+              1.998730964467005,
+              1
+            ],
+            "length": {
+              "en": 25,
+              "zh": 16
+            },
+            "text_sha256": {
+              "en": "89637c03aeb7107d707431fb2f63338a9d5234a96046fd98fd76ba8b15dd0f23",
+              "zh": "eeee1d546bf6f0ef7716671212b0ea042a64258b39c529c186a0db9966310687"
+            },
+            "parts": [
+              {
+                "start": {
+                  "en": 0,
+                  "zh": 0
+                },
+                "end": {
+                  "en": 25,
+                  "zh": 16
+                },
+                "speaker": {
+                  "en": "Spider",
+                  "zh": "蜘蛛"
+                },
+                "x": 28,
+                "y": 22,
+                "width": 51,
+                "target": [
+                  22,
+                  59
+                ]
+              }
+            ],
+            "text_regions": [
+              [
+                28,
+                22,
+                51,
+                30
+              ]
+            ]
+          }
+        },
+        {
+          "page_number": 9,
+          "image": "/assets/books/bd-little-sock/page-009.jpg",
+          "image_alt": "蓝色玻璃弹珠沿着地面向前滚，小袜子在后面看着它。",
+          "text_zh": "“说不定，这颗弹珠知道回家的路呢。”小袜子说。",
+          "text_original": "“Maybe the marble knows the way home,” says Little Sock.",
+          "audio_zh": "/assets/books/bd-little-sock/audio/zh/52be174b263fae4f/page-009.mp3",
+          "audio_original": "/assets/books/bd-little-sock/audio/en/108f1d56ce9ba135/page-009.mp3",
+          "dialogue": {
+            "aspect_ratio": [
+              1.9986648865153536,
+              1
+            ],
+            "length": {
+              "en": 56,
+              "zh": 23
+            },
+            "text_sha256": {
+              "en": "b575ffbf06d2433d6849a128b659a7e362dc7848174da956fa8f012388ca25cf",
+              "zh": "37fb63b186e8682c1497128bfd3cb84293106e3debfaaf710bfdd5a3e507dca9"
+            },
+            "parts": [
+              {
+                "start": {
+                  "en": 0,
+                  "zh": 0
+                },
+                "end": {
+                  "en": 38,
+                  "zh": 18
+                },
+                "speaker": {
+                  "en": "Little Sock",
+                  "zh": "小袜子"
+                },
+                "x": 6,
+                "y": 8,
+                "width": 63,
+                "target": [
+                  15,
+                  48
+                ]
+              }
+            ],
+            "text_regions": [
+              [
+                6,
+                8,
+                63,
+                34
+              ]
+            ]
+          }
+        },
+        {
+          "page_number": 10,
+          "image": "/assets/books/bd-little-sock/page-010.jpg",
+          "image_alt": "蓝色玻璃弹珠停在粉红色抽屉柜旁，小袜子站在左边，仰头看见了家。",
+          "text_zh": "“它真的知道！”小袜子说。",
+          "text_original": "“It does!” says Little Sock.",
+          "audio_zh": "/assets/books/bd-little-sock/audio/zh/52be174b263fae4f/page-010.mp3",
+          "audio_original": "/assets/books/bd-little-sock/audio/en/108f1d56ce9ba135/page-010.mp3",
+          "dialogue": {
+            "aspect_ratio": [
+              1.998730964467005,
+              1
+            ],
+            "length": {
+              "en": 28,
+              "zh": 13
+            },
+            "text_sha256": {
+              "en": "7b41865208d08928efa82e7a31347ed1006e4ef7bc9fb130f5d15b7198d4e883",
+              "zh": "a7442f95ae5d503ce78f2c0cf7c4d913f5c77b76b78780549effdf6a5daf89cc"
+            },
+            "parts": [
+              {
+                "start": {
+                  "en": 0,
+                  "zh": 0
+                },
+                "end": {
+                  "en": 10,
+                  "zh": 8
+                },
+                "speaker": {
+                  "en": "Little Sock",
+                  "zh": "小袜子"
+                },
+                "x": 8,
+                "y": 8,
+                "width": 55,
+                "target": [
+                  24,
+                  65
+                ]
+              }
+            ],
+            "text_regions": [
+              [
+                8,
+                8,
+                55,
+                33
+              ]
+            ]
+          }
+        },
+        {
+          "page_number": 11,
+          "image": "/assets/books/bd-little-sock/page-011.jpg",
+          "image_alt": "小袜子和紫色、红色、黄色等伙伴一起待在打开的蓝色抽屉里。",
+          "text_zh": "小袜子开心极了。",
+          "text_original": "Little Sock is happy.",
+          "audio_zh": "/assets/books/bd-little-sock/audio/zh/52be174b263fae4f/page-011.mp3",
+          "audio_original": "/assets/books/bd-little-sock/audio/en/108f1d56ce9ba135/page-011.mp3"
+        },
+        {
+          "page_number": 12,
+          "image": "/assets/books/bd-little-sock/page-012.jpg",
+          "image_alt": "亲子手工页上画着一只细长袜子和两颗纽扣，分别放在虚线圆圈里。",
+          "text_zh": "做一只自己的小袜子\n每只袜子都有不同的个性，选一只你最喜欢的吧。\n你需要：一只袜子、两颗纽扣、针和线，还有一位大人来帮忙。\n做法：请大人把纽扣缝到袜子上。",
+          "text_original": "Different socks have different personalities, so pick your favourite. MAKE YOUR OWN LITTLE SOCK YOU WILL NEED: • a sock • two buttons • a needle and thread • a grown-up to help INSTRUCTIONS Ask your grown-up to sew the buttons onto the sock.",
+          "audio_zh": "/assets/books/bd-little-sock/audio/zh/52be174b263fae4f/page-012.mp3",
+          "audio_original": "/assets/books/bd-little-sock/audio/en/108f1d56ce9ba135/page-012.mp3"
+        }
+      ]
+    },
+    {
       "id": "bd-malis-friend",
       "title_zh": "马里的新朋友",
       "title_original": "Mali’s Friend",
@@ -9701,6 +10269,502 @@
       ]
     },
     {
+      "id": "bd-sizwes-smile",
+      "title_zh": "西兹韦的微笑",
+      "title_original": "Sizwe’s Smile",
+      "author": "Vianne Venter",
+      "illustrator": "Genevieve Terblanche",
+      "description_zh": "雨下个不停，西兹韦的笑容却跳过花园，走过街道，传到了好多人的脸上。等他自己不开心时，大家的笑容又来陪伴他。温柔的水彩和完整的传递情节，适合一起找线索、复述，也聊聊每个人都有不同的心情。",
+      "reading_value": "追踪一个笑容，聊聊善意怎样传递",
+      "age_ranges": [
+        "5-6"
+      ],
+      "categories": [
+        "kindergarten",
+        "emotions"
+      ],
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "cover": "/assets/books/bd-sizwes-smile/cover.jpg",
+      "page_count": 12,
+      "reading_minutes": 9,
+      "featured_order": 0,
+      "published_at": "2026-11-24T03:37:47Z",
+      "publish_status": "published",
+      "content_version": "materials-77d50bc3d9d114a1d0a091cf872f067d23386293daa576f700a929b451806e6a",
+      "is_demo": false,
+      "license": {
+        "type": "CC BY 4.0 · 原画整理与双语翻译版",
+        "source_url": "https://bookdash.org/books/sizwes-smile/",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "原作《Sizwe’s Smile》由Book Dash发布，作者Vianne Venter，插画Genevieve Terblanche，设计Lauren Rycroft。许可为CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。本版由小小绘本馆AI辅助中文翻译，原插画清理了英文排版，双语文字与角色气泡在阅读器呈现，封面保留原文书名。未重绘原画；不表示原作者或Book Dash为本产品背书。英文第9页按2018印刷版保留Mrs Makau，第10页修正旧网页转录的单词粘连。",
+        "review_status": "pending",
+        "commercial_use": true,
+        "self_hosting": true,
+        "translation_allowed": true,
+        "audio_derivative_allowed": true
+      },
+      "voices": {
+        "en": {
+          "provider": "edge-tts",
+          "voice_id": "en-US-JennyNeural",
+          "generated_at": "2026-11-24T06:56:55.584Z",
+          "review_status": "pending"
+        },
+        "zh": {
+          "provider": "edge-tts",
+          "voice_id": "zh-CN-XiaoxiaoNeural",
+          "generated_at": "2026-11-24T06:56:09.868Z",
+          "review_status": "pending"
+        }
+      },
+      "pages": [
+        {
+          "page_number": 1,
+          "image": "/assets/books/bd-sizwes-smile/page-001.jpg",
+          "image_alt": "西兹韦坐在床边，光着脚，笑眯眯地看向前方，床上搭着浅绿色被子。",
+          "text_zh": "雨已经下了好几天，大家的心情都有点糟。只有西兹韦不一样，他每天早上醒来，脸上都挂着笑容。\n“哟！西兹韦！你的笑容有魔法呀！”奶奶说，“这是送给我的吗？”\n西兹韦赶紧用手捂住嘴巴，小声说：“可这是我的笑容呀，奶奶。”",
+          "text_original": "It had been raining for days, and everyone was grumpy. Everyone except Sizwe, who woke up with a smile every morning. “Yoh! Sizwe! That smile is magic!” said Gogo. “Is it for me?” Sizwe clapped his hand over his mouth. “But it’s MY smile, Gogo,” he whispered.",
+          "audio_zh": "/assets/books/bd-sizwes-smile/audio/zh/92587d19aa9dfb27/page-001.mp3",
+          "audio_original": "/assets/books/bd-sizwes-smile/audio/en/a3cd38bfa3d84a69/page-001.mp3",
+          "dialogue": {
+            "aspect_ratio": [
+              2.000907441016334,
+              1
+            ],
+            "length": {
+              "en": 259,
+              "zh": 107
+            },
+            "text_sha256": {
+              "en": "0a0ee1569451b7923bc2225bae2041efa17dbaafc3f04eb4c8ef7ef443835fb1",
+              "zh": "b532fb5d87241498ac12eb8e958a954e6c2a18831ed79bc9984d43f90a8b271f"
+            },
+            "parts": [
+              {
+                "start": {
+                  "en": 219,
+                  "zh": 93
+                },
+                "end": {
+                  "en": 245,
+                  "zh": 107
+                },
+                "speaker": {
+                  "en": "Sizwe",
+                  "zh": "西兹韦"
+                },
+                "x": 25,
+                "y": 6,
+                "width": 36,
+                "target": [
+                  71,
+                  32
+                ]
+              }
+            ],
+            "text_regions": [
+              [
+                25,
+                6,
+                36,
+                57
+              ]
+            ]
+          }
+        },
+        {
+          "page_number": 2,
+          "image": "/assets/books/bd-sizwes-smile/page-002.jpg",
+          "image_alt": "妈妈把西兹韦抱在怀里，两个人一起看着长长的镜子，镜子里映着他们的笑脸。",
+          "text_zh": "妈妈笑了：“西兹韦，笑容是送给别人以后，自己也不会少的东西。你看！”\n她把西兹韦抱到镜子前。他的笑容还在，和刚才一样灿烂。",
+          "text_original": "His mother laughed. “Sizwe! A smile is something you can give away without losing it. Look!” She lifted him up to the mirror. There was his smile, just as bright as before.",
+          "audio_zh": "/assets/books/bd-sizwes-smile/audio/zh/92587d19aa9dfb27/page-002.mp3",
+          "audio_original": "/assets/books/bd-sizwes-smile/audio/en/a3cd38bfa3d84a69/page-002.mp3",
+          "dialogue": {
+            "aspect_ratio": [
+              2.000907441016334,
+              1
+            ],
+            "length": {
+              "en": 172,
+              "zh": 61
+            },
+            "text_sha256": {
+              "en": "2bf4dea664ad4eedd2fca0641f80fad6358e7857c495bacc0e75ec92bec598ae",
+              "zh": "c43f59c050510b12b200ee598876da1b16a7bdc50f891b7962eea39d30d765fa"
+            },
+            "parts": [
+              {
+                "start": {
+                  "en": 20,
+                  "zh": 5
+                },
+                "end": {
+                  "en": 92,
+                  "zh": 34
+                },
+                "speaker": {
+                  "en": "Mama",
+                  "zh": "妈妈"
+                },
+                "x": 24,
+                "y": 6,
+                "width": 40,
+                "target": [
+                  75,
+                  25
+                ]
+              }
+            ],
+            "text_regions": [
+              [
+                24,
+                6,
+                40,
+                69
+              ]
+            ]
+          }
+        },
+        {
+          "page_number": 3,
+          "image": "/assets/books/bd-sizwes-smile/page-003.jpg",
+          "image_alt": "扎内莱戴着紫色帽子趴在窗边，旁边的小狗也探出头来，两张脸都朝着窗外。",
+          "text_zh": "该出门了。妈妈给西兹韦扣好雨衣的纽扣，两个人冒着雨，朝图书馆走去。\n街边的窗户后，西兹韦最好的朋友扎内莱正闷闷不乐地望着雨。\n西兹韦觉得，自己的笑容一点点、又一点点地往上爬。还没等他反应过来，笑容已经跳了出去，飞过花园，落到了扎内莱脸上。",
+          "text_original": "It was time to go out. Mama buttoned up Sizwe’s raincoat, and off they went, through the rain, to the library. Down the street, Sizwe’s best friend Zanele stood at the window of her house, looking sadly at the rain. Sizwe felt his smile creeping, creeping up. Before he knew it, his smile LEAPT out, and flew across the garden to Zanele.",
+          "audio_zh": "/assets/books/bd-sizwes-smile/audio/zh/92587d19aa9dfb27/page-003.mp3",
+          "audio_original": "/assets/books/bd-sizwes-smile/audio/en/a3cd38bfa3d84a69/page-003.mp3"
+        },
+        {
+          "page_number": 4,
+          "image": "/assets/books/bd-sizwes-smile/page-004.jpg",
+          "image_alt": "扎内莱站在门口，举着刚收到的信，朝戴黄色帽子的邮递员微笑。",
+          "text_zh": "扎内莱紧紧留住这个笑容。它太珍贵了，可不能让它溜走。\n西兹韦继续往图书馆走。这时，扎内莱家的门铃响了。是邮递员，送来了她最喜欢的表亲写来的信。\n扎内莱太开心了，笑容一下子跳起来，亮亮地送给了邮递员。\n“谢谢您，邮递员先生！”她说。",
+          "text_original": "Zanele held on tightly to the smile – it was far too precious to let it get away. As Sizwe walked away to the library, Zanele’s doorbell rang. It was the postman, with a letter from her favourite cousin. Zanele was so happy, that the smile bounced up, and beamed out at the postman. “Thank you, Mister Postman!” she said.",
+          "audio_zh": "/assets/books/bd-sizwes-smile/audio/zh/92587d19aa9dfb27/page-004.mp3",
+          "audio_original": "/assets/books/bd-sizwes-smile/audio/en/a3cd38bfa3d84a69/page-004.mp3",
+          "dialogue": {
+            "aspect_ratio": [
+              2.000907441016334,
+              1
+            ],
+            "length": {
+              "en": 321,
+              "zh": 115
+            },
+            "text_sha256": {
+              "en": "7ad5275db25652a25bf340ac3470601af936fdb372a3b72692d042e01413e52f",
+              "zh": "41cf7ca24a71bd2d9a13e1e9e216d2a8b6c24de5353fab347e034d653acb2832"
+            },
+            "parts": [
+              {
+                "start": {
+                  "en": 283,
+                  "zh": 100
+                },
+                "end": {
+                  "en": 311,
+                  "zh": 112
+                },
+                "speaker": {
+                  "en": "Zanele",
+                  "zh": "扎内莱"
+                },
+                "x": 23,
+                "y": 10,
+                "width": 35,
+                "target": [
+                  65,
+                  58
+                ]
+              }
+            ],
+            "text_regions": [
+              [
+                23,
+                10,
+                35,
+                68
+              ]
+            ]
+          }
+        },
+        {
+          "page_number": 5,
+          "image": "/assets/books/bd-sizwes-smile/page-005.jpg",
+          "image_alt": "邮递员撑着红伞站在栅栏门外，门里的狗竖起尾巴，大声叫着。",
+          "text_zh": "扎内莱的笑容，是邮递员一早上见过的最明亮的东西。他冒着雨一步步往前走，心里一直暖暖的。\n他来到一座大房子前。大门里，一只狗转着圈，汪汪、汪汪、汪汪地叫。小狗的样子太逗了，邮递员忍不住笑起来。\n笑容闪着快乐的光，一蹦一跳地穿过了大门。",
+          "text_original": "Zanele’s smile was the brightest thing the postman had seen all morning. It kept him warm as he trudged off through the rain. He came to a big house. Inside the gate, a dog was spinning around in circles, barking, barking, barking. He was so silly, that the postman couldn’t help smiling. The smile bounced through the gate with a glitter of glee.",
+          "audio_zh": "/assets/books/bd-sizwes-smile/audio/zh/92587d19aa9dfb27/page-005.mp3",
+          "audio_original": "/assets/books/bd-sizwes-smile/audio/en/a3cd38bfa3d84a69/page-005.mp3"
+        },
+        {
+          "page_number": 6,
+          "image": "/assets/books/bd-sizwes-smile/page-006.jpg",
+          "image_alt": "一只浅棕色的狗摇着尾巴迎向老爷爷，老爷爷站在门口，穿着红色上衣。",
+          "text_zh": "小狗不叫了。它竖起耳朵，摇摇尾巴，带着这份珍贵又温暖的笑容，转身跑回屋前。\n一位弯着腰的老爷爷打开门，对小狗说：“哎呀，不行！你浑身都湿了，可不能进屋！”\n可是，笑容已经抬起头，亮亮地望向了老爷爷。",
+          "text_original": "The dog stopped barking. He pricked up his ears and wagged his tail. Then he turned and ran back to the house with the precious, warm smile. A bent old man opened the door. “Oh, no! You can’t come inside. You’re all wet!” he told the dog. But right away, the smile beamed up at the old man.",
+          "audio_zh": "/assets/books/bd-sizwes-smile/audio/zh/92587d19aa9dfb27/page-006.mp3",
+          "audio_original": "/assets/books/bd-sizwes-smile/audio/en/a3cd38bfa3d84a69/page-006.mp3",
+          "dialogue": {
+            "aspect_ratio": [
+              2.000907441016334,
+              1
+            ],
+            "length": {
+              "en": 290,
+              "zh": 99
+            },
+            "text_sha256": {
+              "en": "43bb09f69212e034ed42d247ccab1beb1c37273729e2c43dad2f0341fc2d43d6",
+              "zh": "197d4e89131005ad5ba4f33c21f0becfc3b52cf84daa2e2e018eb68c30a8df6e"
+            },
+            "parts": [
+              {
+                "start": {
+                  "en": 173,
+                  "zh": 56
+                },
+                "end": {
+                  "en": 221,
+                  "zh": 77
+                },
+                "speaker": {
+                  "en": "Old man",
+                  "zh": "老爷爷"
+                },
+                "x": 26,
+                "y": 9,
+                "width": 38,
+                "target": [
+                  80,
+                  26
+                ]
+              }
+            ],
+            "text_regions": [
+              [
+                26,
+                9,
+                38,
+                68
+              ]
+            ]
+          }
+        },
+        {
+          "page_number": 7,
+          "image": "/assets/books/bd-sizwes-smile/page-007.jpg",
+          "image_alt": "老爷爷牵着狗经过斑马线，朝穿黄色雨衣的女交通警察打招呼，她手里举着红色指示牌。",
+          "text_zh": "老爷爷把腰挺直了一点。“嗨，”他说，“下雨又怎么样？走，咱们散步去！”他们出发了，踩得水洼啪啪响。\n斑马线旁站着交通警察马卡贝拉太太。她又冷又湿，看起来难受极了。\n老爷爷知道该怎么做。“早上好，马卡贝拉太太！”他大声招呼，露出自己最灿烂的笑容。\n可是，马卡贝拉太太……没有笑。",
+          "text_original": "The old man stood a little straighter. “Eish,” he said, “Who cares if it’s raining? Let’s go for a walk, boy!” And off they went, splashing in the puddles. There, at the zebra crossing, stood grumpy Mrs Makabela, the traffic cop. She looked cold, and wet, and miserable. The old man knew just what to do. “Morning, Mrs Makabela!” he called, and smiled his biggest, brightest smile. But Mrs Makabela... did not smile back.",
+          "audio_zh": "/assets/books/bd-sizwes-smile/audio/zh/92587d19aa9dfb27/page-007.mp3",
+          "audio_original": "/assets/books/bd-sizwes-smile/audio/en/a3cd38bfa3d84a69/page-007.mp3",
+          "dialogue": {
+            "aspect_ratio": [
+              2.000907441016334,
+              1
+            ],
+            "length": {
+              "en": 421,
+              "zh": 138
+            },
+            "text_sha256": {
+              "en": "1c5677b515806c12b75b9e7d29accfccf335d8dcdbcf29e67b5c2992f8455639",
+              "zh": "a5490f5e0a13cfead5457e54020bb4afa918d5ba670f627cedc5a4cf51fcb934"
+            },
+            "parts": [
+              {
+                "start": {
+                  "en": 39,
+                  "zh": 11
+                },
+                "end": {
+                  "en": 46,
+                  "zh": 15
+                },
+                "speaker": {
+                  "en": "Old man",
+                  "zh": "老爷爷"
+                },
+                "x": 26,
+                "y": 5,
+                "width": 36,
+                "target": [
+                  65,
+                  43
+                ]
+              },
+              {
+                "start": {
+                  "en": 56,
+                  "zh": 18
+                },
+                "end": {
+                  "en": 110,
+                  "zh": 35
+                },
+                "speaker": {
+                  "en": "Old man",
+                  "zh": "老爷爷"
+                },
+                "x": 26,
+                "y": 5,
+                "width": 36,
+                "target": [
+                  65,
+                  43
+                ]
+              },
+              {
+                "start": {
+                  "en": 305,
+                  "zh": 92
+                },
+                "end": {
+                  "en": 329,
+                  "zh": 105
+                },
+                "speaker": {
+                  "en": "Old man",
+                  "zh": "老爷爷"
+                },
+                "x": 26,
+                "y": 5,
+                "width": 36,
+                "target": [
+                  65,
+                  43
+                ]
+              }
+            ],
+            "text_regions": [
+              [
+                26,
+                5,
+                36,
+                70
+              ]
+            ]
+          }
+        },
+        {
+          "page_number": 8,
+          "image": "/assets/books/bd-sizwes-smile/page-008.jpg",
+          "image_alt": "马卡贝拉太太微笑着举起红色指示牌，背着书包的孩子们从她身边过马路。",
+          "text_zh": "一连好几天站在雨里，脸上的笑意也会一点点消失。可笑容是有魔法的。这会儿，它已经变得那么有力、那么明亮，怎么也藏不住了。它没有马上出现，却一点一点地探出头来，终于……\n一个大大的笑容，照亮了马卡贝拉太太的脸！\n上课铃响了，孩子们跑来过马路。马卡贝拉太太举起指示牌，微笑着看向每一个孩子。",
+          "text_original": "Standing in the rain for days can make a face sad, sad, sad. But a smile is a magical thing and, by now, the smile was so strong, and so bright, that it was very hard to keep inside. It didn’t work right away, but bit by tiny bit, it began to creep out until, at last...! A great, big smile lit up Mrs Makabela’s face! The school bell rang, and children ran to cross the road. Mrs Makabela put up her sign, and smiled, and smiled, at each and every child.",
+          "audio_zh": "/assets/books/bd-sizwes-smile/audio/zh/92587d19aa9dfb27/page-008.mp3",
+          "audio_original": "/assets/books/bd-sizwes-smile/audio/en/a3cd38bfa3d84a69/page-008.mp3"
+        },
+        {
+          "page_number": 9,
+          "image": "/assets/books/bd-sizwes-smile/page-009.jpg",
+          "image_alt": "孩子、大人和老人聚在一起，彼此微笑，有的人戴着帽子，有的人穿着雨衣。",
+          "text_zh": "孩子们向爸爸妈妈、爷爷奶奶、兄弟姐妹微笑。他们把笑容送给公交车司机、卖蔬菜的人，还有马考太太。马考太太又对丈夫微笑，丈夫又对市长微笑……\n笑容跳呀、滚呀，闪呀、亮呀，直到每个人都在雨里微笑、咯咯笑，最后哈哈大笑起来。",
+          "text_original": "The children smiled at their moms and dads, and their gogos and tatas and brothers and sisters. They smiled at the bus driver and the greengrocer, and Mrs Makau, who went off to smile at her husband, who smiled at the mayor... The smiles leapt and rolled and beamed and gleamed until EVERYONE was smiling and giggling and laughing out loud in the rain.",
+          "audio_zh": "/assets/books/bd-sizwes-smile/audio/zh/92587d19aa9dfb27/page-009.mp3",
+          "audio_original": "/assets/books/bd-sizwes-smile/audio/en/a3cd38bfa3d84a69/page-009.mp3"
+        },
+        {
+          "page_number": 10,
+          "image": "/assets/books/bd-sizwes-smile/page-010.jpg",
+          "image_alt": "妈妈坐在图书馆椅子上，手里合着书，西兹韦站在身旁，抱着双臂，看起来不太高兴。",
+          "text_zh": "图书馆里安安静静的，只听得见雨声。\n“该回家了。”妈妈合上书说。\n“哎呀，妈妈！”西兹韦说。他已经没有笑容了。",
+          "text_original": "In the library, everything was quiet except for the sound of the rain. “It’s time to go,” said Sizwe’s mother, closing her book. “Aw, mom!” said Sizwe, who had run out of smiles.",
+          "audio_zh": "/assets/books/bd-sizwes-smile/audio/zh/92587d19aa9dfb27/page-010.mp3",
+          "audio_original": "/assets/books/bd-sizwes-smile/audio/en/a3cd38bfa3d84a69/page-010.mp3",
+          "dialogue": {
+            "aspect_ratio": [
+              2.000907441016334,
+              1
+            ],
+            "length": {
+              "en": 178,
+              "zh": 55
+            },
+            "text_sha256": {
+              "en": "e257c134c3a887fcf6622231b45b3db8a5281027e0acd81a653597128b917b1e",
+              "zh": "42920779a6ffd6b3e0e34fa9dce4e4ff5e7d72f305872936206427002864d61f"
+            },
+            "parts": [
+              {
+                "start": {
+                  "en": 71,
+                  "zh": 18
+                },
+                "end": {
+                  "en": 89,
+                  "zh": 25
+                },
+                "speaker": {
+                  "en": "Mama",
+                  "zh": "妈妈"
+                },
+                "x": 24,
+                "y": 8,
+                "width": 38,
+                "target": [
+                  73,
+                  22
+                ]
+              },
+              {
+                "start": {
+                  "en": 129,
+                  "zh": 33
+                },
+                "end": {
+                  "en": 139,
+                  "zh": 41
+                },
+                "speaker": {
+                  "en": "Sizwe",
+                  "zh": "西兹韦"
+                },
+                "x": 24,
+                "y": 8,
+                "width": 38,
+                "target": [
+                  78,
+                  55
+                ]
+              }
+            ],
+            "text_regions": [
+              [
+                24,
+                8,
+                38,
+                70
+              ]
+            ]
+          }
+        },
+        {
+          "page_number": 11,
+          "image": "/assets/books/bd-sizwes-smile/page-011.jpg",
+          "image_alt": "邮递员、交通警察、孩子、大人和小狗聚在街上，每个人都露出开心的笑脸。",
+          "text_zh": "可是，当他们走到街上时……\n哇，这是怎样的一幅景象呀！\n镇上的人全都来了！\n每一个人！\n而且，他们全都在笑！",
+          "text_original": "But as they stepped out into the street... WHAT A SIGHT! Everyone in town was there! Everyone! And they were ALL smiling!",
+          "audio_zh": "/assets/books/bd-sizwes-smile/audio/zh/92587d19aa9dfb27/page-011.mp3",
+          "audio_original": "/assets/books/bd-sizwes-smile/audio/en/a3cd38bfa3d84a69/page-011.mp3"
+        },
+        {
+          "page_number": 12,
+          "image": "/assets/books/bd-sizwes-smile/page-012.jpg",
+          "image_alt": "西兹韦站在暖黄色的阳光里，闭着眼睛抬起双手，圆圆的太阳在上方微笑。",
+          "text_zh": "笑容蹦蹦跳跳，亮亮地围住了西兹韦。它们暖着他，挠着他，从脚趾头一点点、又一点点往上爬……一直爬到头顶。他心里装满了快乐，灿烂的笑容一下子绽放出来。\n有什么变得不一样了。阴沉沉、雨蒙蒙的下午，好像不再那么昏暗。\n难道是……？是的！\n乌云散开了。温暖的太阳照着大家，也露出了最大、最明亮、最灿烂的笑容。",
+          "text_original": "The smiles bounced around and beamed at Sizwe. They warmed him, and tickled him, and crept up, up, up from his toes... to the TOP of his head. He was so full of happiness that the smile burst out, brilliant and beaming bright. And something changed. The dark, gloomy, rainy afternoon didn’t seem so dark anymore. Could it be...? YES! The clouds parted, and the warm sun shone down on them, with the biggest, brightest, most brilliant smile of all.",
+          "audio_zh": "/assets/books/bd-sizwes-smile/audio/zh/92587d19aa9dfb27/page-012.mp3",
+          "audio_original": "/assets/books/bd-sizwes-smile/audio/en/a3cd38bfa3d84a69/page-012.mp3"
+        }
+      ]
+    },
+    {
       "id": "bd-sleepy-mr-sloth",
       "title_zh": "树懒先生找睡床",
       "title_original": "Sleepy Mr Sloth",
@@ -10660,6 +11724,264 @@
               }
             ]
           }
+        }
+      ]
+    },
+    {
+      "id": "bd-the-best-thing-ever",
+      "title_zh": "最棒的作品",
+      "title_original": "The Best Thing Ever",
+      "author": "Melissa Fagan",
+      "illustrator": "Lauren Nel",
+      "description_zh": "去奶奶家不能带玩具，爱搭东西的穆兹有点难过。一路上的瓶盖、树枝和小盒子，给了他新主意。跟着拼贴画观察形状、大小和材料，聊聊计划改变以后，还可以怎样玩。",
+      "reading_value": "换个环境，也能找到创造的乐趣",
+      "age_ranges": [
+        "3-4",
+        "5-6"
+      ],
+      "categories": [
+        "kindergarten",
+        "emotions",
+        "cognition"
+      ],
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "cover": "/assets/books/bd-the-best-thing-ever/cover.jpg",
+      "page_count": 12,
+      "reading_minutes": 5,
+      "featured_order": 0,
+      "published_at": "2026-11-24T03:37:47Z",
+      "publish_status": "published",
+      "content_version": "materials-ec9ef64e601b8b7da3ffb3992063ccfc9fba9a4ff074ff517e7a7202a3bca604",
+      "is_demo": false,
+      "license": {
+        "type": "CC BY 4.0 · 原画整理与双语翻译版",
+        "source_url": "https://bookdash.org/books/the-best-thing-ever/",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "原作《The Best Thing Ever》由Book Dash发布，作者Melissa Fagan，插画Lauren Nel，设计Stefania Origgi。编辑Helen Moffett。许可为CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。本版由小小绘本馆AI辅助中文翻译，原插画清理了英文排版，双语文字与角色气泡在阅读器呈现，封面保留原文书名。未重绘原画；不表示原作者或Book Dash为本产品背书。",
+        "review_status": "pending",
+        "commercial_use": true,
+        "self_hosting": true,
+        "translation_allowed": true,
+        "audio_derivative_allowed": true
+      },
+      "voices": {
+        "en": {
+          "provider": "edge-tts",
+          "voice_id": "en-US-JennyNeural",
+          "generated_at": "2026-11-24T06:56:38.903Z",
+          "review_status": "pending"
+        },
+        "zh": {
+          "provider": "edge-tts",
+          "voice_id": "zh-CN-XiaoxiaoNeural",
+          "generated_at": "2026-11-24T06:55:57.621Z",
+          "review_status": "pending"
+        }
+      },
+      "pages": [
+        {
+          "page_number": 1,
+          "image": "/assets/books/bd-the-best-thing-ever/page-001.jpg",
+          "image_alt": "穆兹坐在地上，望着自己用木头积木搭起的高高城堡。",
+          "text_zh": "穆兹喜欢搭东西。\n他梦想搭出一件最棒的作品。",
+          "text_original": "Muzi loves to build things. He dreams of building the best thing ever.",
+          "audio_zh": "/assets/books/bd-the-best-thing-ever/audio/zh/09061a1e00916e85/page-001.mp3",
+          "audio_original": "/assets/books/bd-the-best-thing-ever/audio/en/cc887b520cce513d/page-001.mp3"
+        },
+        {
+          "page_number": 2,
+          "image": "/assets/books/bd-the-best-thing-ever/page-002.jpg",
+          "image_alt": "穆兹躲在蓝布搭的小棚子里玩，妈妈推开系着布的门，棚子的一角跟着滑落。",
+          "text_zh": "有一回，他给玩具搭了个小棚子。\n可那还不是最棒的作品。",
+          "text_original": "Once he built a shelter for his toys. But it wasn’t the best thing ever.",
+          "audio_zh": "/assets/books/bd-the-best-thing-ever/audio/zh/09061a1e00916e85/page-002.mp3",
+          "audio_original": "/assets/books/bd-the-best-thing-ever/audio/en/cc887b520cce513d/page-002.mp3"
+        },
+        {
+          "page_number": 3,
+          "image": "/assets/books/bd-the-best-thing-ever/page-003.jpg",
+          "image_alt": "穆兹戴着黄色帽子坐在积木桥旁，玩具动物站在桥上，右端的一段桥塌了下来。",
+          "text_zh": "昨天，他给玩具动物搭了一座桥。\n那是件不错的作品，可还不是最棒的……",
+          "text_original": "Yesterday he built a bridge for his animals. It was a good thing. But not the best...",
+          "audio_zh": "/assets/books/bd-the-best-thing-ever/audio/zh/09061a1e00916e85/page-003.mp3",
+          "audio_original": "/assets/books/bd-the-best-thing-ever/audio/en/cc887b520cce513d/page-003.mp3"
+        },
+        {
+          "page_number": 4,
+          "image": "/assets/books/bd-the-best-thing-ever/page-004.jpg",
+          "image_alt": "穆兹背着小背包站在房间门口，玩具整齐地收在箱子里，阳光斜斜照进来。",
+          "text_zh": "今天，穆兹要去看望奶奶。\n他有点难过。没带上玩具，还怎么搭出最棒的作品呢？",
+          "text_original": "Today Muzi is going to visit uGogo. He is sad. Without his toys, how can he build the best thing ever?",
+          "audio_zh": "/assets/books/bd-the-best-thing-ever/audio/zh/09061a1e00916e85/page-004.mp3",
+          "audio_original": "/assets/books/bd-the-best-thing-ever/audio/en/cc887b520cce513d/page-004.mp3"
+        },
+        {
+          "page_number": 5,
+          "image": "/assets/books/bd-the-best-thing-ever/page-005.jpg",
+          "image_alt": "妈妈和穆兹在车站看着一个推车人，推车上堆着瓶子、盒子和许多旧物。",
+          "text_zh": "在公交车站，穆兹看得入了迷。\n他看见红的、蓝的，大的、小的，新的、旧的，各种各样的东西。",
+          "text_original": "At the bus stop, Muzi is amazed. He sees red things and blue things. Small things and big things. New things and old things.",
+          "audio_zh": "/assets/books/bd-the-best-thing-ever/audio/zh/09061a1e00916e85/page-005.mp3",
+          "audio_original": "/assets/books/bd-the-best-thing-ever/audio/en/cc887b520cce513d/page-005.mp3"
+        },
+        {
+          "page_number": 6,
+          "image": "/assets/books/bd-the-best-thing-ever/page-006.jpg",
+          "image_alt": "穆兹靠着妈妈坐在公交车里，透过车窗望见一朵像房子的白云。",
+          "text_zh": "穆兹有了新主意，知道怎么搭出最棒的作品了。",
+          "text_original": "Muzi has a new idea for building the best thing ever.",
+          "audio_zh": "/assets/books/bd-the-best-thing-ever/audio/zh/09061a1e00916e85/page-006.mp3",
+          "audio_original": "/assets/books/bd-the-best-thing-ever/audio/en/cc887b520cce513d/page-006.mp3"
+        },
+        {
+          "page_number": 7,
+          "image": "/assets/books/bd-the-best-thing-ever/page-007.jpg",
+          "image_alt": "弯弯的路面上散落着瓶盖、纸盒、冰棒棍和小树枝，穆兹和妈妈走在路边。",
+          "text_zh": "去奶奶家的路上，穆兹发现了好多东西。\n有长的、短的，还有圆的、方的。",
+          "text_original": "On the road to uGogo’s, Muzi finds many things. Long things and short things. Round things and square things.",
+          "audio_zh": "/assets/books/bd-the-best-thing-ever/audio/zh/09061a1e00916e85/page-007.mp3",
+          "audio_original": "/assets/books/bd-the-best-thing-ever/audio/en/cc887b520cce513d/page-007.mp3"
+        },
+        {
+          "page_number": 8,
+          "image": "/assets/books/bd-the-best-thing-ever/page-008.jpg",
+          "image_alt": "河边散落着树叶、树枝和石头，穆兹和妈妈沿着弯弯的河岸前行。",
+          "text_zh": "在河边，穆兹又发现了更多东西。\n有软软的、尖尖的，还有绿的、棕的。",
+          "text_original": "By the riverside, Muzi finds more things. Soft things and pointy things. Green things and brown things.",
+          "audio_zh": "/assets/books/bd-the-best-thing-ever/audio/zh/09061a1e00916e85/page-008.mp3",
+          "audio_original": "/assets/books/bd-the-best-thing-ever/audio/en/cc887b520cce513d/page-008.mp3"
+        },
+        {
+          "page_number": 9,
+          "image": "/assets/books/bd-the-best-thing-ever/page-009.jpg",
+          "image_alt": "妈妈提着购物袋和穆兹一起站在奶奶的小屋门前，奶奶在门口迎接他们。",
+          "text_zh": "“看，穆兹，我们到啦！”",
+          "text_original": "Look, Muzi! We are here.",
+          "audio_zh": "/assets/books/bd-the-best-thing-ever/audio/zh/09061a1e00916e85/page-009.mp3",
+          "audio_original": "/assets/books/bd-the-best-thing-ever/audio/en/cc887b520cce513d/page-009.mp3"
+        },
+        {
+          "page_number": 10,
+          "image": "/assets/books/bd-the-best-thing-ever/page-010.jpg",
+          "image_alt": "奶奶和妈妈在桌边揉面，穆兹蹲在旁边，专心摆弄收集来的小东西。",
+          "text_zh": "奶奶忙着烤面包，招待饿肚子的客人……\n穆兹忙着搭东西。",
+          "text_original": "While uGogo bakes for the hungry travellers... Muzi builds.",
+          "audio_zh": "/assets/books/bd-the-best-thing-ever/audio/zh/09061a1e00916e85/page-010.mp3",
+          "audio_original": "/assets/books/bd-the-best-thing-ever/audio/en/cc887b520cce513d/page-010.mp3"
+        },
+        {
+          "page_number": 11,
+          "image": "/assets/books/bd-the-best-thing-ever/page-011.jpg",
+          "image_alt": "穆兹捧着亲手搭的小房子给奶奶看，奶奶弯下身，微笑着伸出手。",
+          "text_zh": "“奶奶，看！这是给你搭的新房子。”\n“哎呀，穆兹！”奶奶笑着说，\n“这真是最棒的作品！”",
+          "text_original": "Look Gogo, a new house for you. Oh, Muzi, laughs Gogo. This is the best thing ever!",
+          "audio_zh": "/assets/books/bd-the-best-thing-ever/audio/zh/09061a1e00916e85/page-011.mp3",
+          "audio_original": "/assets/books/bd-the-best-thing-ever/audio/en/cc887b520cce513d/page-011.mp3",
+          "dialogue": {
+            "aspect_ratio": [
+              1.998730964467005,
+              1
+            ],
+            "length": {
+              "en": 83,
+              "zh": 44
+            },
+            "text_sha256": {
+              "en": "d9d566f9c54145920b06a18daa852fd3a49fed94209ae893c3a3874db4fdff41",
+              "zh": "cb62824ee9c91f45dfb9efebf01f4c9843810e358ad30897812f99b28474a535"
+            },
+            "parts": [
+              {
+                "start": {
+                  "en": 0,
+                  "zh": 0
+                },
+                "end": {
+                  "en": 31,
+                  "zh": 17
+                },
+                "speaker": {
+                  "en": "Muzi",
+                  "zh": "穆兹"
+                },
+                "x": 44,
+                "y": 10,
+                "width": 51,
+                "target": [
+                  36,
+                  37
+                ]
+              },
+              {
+                "start": {
+                  "en": 32,
+                  "zh": 18
+                },
+                "end": {
+                  "en": 41,
+                  "zh": 26
+                },
+                "speaker": {
+                  "en": "Gogo",
+                  "zh": "奶奶"
+                },
+                "x": 43,
+                "y": 50,
+                "width": 52,
+                "target": [
+                  23,
+                  42
+                ]
+              },
+              {
+                "start": {
+                  "en": 55,
+                  "zh": 33
+                },
+                "end": {
+                  "en": 83,
+                  "zh": 44
+                },
+                "speaker": {
+                  "en": "Gogo",
+                  "zh": "奶奶"
+                },
+                "x": 43,
+                "y": 50,
+                "width": 52,
+                "target": [
+                  23,
+                  42
+                ]
+              }
+            ],
+            "text_regions": [
+              [
+                44,
+                10,
+                51,
+                30
+              ],
+              [
+                43,
+                50,
+                52,
+                37
+              ]
+            ]
+          }
+        },
+        {
+          "page_number": 12,
+          "image": "/assets/books/bd-the-best-thing-ever/page-012.jpg",
+          "image_alt": "一座用面团、瓶盖、树枝和小纸盒做成的小房子立在白色背景前，屋顶插着绿叶。",
+          "text_zh": "“奶奶，奶奶！”穆兹说，\n“原来到处都有玩具。看，我能搭出这样的作品！”",
+          "text_original": "Gogo, Gogo! says Muzi. The world is full of toys. Look what I can build.",
+          "audio_zh": "/assets/books/bd-the-best-thing-ever/audio/zh/09061a1e00916e85/page-012.mp3",
+          "audio_original": "/assets/books/bd-the-best-thing-ever/audio/en/cc887b520cce513d/page-012.mp3"
         }
       ]
     },
@@ -13694,6 +15016,539 @@
           "text_original": "Now the friends share a picnic.",
           "audio_zh": "/assets/books/bd-who-ate-my-hat/audio/zh/3a7b5d38cddf0ecd/page-012.mp3",
           "audio_original": "/assets/books/bd-who-ate-my-hat/audio/en/e71e4575fca75653/page-012.mp3"
+        }
+      ]
+    },
+    {
+      "id": "bd-who-is-our-friend",
+      "title_zh": "谁是我们的好朋友？",
+      "title_original": "Who is our friend?",
+      "author": "Jade Mathieson",
+      "illustrator": "Gerhard van Wyk",
+      "description_zh": "犀牛、鳄鱼、长颈鹿和斑马，有一位和它们很不一样的好朋友。跟着重复句式猜一猜，看看朋友怎样互相帮忙，再聊聊：不一样，也可以一起玩。",
+      "reading_value": "发现彼此不同，也能互相关心",
+      "age_ranges": [
+        "3-4"
+      ],
+      "categories": [
+        "kindergarten",
+        "animals",
+        "emotions"
+      ],
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "cover": "/assets/books/bd-who-is-our-friend/cover.jpg",
+      "page_count": 13,
+      "reading_minutes": 4,
+      "featured_order": 0,
+      "published_at": "2026-11-24T03:37:47Z",
+      "publish_status": "published",
+      "content_version": "materials-240990b93b4eab3bda08e60a4212c0f2430a1e3b95307df39bc33494e645e8c5",
+      "is_demo": false,
+      "license": {
+        "type": "CC BY 4.0 · 原画整理与双语翻译版",
+        "source_url": "https://bookdash.org/books/who-is-our-friend/",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "原作《Who is our friend?》由Book Dash发布，作者Jade Mathieson，插画Gerhard van Wyk，设计Lara de Groot。许可为CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。本版由小小绘本馆AI辅助中文翻译，原插画清理了英文排版，双语文字与角色气泡在阅读器呈现，封面保留原文书名。未重绘原画；不表示原作者或Book Dash为本产品背书。保留原作12个正文跨页及封底交友提问，最后一页保持原方幅，不拉伸。",
+        "review_status": "pending",
+        "commercial_use": true,
+        "self_hosting": true,
+        "translation_allowed": true,
+        "audio_derivative_allowed": true
+      },
+      "voices": {
+        "en": {
+          "provider": "edge-tts",
+          "voice_id": "en-US-JennyNeural",
+          "generated_at": "2026-11-24T06:56:44.9Z",
+          "review_status": "pending"
+        },
+        "zh": {
+          "provider": "edge-tts",
+          "voice_id": "zh-CN-XiaoxiaoNeural",
+          "generated_at": "2026-11-24T06:55:55.669Z",
+          "review_status": "pending"
+        }
+      },
+      "pages": [
+        {
+          "page_number": 1,
+          "image": "/assets/books/bd-who-is-our-friend/page-001.jpg",
+          "image_alt": "鳄鱼、斑马、长颈鹿和犀牛站在一起，抬头或转头看向读者。",
+          "text_zh": "你能猜到，我们最好的朋友是谁吗？\n他和我们一点儿也不一样。",
+          "text_original": "Can you guess who our best friend is? He’s not like us at all.",
+          "audio_zh": "/assets/books/bd-who-is-our-friend/audio/zh/c8141a0bddcdbebe/page-001.mp3",
+          "audio_original": "/assets/books/bd-who-is-our-friend/audio/en/9b358c6c379505ae/page-001.mp3"
+        },
+        {
+          "page_number": 2,
+          "image": "/assets/books/bd-who-is-our-friend/page-002.jpg",
+          "image_alt": "一只棕色小鸟站在树枝上，周围围着金色的小树叶。",
+          "text_zh": "我们最好的朋友，是小鸟！",
+          "text_original": "Our best friend is Bird!",
+          "audio_zh": "/assets/books/bd-who-is-our-friend/audio/zh/c8141a0bddcdbebe/page-002.mp3",
+          "audio_original": "/assets/books/bd-who-is-our-friend/audio/en/9b358c6c379505ae/page-002.mp3"
+        },
+        {
+          "page_number": 3,
+          "image": "/assets/books/bd-who-is-our-friend/page-003.jpg",
+          "image_alt": "犀牛转过头看着自己的背和尾巴，身边有小虫飞动。",
+          "text_zh": "我是犀牛。\n我的身上总是爬满跳蚤。",
+          "text_original": "I am Rhino. I get covered in fleas.",
+          "audio_zh": "/assets/books/bd-who-is-our-friend/audio/zh/c8141a0bddcdbebe/page-003.mp3",
+          "audio_original": "/assets/books/bd-who-is-our-friend/audio/en/9b358c6c379505ae/page-003.mp3",
+          "dialogue": {
+            "aspect_ratio": [
+              2,
+              1
+            ],
+            "length": {
+              "en": 35,
+              "zh": 17
+            },
+            "text_sha256": {
+              "en": "3ecd154413d1554bab29d62cb5917bdc1d8906aeb3af3256a4caaa1ae1f2a5b1",
+              "zh": "010bbc7ae4e6c313d5481f3caa2d27379be25e3191a23b09748a8a3ba1d3053e"
+            },
+            "parts": [
+              {
+                "start": {
+                  "en": 0,
+                  "zh": 0
+                },
+                "end": {
+                  "en": 35,
+                  "zh": 17
+                },
+                "speaker": {
+                  "en": "Rhino",
+                  "zh": "犀牛"
+                },
+                "x": 43,
+                "y": 12,
+                "width": 49,
+                "target": [
+                  27,
+                  66
+                ]
+              }
+            ],
+            "text_regions": [
+              [
+                43,
+                12,
+                49,
+                30
+              ]
+            ]
+          }
+        },
+        {
+          "page_number": 4,
+          "image": "/assets/books/bd-who-is-our-friend/page-004.jpg",
+          "image_alt": "小鸟站在犀牛背上，嘴里叼着一只小虫，犀牛开心地回头看它。",
+          "text_zh": "小鸟把它们全都吃掉啦。",
+          "text_original": "Bird eats them all up.",
+          "audio_zh": "/assets/books/bd-who-is-our-friend/audio/zh/c8141a0bddcdbebe/page-004.mp3",
+          "audio_original": "/assets/books/bd-who-is-our-friend/audio/en/9b358c6c379505ae/page-004.mp3",
+          "dialogue": {
+            "aspect_ratio": [
+              1.998730964467005,
+              1
+            ],
+            "length": {
+              "en": 22,
+              "zh": 11
+            },
+            "text_sha256": {
+              "en": "b6b6c8fd5e27ba671c46712787a60d1a0fcda4f0aa715e336784a2a6b46f4394",
+              "zh": "c060ce3565d466fd96c0633f57b92c57e1391a58b9f75fd07ae14073352b0744"
+            },
+            "parts": [
+              {
+                "start": {
+                  "en": 0,
+                  "zh": 0
+                },
+                "end": {
+                  "en": 22,
+                  "zh": 11
+                },
+                "speaker": {
+                  "en": "Rhino",
+                  "zh": "犀牛"
+                },
+                "x": 49,
+                "y": 8,
+                "width": 44,
+                "target": [
+                  78,
+                  70
+                ]
+              }
+            ],
+            "text_regions": [
+              [
+                49,
+                8,
+                44,
+                30
+              ]
+            ]
+          }
+        },
+        {
+          "page_number": 5,
+          "image": "/assets/books/bd-who-is-our-friend/page-005.jpg",
+          "image_alt": "绿色鳄鱼张大嘴巴，露出上下两排尖尖的牙齿。",
+          "text_zh": "我是鳄鱼。\n我没法自己刷牙。",
+          "text_original": "I am Crocodile. I can’t brush my teeth.",
+          "audio_zh": "/assets/books/bd-who-is-our-friend/audio/zh/c8141a0bddcdbebe/page-005.mp3",
+          "audio_original": "/assets/books/bd-who-is-our-friend/audio/en/9b358c6c379505ae/page-005.mp3",
+          "dialogue": {
+            "aspect_ratio": [
+              2,
+              1
+            ],
+            "length": {
+              "en": 39,
+              "zh": 14
+            },
+            "text_sha256": {
+              "en": "f9cabdb5da34579012bc6882b01fb122bb35444a31591dc2030b227f7c93a2b9",
+              "zh": "965ca5414c39cfbdde7578fd44530abd90051d390070603fa48a21f71081fc9d"
+            },
+            "parts": [
+              {
+                "start": {
+                  "en": 0,
+                  "zh": 0
+                },
+                "end": {
+                  "en": 39,
+                  "zh": 14
+                },
+                "speaker": {
+                  "en": "Crocodile",
+                  "zh": "鳄鱼"
+                },
+                "x": 48,
+                "y": 16,
+                "width": 46,
+                "target": [
+                  40,
+                  50
+                ]
+              }
+            ],
+            "text_regions": [
+              [
+                48,
+                16,
+                46,
+                40
+              ]
+            ]
+          }
+        },
+        {
+          "page_number": 6,
+          "image": "/assets/books/bd-who-is-our-friend/page-006.jpg",
+          "image_alt": "小鸟站在鳄鱼张开的嘴巴里，贴近它的牙齿。",
+          "text_zh": "小鸟啄呀啄，把我的牙齿清理得干干净净。",
+          "text_original": "Bird pecks them all clean.",
+          "audio_zh": "/assets/books/bd-who-is-our-friend/audio/zh/c8141a0bddcdbebe/page-006.mp3",
+          "audio_original": "/assets/books/bd-who-is-our-friend/audio/en/9b358c6c379505ae/page-006.mp3",
+          "dialogue": {
+            "aspect_ratio": [
+              1.998730964467005,
+              1
+            ],
+            "length": {
+              "en": 26,
+              "zh": 19
+            },
+            "text_sha256": {
+              "en": "e3134f104e1c467418a742eae74e34707a30f9059201b713bbc08eb8918e4ef9",
+              "zh": "1bc5f4eba6385d120093feb1145f5368a2fe1bcbfe23479c5ff487ab6db4f14f"
+            },
+            "parts": [
+              {
+                "start": {
+                  "en": 0,
+                  "zh": 0
+                },
+                "end": {
+                  "en": 26,
+                  "zh": 19
+                },
+                "speaker": {
+                  "en": "Crocodile",
+                  "zh": "鳄鱼"
+                },
+                "x": 6,
+                "y": 15,
+                "width": 47,
+                "target": [
+                  74,
+                  51
+                ]
+              }
+            ],
+            "text_regions": [
+              [
+                6,
+                15,
+                47,
+                35
+              ]
+            ]
+          }
+        },
+        {
+          "page_number": 7,
+          "image": "/assets/books/bd-who-is-our-friend/page-007.jpg",
+          "image_alt": "长颈鹿伸出长舌头，弯向自己的头顶，旁边是金黄色的树。",
+          "text_zh": "我是长颈鹿。\n我的头痒痒，却挠不到。",
+          "text_original": "I am Giraffe. I can’t scratch my head.",
+          "audio_zh": "/assets/books/bd-who-is-our-friend/audio/zh/c8141a0bddcdbebe/page-007.mp3",
+          "audio_original": "/assets/books/bd-who-is-our-friend/audio/en/9b358c6c379505ae/page-007.mp3",
+          "dialogue": {
+            "aspect_ratio": [
+              1.998730964467005,
+              1
+            ],
+            "length": {
+              "en": 38,
+              "zh": 18
+            },
+            "text_sha256": {
+              "en": "65bdc1eb190918e4ef5af5ef6d8af78e612e15934ac0b1dc196cc53daf498af0",
+              "zh": "3be6a7ec0ce9e380a7c7ee06006eb16c4cc26fc5f1039228d0463e3be743da1f"
+            },
+            "parts": [
+              {
+                "start": {
+                  "en": 0,
+                  "zh": 0
+                },
+                "end": {
+                  "en": 38,
+                  "zh": 18
+                },
+                "speaker": {
+                  "en": "Giraffe",
+                  "zh": "长颈鹿"
+                },
+                "x": 26,
+                "y": 8,
+                "width": 46,
+                "target": [
+                  77,
+                  46
+                ]
+              }
+            ],
+            "text_regions": [
+              [
+                26,
+                8,
+                46,
+                35
+              ]
+            ]
+          }
+        },
+        {
+          "page_number": 8,
+          "image": "/assets/books/bd-who-is-our-friend/page-008.jpg",
+          "image_alt": "小鸟站在长颈鹿脖子上，用嘴边的小树枝帮它挠头。",
+          "text_zh": "小鸟够得着，正好挠到痒痒的地方。",
+          "text_original": "Bird can reach just the right spot.",
+          "audio_zh": "/assets/books/bd-who-is-our-friend/audio/zh/c8141a0bddcdbebe/page-008.mp3",
+          "audio_original": "/assets/books/bd-who-is-our-friend/audio/en/9b358c6c379505ae/page-008.mp3",
+          "dialogue": {
+            "aspect_ratio": [
+              1.998730964467005,
+              1
+            ],
+            "length": {
+              "en": 35,
+              "zh": 16
+            },
+            "text_sha256": {
+              "en": "4271ba9dbebd0f5823d959c60dcf1515a03df1b9f558a0dc25efd37f2962a755",
+              "zh": "e74184d4f7401372e8935e9cf870981960f5899106e7c2419c4881d2d90c320e"
+            },
+            "parts": [
+              {
+                "start": {
+                  "en": 0,
+                  "zh": 0
+                },
+                "end": {
+                  "en": 35,
+                  "zh": 16
+                },
+                "speaker": {
+                  "en": "Giraffe",
+                  "zh": "长颈鹿"
+                },
+                "x": 25,
+                "y": 8,
+                "width": 44,
+                "target": [
+                  73,
+                  55
+                ]
+              }
+            ],
+            "text_regions": [
+              [
+                25,
+                8,
+                44,
+                34
+              ]
+            ]
+          }
+        },
+        {
+          "page_number": 9,
+          "image": "/assets/books/bd-who-is-our-friend/page-009.jpg",
+          "image_alt": "斑马站在高高的草丛里，眯起眼睛望向远方。",
+          "text_zh": "我是斑马。\n太远的东西，我看不清。",
+          "text_original": "I am Zebra. I can’t see things far away.",
+          "audio_zh": "/assets/books/bd-who-is-our-friend/audio/zh/c8141a0bddcdbebe/page-009.mp3",
+          "audio_original": "/assets/books/bd-who-is-our-friend/audio/en/9b358c6c379505ae/page-009.mp3",
+          "dialogue": {
+            "aspect_ratio": [
+              1.998730964467005,
+              1
+            ],
+            "length": {
+              "en": 40,
+              "zh": 17
+            },
+            "text_sha256": {
+              "en": "94ba7890dca2d7db0ce7597d0167ce9f6b6f3c6d0d3be492fa9636befa772fe0",
+              "zh": "e9ae97827c1483404dd086509a7128b217c2eee3bf2ff8c1c46e6f3d27f6acf5"
+            },
+            "parts": [
+              {
+                "start": {
+                  "en": 0,
+                  "zh": 0
+                },
+                "end": {
+                  "en": 40,
+                  "zh": 17
+                },
+                "speaker": {
+                  "en": "Zebra",
+                  "zh": "斑马"
+                },
+                "x": 44,
+                "y": 9,
+                "width": 49,
+                "target": [
+                  36,
+                  47
+                ]
+              }
+            ],
+            "text_regions": [
+              [
+                44,
+                9,
+                49,
+                45
+              ]
+            ]
+          }
+        },
+        {
+          "page_number": 10,
+          "image": "/assets/books/bd-who-is-our-friend/page-010.jpg",
+          "image_alt": "小鸟站在斑马头上，警觉地望向远方，斑马微笑着站在草里。",
+          "text_zh": "小鸟的眼睛可尖啦，\n有他帮忙放哨，我就安心多了。",
+          "text_original": "Bird has great eyes, so when he’s watching I’m safe.",
+          "audio_zh": "/assets/books/bd-who-is-our-friend/audio/zh/c8141a0bddcdbebe/page-010.mp3",
+          "audio_original": "/assets/books/bd-who-is-our-friend/audio/en/9b358c6c379505ae/page-010.mp3",
+          "dialogue": {
+            "aspect_ratio": [
+              1.998730964467005,
+              1
+            ],
+            "length": {
+              "en": 52,
+              "zh": 24
+            },
+            "text_sha256": {
+              "en": "c8f9c92b9f072ac5636ba1b14d720be5ab36876cfa47cdd546413b6f3e374064",
+              "zh": "b90a523c5f3787352e82dfce6a3f5d2058421d1598feb16f8a1db40127e09311"
+            },
+            "parts": [
+              {
+                "start": {
+                  "en": 0,
+                  "zh": 0
+                },
+                "end": {
+                  "en": 52,
+                  "zh": 24
+                },
+                "speaker": {
+                  "en": "Zebra",
+                  "zh": "斑马"
+                },
+                "x": 49,
+                "y": 11,
+                "width": 45,
+                "target": [
+                  42,
+                  62
+                ]
+              }
+            ],
+            "text_regions": [
+              [
+                49,
+                11,
+                45,
+                47
+              ]
+            ]
+          }
+        },
+        {
+          "page_number": 11,
+          "image": "/assets/books/bd-who-is-our-friend/page-011.jpg",
+          "image_alt": "四只大动物的腿和身体围着小鸟，小鸟站在它们中间的地面上。",
+          "text_zh": "小鸟和我们不一样，可那又有什么关系呢……",
+          "text_original": "Bird might be different, but that’s no problem...",
+          "audio_zh": "/assets/books/bd-who-is-our-friend/audio/zh/c8141a0bddcdbebe/page-011.mp3",
+          "audio_original": "/assets/books/bd-who-is-our-friend/audio/en/9b358c6c379505ae/page-011.mp3"
+        },
+        {
+          "page_number": 12,
+          "image": "/assets/books/bd-who-is-our-friend/page-012.jpg",
+          "image_alt": "小鸟张嘴唱歌，头顶飘着音符，犀牛、斑马、长颈鹿和鳄鱼围着看他。",
+          "text_zh": "就连他唱起歌来，我们也不介意！",
+          "text_original": "We don’t even mind when he sings!",
+          "audio_zh": "/assets/books/bd-who-is-our-friend/audio/zh/c8141a0bddcdbebe/page-012.mp3",
+          "audio_original": "/assets/books/bd-who-is-our-friend/audio/en/9b358c6c379505ae/page-012.mp3"
+        },
+        {
+          "page_number": 13,
+          "image": "/assets/books/bd-who-is-our-friend/page-013.jpg",
+          "image_alt": "长颈鹿从画面上方弯下长长的脖子，看向读者，白色背景留有大片空白。",
+          "text_zh": "你愿意做我的朋友吗？",
+          "text_original": "Will you be my friend?",
+          "audio_zh": "/assets/books/bd-who-is-our-friend/audio/zh/c8141a0bddcdbebe/page-013.mp3",
+          "audio_original": "/assets/books/bd-who-is-our-friend/audio/en/9b358c6c379505ae/page-013.mp3"
         }
       ]
     },

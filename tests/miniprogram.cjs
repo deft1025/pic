@@ -48,6 +48,30 @@ function manualClock() {
 }
 const profile = { id: '10000', name: '小小读者', age: '3-4', needs_profile: false };
 const session = { token: 'a'.repeat(64), user: profile, expires_at: '2099-01-01' };
+test('home shares a public entry for guests and accounts; timeline uses the native menu', () => {
+ for (const signedIn of [false, true]) {
+  const c = client(); if (signedIn) c.storage.set('pic-session', session);
+  let menu, guide;
+  c.wx.showShareMenu = options => menu = options;
+  c.wx.showModal = options => guide = options;
+  const p = c.page('home'); p.onLoad();
+  assert.deepEqual([...menu.menus], ['shareAppMessage', 'shareTimeline']);
+  p.openShare(); assert.equal(p.data.shareOpen, true);
+  const friend = p.onShareAppMessage();
+  assert.equal(p.data.shareOpen, false);
+  assert.equal(friend.path, '/pages/home/index');
+  assert.equal(friend.title.includes('小小绘本馆'), true);
+  const timeline = p.onShareTimeline();
+  assert.equal(timeline.title, friend.title); assert.equal(timeline.query, '');
+  assert.equal(JSON.stringify([friend, timeline]).includes(session.token), false);
+  assert.equal(c.requests.length, 0);
+  p.openShare(); p.shareTimeline();
+  assert.equal(p.data.shareOpen, false); assert.equal(guide.showCancel, false);
+  assert.match(guide.content, /右上角.*分享到朋友圈/);
+  p.openShare(); p.onHide(); assert.equal(p.data.shareOpen, false);
+  p.openShare(); p.closeShare(); assert.equal(p.data.shareOpen, false);
+ }
+});
 test('guest reading stays available but favorites require login and ignore old guest cache', async () => {
  const c = client();
  c.storage.set('pic-guest-favorites', ['old-guest-book']);

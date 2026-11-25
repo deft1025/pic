@@ -42,6 +42,7 @@ npm run test:mini:layout
 
 ## 文档
 
+- [小程序功能梳理与后续建议](docs/miniprogram-features.md)：现有功能、使用边界及可扩展方向。
 - [操作手册](docs/operations.md)：物料制作、选材、上传、时间字段及小程序维护。
 - [验收记录](docs/acceptance.md)：实际检查结果、历史交付及未验证范围。
 - [测试资料说明](tests/fixtures/README.md)：离线夹具用途及自动刷新方式。

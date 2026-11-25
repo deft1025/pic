@@ -1,0 +1,531 @@
+{
+  "bd-who-is-our-friend": {
+    "source_url": "https://bookdash.org/books/who-is-our-friend/",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "downloaded_on": "2026-11-23",
+    "verified_on": "2026-11-24",
+    "edition": "2016 English public reader edition",
+    "source_file": "who-is-our-friend.md",
+    "source_sha256": "3efaf4bcda62d868f7c8bd3bbfcfdce098b914a98a78f6d07e90c3f78ca44908",
+    "source_html": "who-is-our-friend.html",
+    "source_html_sha256": "056c541e065e2dea1155a22e7133d89b2c0c0bba49d87665d590be102acaba76",
+    "images": [
+      {
+        "page_number": 0,
+        "source_file": "who-is-our-friend/source-00.jpg",
+        "source_url": "https://bookdash.org/wp-content/uploads/2016/03/who-is-our-friend_english_20160324_Page_01.jpg",
+        "sha256": "f8047f9896ba588e06aba223513b8e99f1d64dc4c6431e0bb5d1de31d3922b7d",
+        "width": 788,
+        "height": 788,
+        "bytes": 73374
+      },
+      {
+        "page_number": 1,
+        "source_file": "who-is-our-friend/source-04.jpg",
+        "source_url": "https://bookdash.org/wp-content/uploads/2016/03/who-is-our-friend_english_20160324_Page_05.jpg",
+        "sha256": "652c1bbdaf840c9afa2ae223927bc94573b9d587591ed5801aa6d16537f2f17a",
+        "width": 1575,
+        "height": 788,
+        "bytes": 83890
+      },
+      {
+        "page_number": 2,
+        "source_file": "who-is-our-friend/source-05.jpg",
+        "source_url": "https://bookdash.org/wp-content/uploads/2016/03/who-is-our-friend_english_20160324_Page_06.jpg",
+        "sha256": "4fbaf43745274a4663dfb7211a45222e2022418ae50a5c740934245a32123992",
+        "width": 1575,
+        "height": 788,
+        "bytes": 48644
+      },
+      {
+        "page_number": 3,
+        "source_file": "who-is-our-friend/source-06.jpg",
+        "source_url": "https://bookdash.org/wp-content/uploads/2016/03/who-is-our-friend_en_page6-scaled.jpg",
+        "sha256": "f4d806bee15be6da8607dfec4bd478518d208763e2d24b2b7d503937d0977032",
+        "width": 2560,
+        "height": 1280,
+        "bytes": 161600
+      },
+      {
+        "page_number": 4,
+        "source_file": "who-is-our-friend/source-07.jpg",
+        "source_url": "https://bookdash.org/wp-content/uploads/2016/03/who-is-our-friend_english_20160324_Page_08.jpg",
+        "sha256": "dd8efefd2f34b5cf25d30386c9c5a8068e6d34c7a9032fd73d87c93739205e3b",
+        "width": 1575,
+        "height": 788,
+        "bytes": 52504
+      },
+      {
+        "page_number": 5,
+        "source_file": "who-is-our-friend/source-08.jpg",
+        "source_url": "https://bookdash.org/wp-content/uploads/2016/03/who-is-our-friend_en_page8-scaled.jpg",
+        "sha256": "d426fc34cece11247487f92c153d693c1b9b20c8780bc1c43bf7fe88662a1b46",
+        "width": 2560,
+        "height": 1280,
+        "bytes": 144984
+      },
+      {
+        "page_number": 6,
+        "source_file": "who-is-our-friend/source-09.jpg",
+        "source_url": "https://bookdash.org/wp-content/uploads/2016/03/who-is-our-friend_english_20160324_Page_10.jpg",
+        "sha256": "cd734f01e6b1f84de64734f8388c0599641be3f584c814422c2a14fc5cd06cce",
+        "width": 1575,
+        "height": 788,
+        "bytes": 49535
+      },
+      {
+        "page_number": 7,
+        "source_file": "who-is-our-friend/source-10.jpg",
+        "source_url": "https://bookdash.org/wp-content/uploads/2016/03/who-is-our-friend_english_20160324_Page_11.jpg",
+        "sha256": "ecdf7e1e405a664f83e4c971eebcad9e79076868181ea65fef9196b9aa7fb7ce",
+        "width": 1575,
+        "height": 788,
+        "bytes": 55745
+      },
+      {
+        "page_number": 8,
+        "source_file": "who-is-our-friend/source-11.jpg",
+        "source_url": "https://bookdash.org/wp-content/uploads/2016/03/who-is-our-friend_english_20160324_Page_12.jpg",
+        "sha256": "d5875baa5e3acbd2229218ae5bf495fd87d8b43582817eaf54fde86031f08342",
+        "width": 1575,
+        "height": 788,
+        "bytes": 56682
+      },
+      {
+        "page_number": 9,
+        "source_file": "who-is-our-friend/source-12.jpg",
+        "source_url": "https://bookdash.org/wp-content/uploads/2016/03/who-is-our-friend_english_20160324_Page_13.jpg",
+        "sha256": "01c2e87a6aa74d4083b827a28632af9f5b85fc929dc521901172d700a38f4d89",
+        "width": 1575,
+        "height": 788,
+        "bytes": 82355
+      },
+      {
+        "page_number": 10,
+        "source_file": "who-is-our-friend/source-13.jpg",
+        "source_url": "https://bookdash.org/wp-content/uploads/2016/03/who-is-our-friend_english_20160324_Page_14.jpg",
+        "sha256": "5c3ae4965c3589949b3f55762998d2ac55db4202c1e57b6aaafa008cf4b04ecd",
+        "width": 1575,
+        "height": 788,
+        "bytes": 85490
+      },
+      {
+        "page_number": 11,
+        "source_file": "who-is-our-friend/source-14.jpg",
+        "source_url": "https://bookdash.org/wp-content/uploads/2016/03/who-is-our-friend_english_20160324_Page_15.jpg",
+        "sha256": "c2f5d8024237d3252e3f721e6cbd0789bc08f3e44bae1d02a90b3fc3fbb744f8",
+        "width": 1575,
+        "height": 788,
+        "bytes": 71015
+      },
+      {
+        "page_number": 12,
+        "source_file": "who-is-our-friend/source-15.jpg",
+        "source_url": "https://bookdash.org/wp-content/uploads/2016/03/who-is-our-friend_english_20160324_Page_16.jpg",
+        "sha256": "e50d00c875ff2a89d2c069b4df5b298f9197ec5ff86d59fe99ebbcfc3a3ddd61",
+        "width": 1575,
+        "height": 788,
+        "bytes": 66827
+      },
+      {
+        "page_number": 13,
+        "source_file": "who-is-our-friend/source-17.jpg",
+        "source_url": "https://bookdash.org/wp-content/uploads/2016/03/who-is-our-friend_english_20160324_Page_18.jpg",
+        "sha256": "976e0687779e2e711231054acf4f61dbce4f8308cf09f5cd8f35376281eb5da1",
+        "width": 788,
+        "height": 788,
+        "bytes": 42755
+      }
+    ]
+  },
+  "bd-little-sock": {
+    "source_url": "https://bookdash.org/books/little-sock-and-the-tiny-creatures/",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "downloaded_on": "2026-11-23",
+    "verified_on": "2026-11-24",
+    "edition": "2016 English public reader edition",
+    "source_file": "little-sock.md",
+    "source_sha256": "8dd4a5cb877600ad8af64b5d108fcbb9c21886f2345cab0620f32b68b484b3fb",
+    "source_html": "little-sock.html",
+    "source_html_sha256": "91da25d139ff654350a44a741c638903038e8cc721de751e9947fad7fd78ac1b",
+    "images": [
+      {
+        "page_number": 0,
+        "source_file": "little-sock/source-00.jpg",
+        "source_url": "https://bookdash.org/wp-content/uploads/2016/03/little-sock_english_20160324_Page_01.jpg",
+        "sha256": "3e835d7574f5fd13732b2ff0a648df8c02734adfdc0b5ca7eb06345caf577734",
+        "width": 788,
+        "height": 788,
+        "bytes": 77865
+      },
+      {
+        "page_number": 1,
+        "source_file": "little-sock/source-04.jpg",
+        "source_url": "https://bookdash.org/wp-content/uploads/2016/03/little-sock_english_20160324_Page_05.jpg",
+        "sha256": "949f5baa38d857e6eb880f3ba3b2e17275790cca238e95036ce4a0e1e078f360",
+        "width": 1575,
+        "height": 788,
+        "bytes": 60521
+      },
+      {
+        "page_number": 2,
+        "source_file": "little-sock/source-05.jpg",
+        "source_url": "https://bookdash.org/wp-content/uploads/2016/03/little-sock_english_20160324_Page_06.jpg",
+        "sha256": "765714f8c98b6f7b5f996417997f5ca10e13184fee48f7fdcdef002dee660ce1",
+        "width": 3150,
+        "height": 1575,
+        "bytes": 243509
+      },
+      {
+        "page_number": 3,
+        "source_file": "little-sock/source-06.jpg",
+        "source_url": "https://bookdash.org/wp-content/uploads/2016/03/little-sock_english_20160324_Page_07.jpg",
+        "sha256": "99e547124fb073fe4a11106ddcc29a821110ffefb52f33789378c6d57b03edb0",
+        "width": 1575,
+        "height": 788,
+        "bytes": 99233
+      },
+      {
+        "page_number": 4,
+        "source_file": "little-sock/source-07.jpg",
+        "source_url": "https://bookdash.org/wp-content/uploads/2016/03/little-sock_english_20160324_Page_08.jpg",
+        "sha256": "fb36afeb64a30b5dda9c661ff861c6c70b03f89a5f81715ae7837505b1759784",
+        "width": 1575,
+        "height": 788,
+        "bytes": 96612
+      },
+      {
+        "page_number": 5,
+        "source_file": "little-sock/source-08.jpg",
+        "source_url": "https://bookdash.org/wp-content/uploads/2016/03/little-sock_english_20160324_Page_09.jpg",
+        "sha256": "41c174a4ad8d036d41328eefd7bdabd7296589b2013c6c4ee5fb9a0d11873a6a",
+        "width": 1575,
+        "height": 788,
+        "bytes": 69337
+      },
+      {
+        "page_number": 6,
+        "source_file": "little-sock/source-09.jpg",
+        "source_url": "https://bookdash.org/wp-content/uploads/2016/03/little-sock_english_20160324_Page_10.jpg",
+        "sha256": "030a203ca9785d31b90652042b95b7daaf5a2f538bc831305de0ef27f729cad2",
+        "width": 1575,
+        "height": 788,
+        "bytes": 64062
+      },
+      {
+        "page_number": 7,
+        "source_file": "little-sock/source-10.jpg",
+        "source_url": "https://bookdash.org/wp-content/uploads/2016/03/little-sock_english_20160324_Page_11.jpg",
+        "sha256": "03f199a290be4626f04e14de1c34e19d74ece38f31a5697abec75e777103d0b1",
+        "width": 2221,
+        "height": 1111,
+        "bytes": 177271
+      },
+      {
+        "page_number": 8,
+        "source_file": "little-sock/source-11.jpg",
+        "source_url": "https://bookdash.org/wp-content/uploads/2016/03/little-sock_english_20160324_Page_12.jpg",
+        "sha256": "53aac57d2cddef47f1ee2147e17f7fca99d122b4d7c4adb2fd933219fa27efa4",
+        "width": 1575,
+        "height": 788,
+        "bytes": 78154
+      },
+      {
+        "page_number": 9,
+        "source_file": "little-sock/source-12.jpg",
+        "source_url": "https://bookdash.org/wp-content/uploads/2016/03/little-sock_english_20160324_Page_13.jpg",
+        "sha256": "de3a4e30611445d469e7fac6e60a3659d2ca8b14023b100fda075dce8d2acdef",
+        "width": 1497,
+        "height": 749,
+        "bytes": 50729
+      },
+      {
+        "page_number": 10,
+        "source_file": "little-sock/source-13.jpg",
+        "source_url": "https://bookdash.org/wp-content/uploads/2016/03/little-sock_english_20160324_Page_14.jpg",
+        "sha256": "c2ad83b9e55f69419e29c98e56bb4cfbd23363722a5671f50ac7691e728bc268",
+        "width": 1575,
+        "height": 788,
+        "bytes": 64642
+      },
+      {
+        "page_number": 11,
+        "source_file": "little-sock/source-14.jpg",
+        "source_url": "https://bookdash.org/wp-content/uploads/2016/03/little-sock_english_20160324_Page_15.jpg",
+        "sha256": "bee5af2f6fbbbb3ffaead6d012561218131f6d9543c63db1ca87a52c9316f594",
+        "width": 2300,
+        "height": 1150,
+        "bytes": 169185
+      },
+      {
+        "page_number": 12,
+        "source_file": "little-sock/source-15.jpg",
+        "source_url": "https://bookdash.org/wp-content/uploads/2016/03/little-sock_english_20160324_Page_16.jpg",
+        "sha256": "45343a5f38b212c01bd648b581019c56fb5e4509297209e6f32e81253a4a0df8",
+        "width": 1575,
+        "height": 788,
+        "bytes": 83394
+      }
+    ]
+  },
+  "bd-the-best-thing-ever": {
+    "source_url": "https://bookdash.org/books/the-best-thing-ever/",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "downloaded_on": "2026-11-23",
+    "verified_on": "2026-11-24",
+    "edition": "2016 English public reader edition",
+    "source_file": "the-best-thing-ever.md",
+    "source_sha256": "8b734558f20707fc98cb012d44343c27549087173f91cde52f75836a81b3e75c",
+    "source_html": "the-best-thing-ever.html",
+    "source_html_sha256": "06f3630290d24a8306338f071e87cb41b63dd9b70a31347d28d3156d7958e279",
+    "images": [
+      {
+        "page_number": 0,
+        "source_file": "the-best-thing-ever/source-00.jpg",
+        "source_url": "https://bookdash.org/wp-content/uploads/2016/04/the-best-thing-ever_english_20160409_Page_01-1.jpg",
+        "sha256": "ca1af30d13bde5bcb3eab7f643f2ef239f0dacb0bf50b2296213d2af7c6b0b1b",
+        "width": 788,
+        "height": 788,
+        "bytes": 90592
+      },
+      {
+        "page_number": 1,
+        "source_file": "the-best-thing-ever/source-01.jpg",
+        "source_url": "https://bookdash.org/wp-content/uploads/2016/04/the-best-thing-ever_english_20160409_Page_05.jpg",
+        "sha256": "ccaeed4a0089c5fbb1005c1573ffbbbe46714eb92c180dc1566b10dbe2cd0edc",
+        "width": 1575,
+        "height": 788,
+        "bytes": 85613
+      },
+      {
+        "page_number": 2,
+        "source_file": "the-best-thing-ever/source-02.jpg",
+        "source_url": "https://bookdash.org/wp-content/uploads/2016/04/the-best-thing-ever_english_20160409_Page_06.jpg",
+        "sha256": "bc18b24eb135f338284902382ee08da71f4aa630cc075baa2295710d33db646e",
+        "width": 1575,
+        "height": 788,
+        "bytes": 133584
+      },
+      {
+        "page_number": 3,
+        "source_file": "the-best-thing-ever/source-03.jpg",
+        "source_url": "https://bookdash.org/wp-content/uploads/2016/04/the-best-thing-ever_english_20160409_Page_07.jpg",
+        "sha256": "4ae518d68683a99adbc3cf673dd3f81ff7c1f0be1356249d5a7591506aa843f3",
+        "width": 1575,
+        "height": 788,
+        "bytes": 118896
+      },
+      {
+        "page_number": 4,
+        "source_file": "the-best-thing-ever/source-04.jpg",
+        "source_url": "https://bookdash.org/wp-content/uploads/2016/04/the-best-thing-ever_english_20160409_Page_08.jpg",
+        "sha256": "7f95c053213f5c6138106c852ebf539c20e19d7ef977ae0a45c5e09a2913336e",
+        "width": 1575,
+        "height": 788,
+        "bytes": 108911
+      },
+      {
+        "page_number": 5,
+        "source_file": "the-best-thing-ever/source-05.jpg",
+        "source_url": "https://bookdash.org/wp-content/uploads/2016/04/the-best-thing-ever_english_20160409_Page_09.jpg",
+        "sha256": "47c7be6ae100ff67e21655af1bec25bc784493699adab7be49546b19828a9de8",
+        "width": 1575,
+        "height": 788,
+        "bytes": 187005
+      },
+      {
+        "page_number": 6,
+        "source_file": "the-best-thing-ever/source-06.jpg",
+        "source_url": "https://bookdash.org/wp-content/uploads/2016/04/the-best-thing-ever_english_20160409_Page_10.jpg",
+        "sha256": "ad6d507f6486531e0e4e226ae3c36e312269eb8f116acc8e4c243e7e95ddc54f",
+        "width": 1575,
+        "height": 788,
+        "bytes": 115750
+      },
+      {
+        "page_number": 7,
+        "source_file": "the-best-thing-ever/source-07.jpg",
+        "source_url": "https://bookdash.org/wp-content/uploads/2016/04/the-best-thing-ever_english_20160409_Page_11.jpg",
+        "sha256": "63874d5fdac0ab6f4abee8205da3487612ff4b33bdadb100b14b940e18e58bf5",
+        "width": 1575,
+        "height": 788,
+        "bytes": 152484
+      },
+      {
+        "page_number": 8,
+        "source_file": "the-best-thing-ever/source-08.jpg",
+        "source_url": "https://bookdash.org/wp-content/uploads/2016/04/the-best-thing-ever_english_20160409_Page_12.jpg",
+        "sha256": "2e801b1e2d352043e01e4700b11c93a0fa4f2b178db2e7471e66ed2c1d7db601",
+        "width": 1575,
+        "height": 788,
+        "bytes": 222396
+      },
+      {
+        "page_number": 9,
+        "source_file": "the-best-thing-ever/source-09.jpg",
+        "source_url": "https://bookdash.org/wp-content/uploads/2016/04/the-best-thing-ever_english_20160409_Page_13.jpg",
+        "sha256": "b4fedde7451df798e58786dcf353dcc013066834628d55b425bfd191065c1637",
+        "width": 1575,
+        "height": 788,
+        "bytes": 127988
+      },
+      {
+        "page_number": 10,
+        "source_file": "the-best-thing-ever/source-10.jpg",
+        "source_url": "https://bookdash.org/wp-content/uploads/2016/04/the-best-thing-ever_english_20160409_Page_14.jpg",
+        "sha256": "719bdfb5e46d91149a0866cb9b9eb8d44c571570a7108e5f3a7ea7b4fd995c59",
+        "width": 1575,
+        "height": 788,
+        "bytes": 80383
+      },
+      {
+        "page_number": 11,
+        "source_file": "the-best-thing-ever/source-11.jpg",
+        "source_url": "https://bookdash.org/wp-content/uploads/2016/04/the-best-thing-ever_english_20160409_Page_15.jpg",
+        "sha256": "5d1f8e48fbbeeecc15eb2efab9c073509379c53a8820f67b81c994b5016d9a8b",
+        "width": 1575,
+        "height": 788,
+        "bytes": 78145
+      },
+      {
+        "page_number": 12,
+        "source_file": "the-best-thing-ever/source-12.jpg",
+        "source_url": "https://bookdash.org/wp-content/uploads/2016/04/the-best-thing-ever_english_20160409_Page_16.jpg",
+        "sha256": "569729200ef4ff9b7e7dd84560c3edf1b0951226f3fc9d4d1ccb876700f6b09d",
+        "width": 1575,
+        "height": 788,
+        "bytes": 113680
+      }
+    ]
+  },
+  "bd-sizwes-smile": {
+    "source_url": "https://bookdash.org/books/sizwes-smile/",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "downloaded_on": "2026-11-23",
+    "verified_on": "2026-11-24",
+    "edition": "2018-09-30 English ebook",
+    "source_file": "sizwes-smile.md",
+    "source_sha256": "a405ea40aeb2972fe82d91ddca14497579511ee38456ed6d7676051fc0b4fff0",
+    "source_html": "sizwes-smile.html",
+    "source_html_sha256": "8658507381d27038f582603522e04afe2b35df108bd3d8af6a9c2d1fc11fda9a",
+    "images": [
+      {
+        "page_number": 0,
+        "source_file": "sizwes-smile/source-00.jpg",
+        "source_url": "https://bookdash.org/wp-content/uploads/2014/09/sizwes-smile_english_e-book_20180930_1-1.jpg",
+        "sha256": "39eb275fc27b355d783899383f2c4aaf685dc5fa62f489a90d3688c224795e28",
+        "width": 1102,
+        "height": 1102,
+        "bytes": 102310
+      },
+      {
+        "page_number": 1,
+        "source_file": "sizwes-smile/source-01.jpg",
+        "source_url": "https://bookdash.org/wp-content/uploads/2014/09/sizwes-smile_english_e-book_20180930_5.jpg",
+        "sha256": "02e0ca21b61ff7896cc238757dd826e3e54def2347c008829fb81f9a1a26ce63",
+        "width": 2205,
+        "height": 1102,
+        "bytes": 130930
+      },
+      {
+        "page_number": 2,
+        "source_file": "sizwes-smile/source-02.jpg",
+        "source_url": "https://bookdash.org/wp-content/uploads/2014/09/sizwes-smile_english_e-book_20180930_6.jpg",
+        "sha256": "0a352c6eab0955d258947f589d57a943256c8ec5b376f7bbf1427b664fe229e8",
+        "width": 2205,
+        "height": 1102,
+        "bytes": 136134
+      },
+      {
+        "page_number": 3,
+        "source_file": "sizwes-smile/source-03.jpg",
+        "source_url": "https://bookdash.org/wp-content/uploads/2014/09/sizwes-smile_english_e-book_20180930_7.jpg",
+        "sha256": "719580d3912e1a8f1761dce0971682e9be15c56be341c0eeaaccf0558fc41c8c",
+        "width": 2205,
+        "height": 1102,
+        "bytes": 144657
+      },
+      {
+        "page_number": 4,
+        "source_file": "sizwes-smile/source-04.jpg",
+        "source_url": "https://bookdash.org/wp-content/uploads/2014/09/sizwes-smile_english_e-book_20180930_8.jpg",
+        "sha256": "71271a548359affc39e99ffe562ac99f6f249fe637e018c3b6bc52e7f6bda9ae",
+        "width": 2205,
+        "height": 1102,
+        "bytes": 152095
+      },
+      {
+        "page_number": 5,
+        "source_file": "sizwes-smile/source-05.jpg",
+        "source_url": "https://bookdash.org/wp-content/uploads/2014/09/sizwes-smile_english_e-book_20180930_9.jpg",
+        "sha256": "abd000cc12c0608ed944de546ca17195205ee75e0f4445d8423f1c2d33bd995a",
+        "width": 2205,
+        "height": 1102,
+        "bytes": 172551
+      },
+      {
+        "page_number": 6,
+        "source_file": "sizwes-smile/source-06.jpg",
+        "source_url": "https://bookdash.org/wp-content/uploads/2014/09/sizwes-smile_english_e-book_20180930_10.jpg",
+        "sha256": "490d31907889cb18846411228caf4d4402a463054d9d0f479f5d05fe63a2f4b3",
+        "width": 2205,
+        "height": 1102,
+        "bytes": 154383
+      },
+      {
+        "page_number": 7,
+        "source_file": "sizwes-smile/source-07.jpg",
+        "source_url": "https://bookdash.org/wp-content/uploads/2014/09/sizwes-smile_english_e-book_20180930_11.jpg",
+        "sha256": "d85da2a6aac0c35ecc9ca93d55b184ea640722039ae42c8ad55d33d6348fcdeb",
+        "width": 2205,
+        "height": 1102,
+        "bytes": 179730
+      },
+      {
+        "page_number": 8,
+        "source_file": "sizwes-smile/source-08.jpg",
+        "source_url": "https://bookdash.org/wp-content/uploads/2014/09/sizwes-smile_english_e-book_20180930_12.jpg",
+        "sha256": "bd5473c289267c7c64aab22fc4be96de7f8a9045e613b895594d9aff87b98731",
+        "width": 2205,
+        "height": 1102,
+        "bytes": 181736
+      },
+      {
+        "page_number": 9,
+        "source_file": "sizwes-smile/source-09.jpg",
+        "source_url": "https://bookdash.org/wp-content/uploads/2014/09/sizwes-smile_english_e-book_20180930_13.jpg",
+        "sha256": "e55e6018f341b512f82e68644111c9194e0aec7dd9f2cba0d0b2a8dd2fdb526d",
+        "width": 2205,
+        "height": 1102,
+        "bytes": 199370
+      },
+      {
+        "page_number": 10,
+        "source_file": "sizwes-smile/source-10.jpg",
+        "source_url": "https://bookdash.org/wp-content/uploads/2014/09/sizwes-smile_english_e-book_20180930_14.jpg",
+        "sha256": "d8e4eea1b1f02eaf1e03f91f2d99588aae264be25d87a76e8126b6acd72a6ce9",
+        "width": 2205,
+        "height": 1102,
+        "bytes": 171642
+      },
+      {
+        "page_number": 11,
+        "source_file": "sizwes-smile/source-11.jpg",
+        "source_url": "https://bookdash.org/wp-content/uploads/2014/09/sizwes-smile_english_e-book_20180930_15.jpg",
+        "sha256": "1be827de1cc5be5b8c571ab9a63ef0b8d4be8e072f19b66e07e4246de1e010e1",
+        "width": 2205,
+        "height": 1102,
+        "bytes": 160863
+      },
+      {
+        "page_number": 12,
+        "source_file": "sizwes-smile/source-12.jpg",
+        "source_url": "https://bookdash.org/wp-content/uploads/2014/09/sizwes-smile_english_e-book_20180930_16.jpg",
+        "sha256": "49fbc0fa14f106e9d3c76ce1a7d27826f327133aaa136a0d6dc20d3e1d195d39",
+        "width": 2205,
+        "height": 1102,
+        "bytes": 160048
+      }
+    ]
+  }
+}

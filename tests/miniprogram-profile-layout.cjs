@@ -12,10 +12,11 @@ let browser;
  const ages = [{ id: '0-2', name: '0–2 岁', description: '看图认知 · 亲子陪伴' }, { id: '3-4', name: '3–4 岁', description: '发现世界 · 快乐成长' }, { id: '5-6', name: '5–6 岁', description: '独立思考 · 自主阅读' }];
  for (const [width, height] of [[320, 568], [390, 844], [568, 320], [1366, 768]]) {
   await p.setViewportSize({ width, height });
-  for (const [scenario, selected] of [['home', false], ['shelf', false], ['shelf', true], ['shelfFavorites', true], ['shelfAccount', false], ['shelfAccount', true], ['profile', true], ['library', false], ['library', true], ['bookCard', false], ['bookCard', true], ['detail', false], ['detail', true]]) {
+  for (const [scenario, selected] of [['home', false], ['home', true], ['shelf', false], ['shelf', true], ['shelfFavorites', true], ['shelfAccount', false], ['shelfAccount', true], ['profile', true], ['library', false], ['library', true], ['bookCard', false], ['bookCard', true], ['detail', false], ['detail', true]]) {
    const page = ['shelfFavorites', 'shelfAccount'].includes(scenario) ? 'shelf' : scenario;
    const data = page === 'home' ? { featured: [], recent: [], loading: false, error: '' } : page === 'bookCard' ? { book: { id: 'book', title_zh: '很长的绘本名字也能完整显示，方便找到喜欢的故事', cover: '', reading_value: '在故事里学会等待与陪伴', page_count: 18, reading_minutes: 5, completed: selected } } : page === 'shelf' ? { loggedIn: true, profile: { id: '10000', name: '' }, needsProfile: true, busy: false, loading: false, items: [], total: 0, page: 1, pageCount: 0, error: '', loginError: '', syncError: '', ageDialog: true, firstAges: ages, firstAge: selected ? '3-4' : '', ageSaving: false } : page === 'library' ? { q: '', ages: [{ id: '', name: '全部' }, ...ages], categories: [{ id: '', name: '全部' }, { id: 'animals', name: '动物朋友' }], ageIndex: selected ? 2 : 0, categoryIndex: selected ? 1 : 0, filtersReady: true, filtersLoading: false, filterError: '', error: '', loading: false, total: 0, items: [] } : { name: '小小读者', age: '3-4', ages, ageNames: ['请选择年龄段', ...ages.map(a => a.name)], ageIndex: 2, first: false, loading: false, saving: false, error: '' };
    Object.assign(data, { avatar: selected ? 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100"><rect width="100" height="100" fill="%23fff8e4"/><text x="50" y="70" text-anchor="middle" font-size="55">📖</text></svg>'.replace('%23', '#')) : '', avatarError: false, ageLabel: '3–4 岁' });
+   if (page === 'home') data.shareOpen = selected;
    if (scenario === 'shelfAccount') Object.assign(data, { ageDialog: false, needsProfile: false, loggedIn: selected, profile: selected ? { name: 'yiyi', age: '3-4' } : null });
    if (scenario === 'shelfFavorites') Object.assign(data, { ageDialog: false, needsProfile: false, total: 17, page: 2, pageCount: 3, items: Array.from({ length: 8 }, (_, i) => ({ id: 'book-' + i, completed: i % 2 === 0, title_zh: i === 0 ? '很长的绘本名字也能完整显示，方便找到喜欢的故事' : '美好的一天', cover: '' })) });
    if (page === 'detail') {
@@ -105,6 +106,21 @@ let browser;
      check(Math.abs(buttons[0].getBoundingClientRect().width - buttons[1].getBoundingClientRect().width) < 1, 'detail action widths differ');
     } else if (page === 'home') {
      check(document.querySelector('.hero'), 'home missing');
+     const share = document.querySelector('.share-button').getBoundingClientRect(), title = document.querySelector('.hero-heading .title').getBoundingClientRect();
+     check(share.width >= 44 && share.height >= 44, 'share touch target too small');
+     check(share.left >= title.right && share.right <= innerWidth, 'share overlaps title or viewport');
+     check(Boolean(document.querySelector('.share-sheet')) === selected, 'share panel state mismatch');
+     if (selected) {
+      const panel = document.querySelector('.share-sheet'), rect = panel.getBoundingClientRect();
+      check(rect.top >= 0 && rect.bottom <= innerHeight + 1 && panel.scrollHeight <= panel.clientHeight + 1, 'share choices do not fit viewport');
+      const friend = panel.querySelector('[open-type="share"]');
+      check(Boolean(friend), 'native friend sharing missing');
+      check(panel.textContent.includes('朋友圈') && panel.textContent.includes('右上角'), 'timeline menu guidance missing');
+      for (const option of panel.querySelectorAll('button')) {
+       const r = option.getBoundingClientRect(), hit = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2);
+       check(r.width >= 44 && r.height >= 44 && option.contains(hit), 'share choice hidden or blocked by tab bar');
+      }
+     }
     } else if (page === 'bookCard') {
      check(document.querySelectorAll('.completion').length === (selected ? 2 : 0), 'completion badge mismatch');
      for (const badge of document.querySelectorAll('.completion')) {
