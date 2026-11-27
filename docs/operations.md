@@ -53,6 +53,8 @@ ASSET_CHECK_MODE=remote python3 scripts/materials.py validate --book 书ID
 
 执行自动验收时随后检查公网页面及新书双语资源；上传反馈本身不代表全部验收完成。本批结果和剩余事项写 [验收记录](acceptance.md)。素材更新刷新即可；代码变更由用户自行提交推送、按 `bash deploy.sh` 部署。小程序客户端变更需用户重新编译预览或发布，与后端、素材分开处理。
 
+网页版 `web/index.html`、JS、CSS、SVG和站点验证文件属于随Git部署的代码，不属于独立上传的绘本素材，不可随素材清理。上线后同时检查首页及 `/api/health`：健康接口只证明数据库与API可用，不能证明网页文件完整；首页404而健康接口正常时，先核对服务工作目录、`WEB_DIR`与网页文件。`go test ./internal/web ./internal/router`包含真实网页文件与页面路由检查。
+
 
 ## 小程序读完鼓励与底栏
 

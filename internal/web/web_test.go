@@ -8,6 +8,25 @@ import (
 	"testing"
 )
 
+// Use the shipped files so deleting the website cannot leave a green route test.
+func TestShippedWebsite(t *testing.T) {
+	handler := Handler(filepath.Join("..", "..", "web"))
+	for _, path := range []string{
+		"/", "/books", "/shelf", "/book/example", "/read/example",
+		"/app.js", "/styles.css", "/favicon.svg", "/assets/hero.svg",
+		"/assets/reader.css", "/assets/reader-dialogue.js",
+		"/google92a938ffcd897911.html",
+	} {
+		t.Run(path, func(t *testing.T) {
+			w := httptest.NewRecorder()
+			handler.ServeHTTP(w, httptest.NewRequest(http.MethodGet, path, nil))
+			if w.Code != http.StatusOK || w.Body.Len() == 0 {
+				t.Fatalf("shipped website %s: status=%d, bytes=%d", path, w.Code, w.Body.Len())
+			}
+		})
+	}
+}
+
 func TestGoogleVerificationFile(t *testing.T) {
 	dir := t.TempDir()
 	const name = "google0123456789abcdef.html"
