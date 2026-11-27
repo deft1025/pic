@@ -395,6 +395,137 @@ test('shelf paginates favorites in saved order, clamps after removal, and opens 
  assert.equal(shelf.data.items.length, 0);
 });
 
+test('completed shelf fetches beyond 100 books, skips unavailable books and keeps each tab page on return', async () => {
+ const favorites = Array.from({ length: 17 }, (_, i) => 'favorite-' + i);
+ const completed = Array.from({ length: 109 }, (_, i) => 'read-' + i);
+ const c = client(o => {
+  if (o.url.endsWith('/profile')) return profile;
+  if (o.url.endsWith('/favorites')) return { items: favorites };
+  if (o.url.endsWith('/completed-books')) return { items: completed };
+  const ids = new URL(o.url).searchParams.get('ids').split(',');
+  return { items: ids.filter(id => id !== 'read-3').reverse().map(id => ({ id, title_zh: id })) };
+ });
+ c.storage.set('pic-session', session);
+ const shelf = c.page('shelf'); await shelf.load(); shelf.next();
+ const select = tab => shelf.switchTab({ currentTarget: { dataset: { tab } } });
+ await select('completed');
+ assert.equal(shelf.data.total, 108); assert.equal(shelf.data.pageCount, 14);
+ assert.deepEqual([...shelf.data.items.map(b => b.id)], completed.filter(id => id !== 'read-3').slice(0, 8));
+ assert.ok(shelf.data.items.every(b => b.completed));
+ assert.ok(c.requests.some(o => o.url.includes('/api/books?') && new URL(o.url).searchParams.get('ids').split(',').length === 100));
+ shelf.next(); shelf.next(); await shelf.load();
+ assert.equal(shelf.data.shelfTab, 'completed'); assert.equal(shelf.data.page, 3);
+ let target; c.wx.navigateTo = o => target = o.url;
+ const bookID = shelf.data.items[0].id;
+ shelf.openBook({ currentTarget: { dataset: { id: bookID } } });
+ assert.equal(target, '/pages/detail/index?id=' + bookID);
+ await select('favorites'); assert.equal(shelf.data.page, 2);
+ assert.equal(shelf.data.items[0].id, 'favorite-8');
+ await select('completed'); assert.equal(shelf.data.page, 3);
+});
+
+test('completed shelf includes pending finishes, retries failed book loads and clamps when books become unavailable', async () => {
+ let fail = true, available = 10;
+ const completed = Array.from({ length: 10 }, (_, i) => 'read-' + i);
+ const c = client(o => {
+  if (o.url.endsWith('/profile')) return profile;
+  if (o.url.endsWith('/favorites')) return { items: [] };
+  if (o.url.endsWith('/completed-books')) return { items: completed };
+  if (o.url.endsWith('/events')) return { status: 503, body: { error: 'offline' } };
+  if (fail) return { status: 503, body: { error: '请重试' } };
+  const ids = new URL(o.url).searchParams.get('ids').split(',');
+  return { items: ids.filter(id => id === 'just-finished' || completed.slice(0, available).includes(id)).map(id => ({ id })) };
+ });
+ c.storage.set('pic-session', session);
+ const shelf = c.page('shelf'); await shelf.load();
+ c.state.event('just-finished', 'complete', 'c'.repeat(32));
+ await shelf.switchTab({ currentTarget: { dataset: { tab: 'completed' } } });
+ assert.equal(shelf.data.error, '请重试'); assert.equal(shelf.data.items.length, 0);
+ fail = false; await shelf.load();
+ assert.equal(shelf.data.error, ''); assert.equal(shelf.data.total, 11);
+ shelf.next(); assert.ok(shelf.data.items.some(b => b.id === 'just-finished' && b.completed));
+ available = 2; await shelf.load();
+ assert.equal(shelf.data.page, 1); assert.equal(shelf.data.total, 3);
+});
+
+test('a delayed completed shelf cannot replace favorites after switching tabs', async () => {
+ let release;
+ const c = client(o => {
+  if (o.url.endsWith('/profile')) return profile;
+  if (o.url.endsWith('/favorites')) return { items: ['favorite'] };
+  if (o.url.endsWith('/completed-books')) return { items: ['finished'] };
+  const ids = new URL(o.url).searchParams.get('ids').split(',');
+  if (ids.includes('finished')) return new Promise(resolve => release = resolve);
+  return { items: ids.map(id => ({ id })) };
+ });
+ c.storage.set('pic-session', session);
+ const shelf = c.page('shelf'); await shelf.load();
+ const pending = shelf.switchTab({ currentTarget: { dataset: { tab: 'completed' } } }); await tick();
+ await shelf.switchTab({ currentTarget: { dataset: { tab: 'favorites' } } });
+ release({ items: [{ id: 'finished' }] }); await pending;
+ assert.equal(shelf.data.shelfTab, 'favorites');
+ assert.deepEqual([...shelf.data.items.map(b => b.id)], ['favorite']);
+ assert.equal(shelf.data.loading, false); assert.equal(shelf.data.error, '');
+});
+
+test('completed shelf stays empty for guests and drops delayed books on session expiry', async () => {
+ let release;
+ const c = client(o => {
+  if (o.url.endsWith('/profile')) return profile;
+  if (o.url.endsWith('/favorites')) return { items: [] };
+  if (o.url.endsWith('/completed-books')) return { items: ['private-book'] };
+  return new Promise(resolve => release = resolve);
+ });
+ const shelf = c.page('shelf'); await shelf.load();
+ await shelf.switchTab({ currentTarget: { dataset: { tab: 'completed' } } });
+ assert.equal(c.requests.length, 0); assert.equal(shelf.data.items.length, 0);
+ c.storage.set('pic-session', session); await shelf.load();
+ const pending = shelf.switchTab({ currentTarget: { dataset: { tab: 'completed' } } }); await tick();
+ c.storage.delete('pic-session');
+ release({ items: [{ id: 'private-book' }] }); await pending;
+ assert.equal(shelf.data.loggedIn, false); assert.equal(shelf.data.total, 0);
+ assert.equal(shelf.data.shelfTab, 'favorites');
+ shelf.next(); assert.equal(shelf.data.items.length, 0);
+});
+
+test('account changes reset both shelf pages and cannot keep the previous completed list', async () => {
+ let current = profile;
+ const c = client(o => {
+  if (o.url.endsWith('/profile')) return current;
+  if (o.url.endsWith('/favorites')) return { items: Array.from({ length: 9 }, (_, i) => current.id + '-favorite-' + i) };
+  if (o.url.endsWith('/completed-books')) return { items: Array.from({ length: 9 }, (_, i) => current.id + '-read-' + i) };
+  if (o.url.endsWith('/auth/logout')) return { ok: true };
+  return { items: new URL(o.url).searchParams.get('ids').split(',').map(id => ({ id })) };
+ });
+ c.storage.set('pic-session', session);
+ const shelf = c.page('shelf'); await shelf.load(); shelf.next();
+ await shelf.switchTab({ currentTarget: { dataset: { tab: 'completed' } } }); shelf.next();
+ await c.state.logout(); current = { ...profile, id: '10001' };
+ c.storage.set('pic-session', { ...session, token: 'b'.repeat(64), user: current });
+ await shelf.load();
+ assert.equal(shelf.data.shelfTab, 'favorites'); assert.equal(shelf.data.page, 1);
+ assert.ok(shelf.data.items.every(b => b.id.startsWith('10001-favorite-')));
+ await shelf.switchTab({ currentTarget: { dataset: { tab: 'completed' } } });
+ assert.equal(shelf.data.page, 1);
+ assert.ok(shelf.data.items.every(b => b.id.startsWith('10001-read-')));
+});
+
+test('a failed favorites sync does not block the completed shelf and retry clears the sync error', async () => {
+ let fail = true;
+ const c = client(o => {
+  if (o.url.endsWith('/profile')) return profile;
+  if (o.url.endsWith('/favorites')) return fail ? { status: 503, body: { error: '收藏暂不可用' } } : { items: [] };
+  if (o.url.endsWith('/completed-books')) return { items: ['finished'] };
+  return { items: [{ id: 'finished' }] };
+ });
+ c.storage.set('pic-session', session);
+ const shelf = c.page('shelf'); await shelf.load();
+ await shelf.switchTab({ currentTarget: { dataset: { tab: 'completed' } } });
+ assert.equal(shelf.data.syncError, '收藏暂不可用'); assert.equal(shelf.data.items[0].id, 'finished');
+ fail = false; await shelf.load();
+ assert.equal(shelf.data.syncError, ''); assert.equal(shelf.data.items[0].completed, true);
+});
+
 test('shelf drops delayed private books when the account logs out during loading', async () => {
  let release;
  const c = client(o => {

@@ -46,6 +46,12 @@ def remove_typesetting(image, regions):
                 raise ValueError('文字区域背景色必须为三个0–255整数')
             solid_regions.append((x0, y0, x1, y1, color))
             continue
+        # White lettering on a reviewed coloured area needs the inverse mask.
+        # Inpaint only its light ink, retaining the surrounding paper texture.
+        if 'light_ink_threshold' in region:
+            ink = (roi > region['light_ink_threshold']).astype('uint8') * 255
+            mask[y0:y1, x0:x1] = np.maximum(mask[y0:y1, x0:x1], ink)
+            continue
         # Curved lettering can sit on watercolour edges. A reviewed absolute
         # threshold removes only the dark ink, keeping the pale painted edge.
         if 'ink_threshold' in region:

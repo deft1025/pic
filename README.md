@@ -16,7 +16,7 @@ go run ./cmd/api
 
 ## 物料与部署
 
-Codex负责逐本选材、入库、图片和双语配音制作、校验与单书打包。用户上传 `web/assets/books/书ID.tar.gz` 到 `/root/www/pic/assets/books/` 并解压，当前远程验收由人工完成。具体命令见 [操作手册](docs/operations.md)。
+Codex负责逐本选材、入库、图片和双语配音制作、校验与单书打包。用户提供SSH连接方式和目标目录后，Codex上传 `web/assets/books/书ID.tar.gz` 并解压，核对成功后删除服务器及本机对应压缩包；默认服务器目录为 `/root/www/pic/assets/books/`。公网页面及自动远程验收按用户要求另行执行。具体命令见 [操作手册](docs/operations.md)。
 
 素材域名为 `https://img.xuninfo.top/pic`，数据库保存 `/assets/…` 相对路径，API通过 `ASSET_BASE_URL` 添加前缀。素材不随Git部署，内容更新刷新即可；服务器代码由用户通过 `bash deploy.sh` 更新，小程序客户端单独编译发布。
 

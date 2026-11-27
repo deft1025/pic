@@ -6370,6 +6370,171 @@
       ]
     },
     {
+      "id": "bd-karabos-question",
+      "title_zh": "卡拉博的问题",
+      "title_original": "Karabo’s Question",
+      "author": "Liesl Jobson",
+      "illustrator": "Natalie Edwards",
+      "description_zh": "姐姐追公鸡，哥哥抛皮球，家里每个人好像都有会做的事。小小的卡拉博反复问：我会做什么，我知道什么？清爽的黑白与蓝色插画，用亲切的重复句式接住孩子的疑问，也给玩耍和慢慢长大留出空间。",
+      "reading_value": "在反复问答里，安心发现自己的成长",
+      "age_ranges": [
+        "0-2",
+        "3-4"
+      ],
+      "categories": [
+        "kindergarten",
+        "emotions",
+        "cognition"
+      ],
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "cover": "/assets/books/bd-karabos-question/cover.jpg",
+      "page_count": 12,
+      "reading_minutes": 4,
+      "featured_order": 0,
+      "published_at": "2026-11-26T10:20:03Z",
+      "publish_status": "published",
+      "content_version": "materials-6425ca5d18a5f1463e3c7318b1000aa8af30eb377581582c4a133904db8d436b",
+      "is_demo": false,
+      "license": {
+        "type": "CC BY 4.0 · 原画整理与双语翻译版",
+        "source_url": "https://bookdash.org/books/karabos-question/",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "原作《Karabo’s Question》由Book Dash发布，作者Liesl Jobson，插画Natalie Edwards，设计Marike Beyleveld。编辑Elise Varga。许可为CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。本版由小小绘本馆AI辅助中文翻译，原插画清理了英文排版，双语文字与角色气泡在阅读器呈现，封面保留原文书名。未重绘原画；不表示原作者或Book Dash为本产品背书。保留原作完整12个正文跨页。插画按本次所用印刷封面署名Natalie Edwards；当前来源网页列为Natalie Propa，两种署名原样记录，不将仓库错误拼写Leisl作为作者名。",
+        "review_status": "pending",
+        "commercial_use": true,
+        "self_hosting": true,
+        "translation_allowed": true,
+        "audio_derivative_allowed": true
+      },
+      "voices": {
+        "en": {
+          "provider": "edge-tts",
+          "voice_id": "en-US-JennyNeural",
+          "generated_at": "2026-11-26T10:25:28.387Z",
+          "review_status": "pending"
+        },
+        "zh": {
+          "provider": "edge-tts",
+          "voice_id": "zh-CN-XiaoxiaoNeural",
+          "generated_at": "2026-11-26T10:24:52.918Z",
+          "review_status": "pending"
+        }
+      },
+      "pages": [
+        {
+          "page_number": 1,
+          "image": "/assets/books/bd-karabos-question/page-001.jpg",
+          "image_alt": "姐姐张开手臂追着公鸡跑，身后的晾衣绳上挂着衣物。",
+          "text_zh": "姐姐基芙追着喔喔叫的公鸡跑。\n我会做什么？\n我知道什么？",
+          "text_original": "My sister Kifue chases roosters that crow. What do I do? What do I know?",
+          "audio_zh": "/assets/books/bd-karabos-question/audio/zh/d5b82afb246a19da/page-001.mp3",
+          "audio_original": "/assets/books/bd-karabos-question/audio/en/473a99f1086e1364/page-001.mp3"
+        },
+        {
+          "page_number": 2,
+          "image": "/assets/books/bd-karabos-question/page-002.jpg",
+          "image_alt": "哥哥站在院子里，抬手把球抛起来，身后有山和房屋。",
+          "text_zh": "哥哥卡特莱霍有一个皮球，可以抛来抛去。\n我会做什么？\n我知道什么？",
+          "text_original": "My brother Katleho has a ball to throw. What do I do? What do I know?",
+          "audio_zh": "/assets/books/bd-karabos-question/audio/zh/d5b82afb246a19da/page-002.mp3",
+          "audio_original": "/assets/books/bd-karabos-question/audio/en/473a99f1086e1364/page-002.mp3"
+        },
+        {
+          "page_number": 3,
+          "image": "/assets/books/bd-karabos-question/page-003.jpg",
+          "image_alt": "戴针织帽的表哥蹲在地上，手里拿着小铲子，面前摆着一个小盆。",
+          "text_zh": "表哥库特卢阿诺把种子种成一排。\n我会做什么？\n我知道什么？",
+          "text_original": "My cousin Kutloano plants seeds in a row. What do I do? What do I know?",
+          "audio_zh": "/assets/books/bd-karabos-question/audio/zh/d5b82afb246a19da/page-003.mp3",
+          "audio_original": "/assets/books/bd-karabos-question/audio/en/473a99f1086e1364/page-003.mp3"
+        },
+        {
+          "page_number": 4,
+          "image": "/assets/books/bd-karabos-question/page-004.jpg",
+          "image_alt": "表姐单脚站着，一只手扶着长长的锄头，身旁长着高高的植物。",
+          "text_zh": "表姐卡莫赫洛靠着锄头歇一歇。\n我会做什么？\n我知道什么？",
+          "text_original": "My cousin Kamohelo leans on her hoe. What do I do? What do I know?",
+          "audio_zh": "/assets/books/bd-karabos-question/audio/zh/d5b82afb246a19da/page-004.mp3",
+          "audio_original": "/assets/books/bd-karabos-question/audio/en/473a99f1086e1364/page-004.mp3"
+        },
+        {
+          "page_number": 5,
+          "image": "/assets/books/bd-karabos-question/page-005.jpg",
+          "image_alt": "姨妈戴着头巾坐在屋外，低头拿着布料和针线缝衣服。",
+          "text_zh": "姨妈凯罗芒有一件衣服要缝。\n我会做什么？\n我知道什么？",
+          "text_original": "My aunt Keromang has a dress to sew. What do I do? What do I know?",
+          "audio_zh": "/assets/books/bd-karabos-question/audio/zh/d5b82afb246a19da/page-005.mp3",
+          "audio_original": "/assets/books/bd-karabos-question/audio/en/473a99f1086e1364/page-005.mp3"
+        },
+        {
+          "page_number": 6,
+          "image": "/assets/books/bd-karabos-question/page-006.jpg",
+          "image_alt": "叔叔披着宽大的衣物，手里拿着木棍，身边站着一头牛。",
+          "text_zh": "叔叔科措赶着哞哞叫的牛。\n我会做什么？\n我知道什么？",
+          "text_original": "My uncle Khotso herds the cattle that low. What do I do? What do I know?",
+          "audio_zh": "/assets/books/bd-karabos-question/audio/zh/d5b82afb246a19da/page-006.mp3",
+          "audio_original": "/assets/books/bd-karabos-question/audio/en/473a99f1086e1364/page-006.mp3"
+        },
+        {
+          "page_number": 7,
+          "image": "/assets/books/bd-karabos-question/page-007.jpg",
+          "image_alt": "妈妈跪坐在屋外的地上，伸手把面前的麦子摊平，身后是石墙。",
+          "text_zh": "没有风的时候，妈妈把麦子摊开来晒。\n我会做什么？\n我知道什么？",
+          "text_original": "Mama dries wheat when the wind does not blow. What do I do? What do I know?",
+          "audio_zh": "/assets/books/bd-karabos-question/audio/zh/d5b82afb246a19da/page-007.mp3",
+          "audio_original": "/assets/books/bd-karabos-question/audio/en/473a99f1086e1364/page-007.mp3"
+        },
+        {
+          "page_number": 8,
+          "image": "/assets/books/bd-karabos-question/page-008.jpg",
+          "image_alt": "爸爸骑在一匹白马上，披着宽大的衣物，身后露出山峰。",
+          "text_zh": "爸爸骑着马，翻过雪山。\n我会做什么？\n我知道什么？",
+          "text_original": "Papa rides a horse over mountains in snow. What do I do? What do I know?",
+          "audio_zh": "/assets/books/bd-karabos-question/audio/zh/d5b82afb246a19da/page-008.mp3",
+          "audio_original": "/assets/books/bd-karabos-question/audio/en/473a99f1086e1364/page-008.mp3"
+        },
+        {
+          "page_number": 9,
+          "image": "/assets/books/bd-karabos-question/page-009.jpg",
+          "image_alt": "爷爷拿着烟斗站在白色毛驴旁边，微笑着看向前方。",
+          "text_zh": "爷爷那头慢吞吞的小毛驴，走过来，又走过去。\n我会做什么？\n我知道什么？",
+          "text_original": "Grandpa’s slow donkey walks to and fro. What do I do? What do I know?",
+          "audio_zh": "/assets/books/bd-karabos-question/audio/zh/d5b82afb246a19da/page-009.mp3",
+          "audio_original": "/assets/books/bd-karabos-question/audio/en/473a99f1086e1364/page-009.mp3"
+        },
+        {
+          "page_number": 10,
+          "image": "/assets/books/bd-karabos-question/page-010.jpg",
+          "image_alt": "奶奶披着头巾和厚厚的衣物，坐在冒着细细烟气的炉火旁。",
+          "text_zh": "奶奶一直唱着歌，唱到炉火渐渐暗下去。\n我会做什么？\n我知道什么？",
+          "text_original": "Grandma sings songs till the fire burns low. What do I do? What do I know?",
+          "audio_zh": "/assets/books/bd-karabos-question/audio/zh/d5b82afb246a19da/page-010.mp3",
+          "audio_original": "/assets/books/bd-karabos-question/audio/en/473a99f1086e1364/page-010.mp3"
+        },
+        {
+          "page_number": 11,
+          "image": "/assets/books/bd-karabos-question/page-011.jpg",
+          "image_alt": "戴针织帽的小卡拉博望着前方，嘴角微微翘起，双手向身体两侧张开。",
+          "text_zh": "你会说“好”。\n你也会说“不”。\n这些，就是你会做的！\n这些，就是你知道的！",
+          "text_original": "You know how to say yes. You know how to say no. That’s what you do! That’s what you know!",
+          "audio_zh": "/assets/books/bd-karabos-question/audio/zh/d5b82afb246a19da/page-011.mp3",
+          "audio_original": "/assets/books/bd-karabos-question/audio/en/473a99f1086e1364/page-011.mp3"
+        },
+        {
+          "page_number": 12,
+          "image": "/assets/books/bd-karabos-question/page-012.jpg",
+          "image_alt": "卡拉博赤着双脚站在中间，家人从四周伸出手，陪着孩子拍手。",
+          "text_zh": "你一表演，大家就开心地笑。\n你的事呀，是好好玩耍。\n你的事呀，是慢慢长大。",
+          "text_original": "Everyone laughs when you put on a show. Your work is to play. Your work is to grow.",
+          "audio_zh": "/assets/books/bd-karabos-question/audio/zh/d5b82afb246a19da/page-012.mp3",
+          "audio_original": "/assets/books/bd-karabos-question/audio/en/473a99f1086e1364/page-012.mp3"
+        }
+      ]
+    },
+    {
       "id": "bd-lara-the-yellow-ladybird",
       "title_zh": "黄色瓢虫拉拉",
       "title_original": "Lara the Yellow Ladybird",
@@ -8298,6 +8463,377 @@
       ]
     },
     {
+      "id": "bd-lory-dory",
+      "title_zh": "萝莉朵莉",
+      "title_original": "Lory Dory",
+      "author": "Brendon O’Neill",
+      "illustrator": "Sonia Dearling",
+      "description_zh": "睡前，爷爷讲起了一个看不见的小女孩。别人不懂她，萝莉却用画笔，把自己喜欢的世界画在身上。鲜亮的手绘故事，陪孩子聊聊被忽略的感受，以及怎样让别人认识真正的自己。",
+      "reading_value": "用喜欢的事物，表达独一无二的自己",
+      "age_ranges": [
+        "5-6"
+      ],
+      "categories": [
+        "kindergarten",
+        "emotions",
+        "bedtime"
+      ],
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "cover": "/assets/books/bd-lory-dory/cover.jpg",
+      "page_count": 12,
+      "reading_minutes": 5,
+      "featured_order": 0,
+      "published_at": "2026-11-26T10:20:03Z",
+      "publish_status": "published",
+      "content_version": "materials-c37bc8c8a7ab248fa5d0cc4cfdcc25f3add52e446b982beecaddb0186581519b",
+      "is_demo": false,
+      "license": {
+        "type": "CC BY 4.0 · 原画整理与双语翻译版",
+        "source_url": "https://bookdash.org/books/lory-dory/",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "原作《Lory Dory》由Book Dash发布，作者Brendon O’Neill，插画Sonia Dearling，设计Arthur Attwell。编辑Sarah McGregor。许可为CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。本版由小小绘本馆AI辅助中文翻译，原插画清理了英文排版，双语文字与角色气泡在阅读器呈现，封面保留原文书名。未重绘原画；不表示原作者或Book Dash为本产品背书。保留原作完整12个正文跨页。作者按封面与来源页署名Brendon O’Neill，修正旧仓库拼写Brendan。第10页按印刷版补齐开引号。",
+        "review_status": "pending",
+        "commercial_use": true,
+        "self_hosting": true,
+        "translation_allowed": true,
+        "audio_derivative_allowed": true
+      },
+      "voices": {
+        "en": {
+          "provider": "edge-tts",
+          "voice_id": "en-US-JennyNeural",
+          "generated_at": "2026-11-26T10:25:51.014Z",
+          "review_status": "pending"
+        },
+        "zh": {
+          "provider": "edge-tts",
+          "voice_id": "zh-CN-XiaoxiaoNeural",
+          "generated_at": "2026-11-26T10:25:02.816Z",
+          "review_status": "pending"
+        }
+      },
+      "pages": [
+        {
+          "page_number": 1,
+          "image": "/assets/books/bd-lory-dory/page-001.jpg",
+          "image_alt": "爷爷戴着帽子坐在床边，手里端着杯子，轻轻搂着盖着紫色被子的小女孩。",
+          "text_zh": "一天晚上，爷爷给我掖好被子。\n他的手软软的，头发稀稀的。",
+          "text_original": "One night Grandpa was tucking me in. His hands were soft and his hair was thin.",
+          "audio_zh": "/assets/books/bd-lory-dory/audio/zh/8995b1f3dc502896/page-001.mp3",
+          "audio_original": "/assets/books/bd-lory-dory/audio/en/f1aa19c11d05a71f/page-001.mp3"
+        },
+        {
+          "page_number": 2,
+          "image": "/assets/books/bd-lory-dory/page-002.jpg",
+          "image_alt": "小女孩躺在床上，爷爷坐在床边讲故事，旁边摆着红色椅子和小灯。",
+          "text_zh": "“我要给你讲一个特别的故事，\n故事里有个女孩，名叫萝莉朵莉。”",
+          "text_original": "‘I’m going to tell you a special story, about a girl named Lory Dory.’",
+          "audio_zh": "/assets/books/bd-lory-dory/audio/zh/8995b1f3dc502896/page-002.mp3",
+          "audio_original": "/assets/books/bd-lory-dory/audio/en/f1aa19c11d05a71f/page-002.mp3",
+          "dialogue": {
+            "aspect_ratio": [
+              1.998730964467005,
+              1
+            ],
+            "length": {
+              "en": 70,
+              "zh": 31
+            },
+            "text_sha256": {
+              "en": "9dfe55a4d5c84693689c652ab20e488fbcc5ffbd77e10f7f4c7d1588323db644",
+              "zh": "93a24800f497a89dad9b92170399526ff0eb9a0818c35d2636b99c291d65554e"
+            },
+            "parts": [
+              {
+                "start": {
+                  "en": 0,
+                  "zh": 0
+                },
+                "end": {
+                  "en": 70,
+                  "zh": 31
+                },
+                "speaker": {
+                  "en": "Grandpa",
+                  "zh": "爷爷"
+                },
+                "x": 5,
+                "y": 8,
+                "width": 48,
+                "target": [
+                  76,
+                  35
+                ]
+              }
+            ],
+            "text_regions": [
+              [
+                5,
+                8,
+                48,
+                55
+              ]
+            ]
+          }
+        },
+        {
+          "page_number": 3,
+          "image": "/assets/books/bd-lory-dory/page-003.jpg",
+          "image_alt": "蓝色背景中摆着一把红色椅子，椅子上没有可见的人。",
+          "text_zh": "你一点儿也看不见萝莉朵莉，\n因为她生来就是隐形的。",
+          "text_original": "You couldn’t see Lory Dory at all because she was born invisible.",
+          "audio_zh": "/assets/books/bd-lory-dory/audio/zh/8995b1f3dc502896/page-003.mp3",
+          "audio_original": "/assets/books/bd-lory-dory/audio/en/f1aa19c11d05a71f/page-003.mp3"
+        },
+        {
+          "page_number": 4,
+          "image": "/assets/books/bd-lory-dory/page-004.jpg",
+          "image_alt": "左边的雨点勾出隐形女孩的轮廓，右边的被子鼓起，露出穿着条纹袜子的脚。",
+          "text_zh": "只有雨点落在她头上时，\n或是她蜷在床上、裹着被子时，\n你才能看出萝莉的模样。",
+          "text_original": "You’d only see Lory when rain hit her head, or when she was curled under blankets in bed.",
+          "audio_zh": "/assets/books/bd-lory-dory/audio/zh/8995b1f3dc502896/page-004.mp3",
+          "audio_original": "/assets/books/bd-lory-dory/audio/en/f1aa19c11d05a71f/page-004.mp3"
+        },
+        {
+          "page_number": 5,
+          "image": "/assets/books/bd-lory-dory/page-005.jpg",
+          "image_alt": "两个戴围巾的孩子站在雪地里，右边的孩子伸手指向雪花勾出的隐形女孩。",
+          "text_zh": "孩子们玩游戏，总不带萝莉。\n他们笑话她，还给她起外号。\n“瞧，是萝莉，那个想象出来的朋友！\n她和我们不一样，她根本就不是真的！”",
+          "text_original": "Lory was left out of all the kids’ games. They teased her and they called her names. ‘Look, it’s Lory. The Imaginary Friend! She’s not like us, she’s just pretend!’",
+          "audio_zh": "/assets/books/bd-lory-dory/audio/zh/8995b1f3dc502896/page-005.mp3",
+          "audio_original": "/assets/books/bd-lory-dory/audio/en/f1aa19c11d05a71f/page-005.mp3"
+        },
+        {
+          "page_number": 6,
+          "image": "/assets/books/bd-lory-dory/page-006.jpg",
+          "image_alt": "一个戴红色帽子的男孩坐在课桌旁，望着桌上画着头像的本子和竖起的画笔。",
+          "text_zh": "一天在学校，一个男孩问她：\n“你是什么模样呀？\n只有下雪的时候，我才看得见你。”",
+          "text_original": "One day at school, a boy wanted to know: ‘How do you look? I only see you in snow.’",
+          "audio_zh": "/assets/books/bd-lory-dory/audio/zh/8995b1f3dc502896/page-006.mp3",
+          "audio_original": "/assets/books/bd-lory-dory/audio/en/f1aa19c11d05a71f/page-006.mp3",
+          "dialogue": {
+            "aspect_ratio": [
+              1.998730964467005,
+              1
+            ],
+            "length": {
+              "en": 83,
+              "zh": 40
+            },
+            "text_sha256": {
+              "en": "ff325f8efb4becfe483c1d6c025264962f400f931e558716e8f2935d542525c2",
+              "zh": "7912d77c8bddbe85505c293b5ad2025941f11003ee482fe3a299178002edd846"
+            },
+            "parts": [
+              {
+                "start": {
+                  "en": 41,
+                  "zh": 14
+                },
+                "end": {
+                  "en": 83,
+                  "zh": 40
+                },
+                "speaker": {
+                  "en": "Boy",
+                  "zh": "男孩"
+                },
+                "x": 4,
+                "y": 8,
+                "width": 48,
+                "target": [
+                  66,
+                  38
+                ]
+              }
+            ],
+            "text_regions": [
+              [
+                4,
+                8,
+                48,
+                68
+              ]
+            ]
+          }
+        },
+        {
+          "page_number": 7,
+          "image": "/assets/books/bd-lory-dory/page-007.jpg",
+          "image_alt": "一只穿红色格子袖子的手递出画笔，隐形女孩闭着眼睛的脸浮现在蓝色背景中。",
+          "text_zh": "“你能把自己画出来吗？”\n萝莉知道，她可以。\n不过，她想的画法，\n和男孩想的可不一样。",
+          "text_original": "‘Can you paint yourself?’ Lory knew that she could. But not in the same way the boy thought she would.",
+          "audio_zh": "/assets/books/bd-lory-dory/audio/zh/8995b1f3dc502896/page-007.mp3",
+          "audio_original": "/assets/books/bd-lory-dory/audio/en/f1aa19c11d05a71f/page-007.mp3"
+        },
+        {
+          "page_number": 8,
+          "image": "/assets/books/bd-lory-dory/page-008.jpg",
+          "image_alt": "蓝色背景上铺满猫、苹果、香蕉、星星和弯弯的彩色线条，下面露出女孩的眼睛。",
+          "text_zh": "萝莉把自己喜爱的一切，都画在身上，\n有身边世界里的，也有头顶天空中的。",
+          "text_original": "Lory painted her body with all that she loved from the world all around and the sky up above.",
+          "audio_zh": "/assets/books/bd-lory-dory/audio/zh/8995b1f3dc502896/page-008.mp3",
+          "audio_original": "/assets/books/bd-lory-dory/audio/en/f1aa19c11d05a71f/page-008.mp3"
+        },
+        {
+          "page_number": 9,
+          "image": "/assets/books/bd-lory-dory/page-009.jpg",
+          "image_alt": "白色背景上印着红、黄、蓝三色的脚印，从左下方向画面中间延伸。",
+          "text_zh": "每天，萝莉都自豪地给自己画画，\n让藏在心里的那个自己，被大家看见。",
+          "text_original": "She painted herself every day with such pride, to bring out the person who she was inside.",
+          "audio_zh": "/assets/books/bd-lory-dory/audio/zh/8995b1f3dc502896/page-009.mp3",
+          "audio_original": "/assets/books/bd-lory-dory/audio/en/f1aa19c11d05a71f/page-009.mp3"
+        },
+        {
+          "page_number": 10,
+          "image": "/assets/books/bd-lory-dory/page-010.jpg",
+          "image_alt": "身上画满彩色图案的萝莉微笑着站在蓝色地面上，身边长着细细的小花。",
+          "text_zh": "“我知道，我是隐形的，很难被看见。\n所以我画出这些画，\n让你们认识真正的我。”",
+          "text_original": "‘I know I’m invisible and hard to see. So I painted these pictures to show the real me.’",
+          "audio_zh": "/assets/books/bd-lory-dory/audio/zh/8995b1f3dc502896/page-010.mp3",
+          "audio_original": "/assets/books/bd-lory-dory/audio/en/f1aa19c11d05a71f/page-010.mp3",
+          "dialogue": {
+            "aspect_ratio": [
+              1.998730964467005,
+              1
+            ],
+            "length": {
+              "en": 88,
+              "zh": 39
+            },
+            "text_sha256": {
+              "en": "7f69293cc21dfdf57c459e27190f59b99e901bdc44ec99c6b45b88341c981c15",
+              "zh": "adf8d9ccd51eb34fa8739a8e8c1539573bea9bd0d0f84f96f7790361aed3381a"
+            },
+            "parts": [
+              {
+                "start": {
+                  "en": 0,
+                  "zh": 0
+                },
+                "end": {
+                  "en": 88,
+                  "zh": 39
+                },
+                "speaker": {
+                  "en": "Lory",
+                  "zh": "萝莉"
+                },
+                "x": 5,
+                "y": 45,
+                "width": 46,
+                "target": [
+                  71,
+                  33
+                ]
+              }
+            ],
+            "text_regions": [
+              [
+                5,
+                45,
+                46,
+                44
+              ]
+            ]
+          }
+        },
+        {
+          "page_number": 11,
+          "image": "/assets/books/bd-lory-dory/page-011.jpg",
+          "image_alt": "小女孩从紫色被子里探出头来，爷爷站在床尾，两个人隔着床相望。",
+          "text_zh": "“爷爷，这是不是你编的呀？\n这个故事是真的吗？”\n“萝莉是真的，\n就和你、和我一样真实。”",
+          "text_original": "‘Are you making this up, Gramps? Is this story true?’ ‘Lory is real – real as me, real as you.’",
+          "audio_zh": "/assets/books/bd-lory-dory/audio/zh/8995b1f3dc502896/page-011.mp3",
+          "audio_original": "/assets/books/bd-lory-dory/audio/en/f1aa19c11d05a71f/page-011.mp3",
+          "dialogue": {
+            "aspect_ratio": [
+              1.998730964467005,
+              1
+            ],
+            "length": {
+              "en": 95,
+              "zh": 45
+            },
+            "text_sha256": {
+              "en": "09618c1c24e2645aac6e3a94899ede259e4394eb6c12de39926b0cec985a2cb3",
+              "zh": "a7e5cd9c197e64aa37c697c2e58664d810dee64e90f4c68a004b9883474d137a"
+            },
+            "parts": [
+              {
+                "start": {
+                  "en": 0,
+                  "zh": 0
+                },
+                "end": {
+                  "en": 53,
+                  "zh": 24
+                },
+                "speaker": {
+                  "en": "Girl",
+                  "zh": "小女孩"
+                },
+                "x": 5,
+                "y": 7,
+                "width": 44,
+                "target": [
+                  88,
+                  44
+                ]
+              },
+              {
+                "start": {
+                  "en": 54,
+                  "zh": 25
+                },
+                "end": {
+                  "en": 95,
+                  "zh": 45
+                },
+                "speaker": {
+                  "en": "Grandpa",
+                  "zh": "爷爷"
+                },
+                "x": 5,
+                "y": 52,
+                "width": 45,
+                "target": [
+                  69,
+                  34
+                ]
+              }
+            ],
+            "text_regions": [
+              [
+                5,
+                7,
+                44,
+                42
+              ],
+              [
+                5,
+                52,
+                45,
+                39
+              ]
+            ]
+          }
+        },
+        {
+          "page_number": 12,
+          "image": "/assets/books/bd-lory-dory/page-012.jpg",
+          "image_alt": "小女孩独自躺在床上，房门开着，门外的地板和墙边透出彩色的光。",
+          "text_zh": "爷爷走后，我也不敢肯定，\n可我好像看见了萝莉，就在我的门外。",
+          "text_original": "When Grandpa had left me, I can’t quite be sure, but I think I saw Lory just outside my door.",
+          "audio_zh": "/assets/books/bd-lory-dory/audio/zh/8995b1f3dc502896/page-012.mp3",
+          "audio_original": "/assets/books/bd-lory-dory/audio/en/f1aa19c11d05a71f/page-012.mp3"
+        }
+      ]
+    },
+    {
       "id": "bd-malis-friend",
       "title_zh": "马里的新朋友",
       "title_original": "Mali’s Friend",
@@ -8551,6 +9087,1158 @@
                   34
                 ]
               }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "bd-mrs-penguins-palace",
+      "title_zh": "企鹅妈妈的完美宫殿",
+      "title_original": "Mrs Penguin’s Perfect Palace",
+      "author": "Helen Brain",
+      "illustrator": "Celeste Beckerling",
+      "description_zh": "企鹅妈妈想要一个家。沙堡被海水冲走，石屋又被风吹倒，企鹅一家累了，也着急了。海滩上的旧木头、渔网和塑料带来新主意。跟着一家人反复尝试，聊聊分工、挫折和一起完成一件事的心情。",
+      "reading_value": "一起想办法，把各自的小力量合起来",
+      "age_ranges": [
+        "3-4",
+        "5-6"
+      ],
+      "categories": [
+        "kindergarten",
+        "emotions",
+        "animals"
+      ],
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "cover": "/assets/books/bd-mrs-penguins-palace/cover.jpg",
+      "page_count": 12,
+      "reading_minutes": 7,
+      "featured_order": 0,
+      "published_at": "2026-11-26T10:20:03Z",
+      "publish_status": "published",
+      "content_version": "materials-284e51266b30c727de664e0b73df3eae4d3917e6bd54c0f7edf05858048278ba",
+      "is_demo": false,
+      "license": {
+        "type": "CC BY 4.0 · 原画整理与双语翻译版",
+        "source_url": "https://bookdash.org/books/mrs-penguins-perfect-palace/",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "原作《Mrs Penguin’s Perfect Palace》由Book Dash发布，作者Helen Brain，插画Celeste Beckerling，设计Jennifer Jacobs。许可为CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。本版由小小绘本馆AI辅助中文翻译，原插画清理了英文排版，双语文字与角色气泡在阅读器呈现，封面保留原文书名。未重绘原画；不表示原作者或Book Dash为本产品背书。保留原作完整12个正文跨页。插画按本次印刷封面完整署名Celeste Beckerling；英文修复旧网页丢失引号和句间空格，不改写故事。",
+        "review_status": "pending",
+        "commercial_use": true,
+        "self_hosting": true,
+        "translation_allowed": true,
+        "audio_derivative_allowed": true
+      },
+      "voices": {
+        "en": {
+          "provider": "edge-tts",
+          "voice_id": "en-US-JennyNeural",
+          "generated_at": "2026-11-26T10:25:52.089Z",
+          "review_status": "pending"
+        },
+        "zh": {
+          "provider": "edge-tts",
+          "voice_id": "zh-CN-XiaoxiaoNeural",
+          "generated_at": "2026-11-26T10:25:06.828Z",
+          "review_status": "pending"
+        }
+      },
+      "pages": [
+        {
+          "page_number": 1,
+          "image": "/assets/books/bd-mrs-penguins-palace/page-001.jpg",
+          "image_alt": "企鹅妈妈戴着黄色针织帽，张开翅膀说话；企鹅爸爸和孩子们围在她身旁。",
+          "text_zh": "“真想有一座房子呀！”企鹅妈妈说，\n“我不喜欢住在垃圾堆里。”\n“亲爱的，”企鹅爸爸说，\n“我们给你造一座宫殿。”",
+          "text_original": "“I wish I had a HOUSE!” said Mrs Penguin. “I don’t like living in rubbish.” “Dear Mrs Penguin,” said Papa Penguin. “We will build you a palace.”",
+          "audio_zh": "/assets/books/bd-mrs-penguins-palace/audio/zh/e096b2b9a382296b/page-001.mp3",
+          "audio_original": "/assets/books/bd-mrs-penguins-palace/audio/en/ba6cefd4e410901a/page-001.mp3",
+          "dialogue": {
+            "aspect_ratio": [
+              2,
+              1
+            ],
+            "length": {
+              "en": 144,
+              "zh": 57
+            },
+            "text_sha256": {
+              "en": "04bc1db9605e415c873e9be9980afc8312cfd3baf7aa84bc9d67ad7aba7448b2",
+              "zh": "2bce9d9d99ff450b721d1cc84026dcd85797a7cb02063bd4debfcd6133a70caa"
+            },
+            "parts": [
+              {
+                "start": {
+                  "en": 0,
+                  "zh": 0
+                },
+                "end": {
+                  "en": 23,
+                  "zh": 11
+                },
+                "speaker": {
+                  "en": "Mrs Penguin",
+                  "zh": "企鹅妈妈"
+                },
+                "x": 3,
+                "y": 3,
+                "width": 43,
+                "target": [
+                  30,
+                  57
+                ]
+              },
+              {
+                "start": {
+                  "en": 42,
+                  "zh": 18
+                },
+                "end": {
+                  "en": 75,
+                  "zh": 31
+                },
+                "speaker": {
+                  "en": "Mrs Penguin",
+                  "zh": "企鹅妈妈"
+                },
+                "x": 3,
+                "y": 3,
+                "width": 43,
+                "target": [
+                  30,
+                  57
+                ]
+              },
+              {
+                "start": {
+                  "en": 76,
+                  "zh": 32
+                },
+                "end": {
+                  "en": 95,
+                  "zh": 38
+                },
+                "speaker": {
+                  "en": "Papa Penguin",
+                  "zh": "企鹅爸爸"
+                },
+                "x": 53,
+                "y": 2,
+                "width": 44,
+                "target": [
+                  74,
+                  44
+                ]
+              },
+              {
+                "start": {
+                  "en": 115,
+                  "zh": 45
+                },
+                "end": {
+                  "en": 144,
+                  "zh": 57
+                },
+                "speaker": {
+                  "en": "Papa Penguin",
+                  "zh": "企鹅爸爸"
+                },
+                "x": 53,
+                "y": 2,
+                "width": 44,
+                "target": [
+                  74,
+                  44
+                ]
+              }
+            ],
+            "text_regions": [
+              [
+                3,
+                3,
+                43,
+                26
+              ],
+              [
+                53,
+                2,
+                44,
+                25
+              ]
+            ]
+          }
+        },
+        {
+          "page_number": 2,
+          "image": "/assets/books/bd-mrs-penguins-palace/page-002.jpg",
+          "image_alt": "四个小画面里，姐姐挠着身体，哥哥拿着卷尺，小咕咕张开翅膀，妈妈蹲在沙地上干活。",
+          "text_zh": "企鹅一家动手干起来。\n“沙子弄得我好痒。”姐姐嘟囔着。\n“尺寸不对。”哥哥说。\n“我饿了。”小咕咕说。\n企鹅妈妈叹了口气，活儿全是她一个人在干。",
+          "text_original": "So the Penguin family set to work. “The sand is making me itch,” grumbled Sissie. “The measurements are wrong,” said Boetie. “I’m hungry,” said Gobbles. Mrs Penguin sighed. She was doing all the work.",
+          "audio_zh": "/assets/books/bd-mrs-penguins-palace/audio/zh/e096b2b9a382296b/page-002.mp3",
+          "audio_original": "/assets/books/bd-mrs-penguins-palace/audio/en/ba6cefd4e410901a/page-002.mp3",
+          "dialogue": {
+            "aspect_ratio": [
+              2,
+              1
+            ],
+            "length": {
+              "en": 200,
+              "zh": 72
+            },
+            "text_sha256": {
+              "en": "f5e5a847b3c13f9d6d996d010dbe1175af91f03f3d0405df018eba535dac9405",
+              "zh": "3d134d464157a8b31ae0d2fa6c64ef73d4dc7f952a9639339f2566939249f402"
+            },
+            "parts": [
+              {
+                "start": {
+                  "en": 35,
+                  "zh": 11
+                },
+                "end": {
+                  "en": 64,
+                  "zh": 21
+                },
+                "speaker": {
+                  "en": "Sissie",
+                  "zh": "姐姐"
+                },
+                "x": 3,
+                "y": 3,
+                "width": 30,
+                "target": [
+                  38,
+                  33
+                ]
+              },
+              {
+                "start": {
+                  "en": 82,
+                  "zh": 28
+                },
+                "end": {
+                  "en": 111,
+                  "zh": 35
+                },
+                "speaker": {
+                  "en": "Boetie",
+                  "zh": "哥哥"
+                },
+                "x": 23,
+                "y": 54,
+                "width": 34,
+                "target": [
+                  16,
+                  70
+                ]
+              },
+              {
+                "start": {
+                  "en": 125,
+                  "zh": 40
+                },
+                "end": {
+                  "en": 138,
+                  "zh": 46
+                },
+                "speaker": {
+                  "en": "Gobbles",
+                  "zh": "小咕咕"
+                },
+                "x": 53,
+                "y": 2,
+                "width": 26,
+                "target": [
+                  86,
+                  28
+                ]
+              }
+            ],
+            "text_regions": [
+              [
+                3,
+                3,
+                30,
+                38
+              ],
+              [
+                23,
+                54,
+                34,
+                34
+              ],
+              [
+                53,
+                2,
+                26,
+                30
+              ]
+            ]
+          }
+        },
+        {
+          "page_number": 3,
+          "image": "/assets/books/bd-mrs-penguins-palace/page-003.jpg",
+          "image_alt": "左边的黄色沙堡有小旗和贝壳装饰，右边的海浪冲过沙堡，企鹅一家挤在一起。",
+          "text_zh": "沙堡终于造好了。\n可是，潮水涌上来，把它冲走了。\n“我们再试一次。”企鹅爸爸说。",
+          "text_original": "At last the castle was finished. But the tide came in and washed it away. “We’ll try again,” said Papa Penguin.",
+          "audio_zh": "/assets/books/bd-mrs-penguins-palace/audio/zh/e096b2b9a382296b/page-003.mp3",
+          "audio_original": "/assets/books/bd-mrs-penguins-palace/audio/en/ba6cefd4e410901a/page-003.mp3",
+          "dialogue": {
+            "aspect_ratio": [
+              2,
+              1
+            ],
+            "length": {
+              "en": 111,
+              "zh": 40
+            },
+            "text_sha256": {
+              "en": "681265b0e070741b6230089a0b02508f059fe0caec83d3c348a86dbfa2c15623",
+              "zh": "b721f6092319c0d27d9bba51c013e6ee5e60af23229da1896cb093d5ef79773a"
+            },
+            "parts": [
+              {
+                "start": {
+                  "en": 74,
+                  "zh": 25
+                },
+                "end": {
+                  "en": 92,
+                  "zh": 34
+                },
+                "speaker": {
+                  "en": "Papa Penguin",
+                  "zh": "企鹅爸爸"
+                },
+                "x": 53,
+                "y": 2,
+                "width": 43,
+                "target": [
+                  79,
+                  52
+                ]
+              }
+            ],
+            "text_regions": [
+              [
+                53,
+                2,
+                43,
+                27
+              ]
+            ]
+          }
+        },
+        {
+          "page_number": 4,
+          "image": "/assets/books/bd-mrs-penguins-palace/page-004.jpg",
+          "image_alt": "企鹅一家搬运石头，左边有企鹅抱着一块大石头，右边有小推车和一堆石块。",
+          "text_zh": "“孩子们，来呀！我们用石头，给妈妈造一座大房子。”\n企鹅一家又动手干起来。",
+          "text_original": "“Come children, we’ll build Mama a mansion from stone.” So the Penguin family set to work.",
+          "audio_zh": "/assets/books/bd-mrs-penguins-palace/audio/zh/e096b2b9a382296b/page-004.mp3",
+          "audio_original": "/assets/books/bd-mrs-penguins-palace/audio/en/ba6cefd4e410901a/page-004.mp3",
+          "dialogue": {
+            "aspect_ratio": [
+              2,
+              1
+            ],
+            "length": {
+              "en": 90,
+              "zh": 37
+            },
+            "text_sha256": {
+              "en": "478aac89693719fa0e3e03c373c719bc9cdf5f56f9c446d0011deb48379529e4",
+              "zh": "4d2240fea2cd3fba8096f48620aea5d810008a96c4facdbf0ec4373807ecac8b"
+            },
+            "parts": [
+              {
+                "start": {
+                  "en": 0,
+                  "zh": 0
+                },
+                "end": {
+                  "en": 55,
+                  "zh": 25
+                },
+                "speaker": {
+                  "en": "Papa Penguin",
+                  "zh": "企鹅爸爸"
+                },
+                "x": 3,
+                "y": 3,
+                "width": 44,
+                "target": [
+                  9,
+                  55
+                ]
+              }
+            ],
+            "text_regions": [
+              [
+                3,
+                3,
+                44,
+                29
+              ]
+            ]
+          }
+        },
+        {
+          "page_number": 5,
+          "image": "/assets/books/bd-mrs-penguins-palace/page-005.jpg",
+          "image_alt": "姐姐托着高高的一摞石头，哥哥被卷尺缠住，小咕咕张开翅膀，旁边放着小玩具。",
+          "text_zh": "“石头好重呀。”姐姐嘟囔着。\n“尺寸不对。”哥哥说。\n“我还是饿。”小咕咕说。",
+          "text_original": "“The stones are heavy,” grumbled Sissie. “The measurements are wrong,” said Boetie. “I’m still hungry,” said Gobbles.",
+          "audio_zh": "/assets/books/bd-mrs-penguins-palace/audio/zh/e096b2b9a382296b/page-005.mp3",
+          "audio_original": "/assets/books/bd-mrs-penguins-palace/audio/en/ba6cefd4e410901a/page-005.mp3",
+          "dialogue": {
+            "aspect_ratio": [
+              2,
+              1
+            ],
+            "length": {
+              "en": 117,
+              "zh": 39
+            },
+            "text_sha256": {
+              "en": "0423adf5b77cffc6b114b29835dd48e91656d42af44f8eb4a8a23f3cb6c8a825",
+              "zh": "7e5e895bc0692e529a3f37d05622d277d1fa402d0964e8305413e8eb8f9f1080"
+            },
+            "parts": [
+              {
+                "start": {
+                  "en": 0,
+                  "zh": 0
+                },
+                "end": {
+                  "en": 23,
+                  "zh": 8
+                },
+                "speaker": {
+                  "en": "Sissie",
+                  "zh": "姐姐"
+                },
+                "x": 3,
+                "y": 3,
+                "width": 24,
+                "target": [
+                  31,
+                  31
+                ]
+              },
+              {
+                "start": {
+                  "en": 41,
+                  "zh": 15
+                },
+                "end": {
+                  "en": 70,
+                  "zh": 22
+                },
+                "speaker": {
+                  "en": "Boetie",
+                  "zh": "哥哥"
+                },
+                "x": 22,
+                "y": 59,
+                "width": 28,
+                "target": [
+                  15,
+                  72
+                ]
+              },
+              {
+                "start": {
+                  "en": 84,
+                  "zh": 27
+                },
+                "end": {
+                  "en": 103,
+                  "zh": 34
+                },
+                "speaker": {
+                  "en": "Gobbles",
+                  "zh": "小咕咕"
+                },
+                "x": 56,
+                "y": 3,
+                "width": 41,
+                "target": [
+                  72,
+                  52
+                ]
+              }
+            ],
+            "text_regions": [
+              [
+                3,
+                3,
+                24,
+                33
+              ],
+              [
+                22,
+                59,
+                28,
+                31
+              ],
+              [
+                56,
+                3,
+                41,
+                26
+              ]
+            ]
+          }
+        },
+        {
+          "page_number": 6,
+          "image": "/assets/books/bd-mrs-penguins-palace/page-006.jpg",
+          "image_alt": "左边的石头房子在风中晃动，右边的企鹅妈妈皱着眉，头顶画着红色的生气线条。",
+          "text_zh": "房子终于造好了。\n可是，大风吹过来，又把它吹倒了。\n企鹅妈妈生气了。\n“我再也不干了！”她说。",
+          "text_original": "At last it was finished. But the wind came up and blew it over. Mrs Penguin was cross. “I’m not doing any more work,” she said.",
+          "audio_zh": "/assets/books/bd-mrs-penguins-palace/audio/zh/e096b2b9a382296b/page-006.mp3",
+          "audio_original": "/assets/books/bd-mrs-penguins-palace/audio/en/ba6cefd4e410901a/page-006.mp3",
+          "dialogue": {
+            "aspect_ratio": [
+              2,
+              1
+            ],
+            "length": {
+              "en": 127,
+              "zh": 47
+            },
+            "text_sha256": {
+              "en": "3f69c209f379b93c838eb90af655ec0935091bd6eb6e642abd811fe25b6ea3fc",
+              "zh": "857760c62cbfdfb399714614eec731a95c3d2141ff3a6db9d9c6c4aec5db8da0"
+            },
+            "parts": [
+              {
+                "start": {
+                  "en": 87,
+                  "zh": 35
+                },
+                "end": {
+                  "en": 117,
+                  "zh": 44
+                },
+                "speaker": {
+                  "en": "Mrs Penguin",
+                  "zh": "企鹅妈妈"
+                },
+                "x": 52,
+                "y": 65,
+                "width": 44,
+                "target": [
+                  79,
+                  44
+                ]
+              }
+            ],
+            "text_regions": [
+              [
+                52,
+                65,
+                44,
+                30
+              ]
+            ]
+          }
+        },
+        {
+          "page_number": 7,
+          "image": "/assets/books/bd-mrs-penguins-palace/page-007.jpg",
+          "image_alt": "左边的爸爸和哥哥姐姐站在一起，哥哥垂着头；右边的妈妈低头抱着小咕咕。",
+          "text_zh": "“我们再试一次。”爸爸说。\n“我什么办法也想不出来。”姐姐说，“太难了。”\n“我们没有水泥。”哥哥说，“没有水泥，就造不好房子。”\n“我饿了。”小咕咕说。\n企鹅妈妈叹了口气，看来，她永远也住不上自己的家了。",
+          "text_original": "“We’ll try again,” said Papa. “I can’t think of anything,” said Sisi. “It’s too hard.” “We haven’t got any cement,” said Boetie. “You can’t build a proper house without cement.” “I’m hungry,” said Gobbles. Mrs Penguin sighed. She was never going to get her home.",
+          "audio_zh": "/assets/books/bd-mrs-penguins-palace/audio/zh/e096b2b9a382296b/page-007.mp3",
+          "audio_original": "/assets/books/bd-mrs-penguins-palace/audio/en/ba6cefd4e410901a/page-007.mp3",
+          "dialogue": {
+            "aspect_ratio": [
+              2,
+              1
+            ],
+            "length": {
+              "en": 262,
+              "zh": 103
+            },
+            "text_sha256": {
+              "en": "e120608eecb129f40a68c9d2f3294924c3f6c180e239f2f4aee08f863ccf7fae",
+              "zh": "e7b9812f85fc19a88e7b094da61f0f339997701273844e07c90c3eb2420dad03"
+            },
+            "parts": [
+              {
+                "start": {
+                  "en": 0,
+                  "zh": 0
+                },
+                "end": {
+                  "en": 18,
+                  "zh": 9
+                },
+                "speaker": {
+                  "en": "Papa Penguin",
+                  "zh": "企鹅爸爸"
+                },
+                "x": 3,
+                "y": 2,
+                "width": 44,
+                "target": [
+                  11,
+                  39
+                ]
+              },
+              {
+                "start": {
+                  "en": 30,
+                  "zh": 14
+                },
+                "end": {
+                  "en": 58,
+                  "zh": 27
+                },
+                "speaker": {
+                  "en": "Sissie",
+                  "zh": "姐姐"
+                },
+                "x": 17,
+                "y": 24,
+                "width": 35,
+                "target": [
+                  27,
+                  74
+                ]
+              },
+              {
+                "start": {
+                  "en": 70,
+                  "zh": 31
+                },
+                "end": {
+                  "en": 86,
+                  "zh": 37
+                },
+                "speaker": {
+                  "en": "Sissie",
+                  "zh": "姐姐"
+                },
+                "x": 17,
+                "y": 24,
+                "width": 35,
+                "target": [
+                  27,
+                  74
+                ]
+              },
+              {
+                "start": {
+                  "en": 87,
+                  "zh": 38
+                },
+                "end": {
+                  "en": 115,
+                  "zh": 47
+                },
+                "speaker": {
+                  "en": "Boetie",
+                  "zh": "哥哥"
+                },
+                "x": 24,
+                "y": 4,
+                "width": 31,
+                "target": [
+                  38,
+                  61
+                ]
+              },
+              {
+                "start": {
+                  "en": 129,
+                  "zh": 51
+                },
+                "end": {
+                  "en": 177,
+                  "zh": 65
+                },
+                "speaker": {
+                  "en": "Boetie",
+                  "zh": "哥哥"
+                },
+                "x": 24,
+                "y": 4,
+                "width": 31,
+                "target": [
+                  38,
+                  61
+                ]
+              },
+              {
+                "start": {
+                  "en": 178,
+                  "zh": 66
+                },
+                "end": {
+                  "en": 191,
+                  "zh": 72
+                },
+                "speaker": {
+                  "en": "Gobbles",
+                  "zh": "小咕咕"
+                },
+                "x": 53,
+                "y": 3,
+                "width": 44,
+                "target": [
+                  72,
+                  61
+                ]
+              }
+            ],
+            "text_regions": [
+              [
+                3,
+                2,
+                44,
+                21
+              ],
+              [
+                17,
+                24,
+                35,
+                35
+              ],
+              [
+                24,
+                4,
+                31,
+                35
+              ],
+              [
+                53,
+                3,
+                44,
+                32
+              ]
+            ]
+          }
+        },
+        {
+          "page_number": 8,
+          "image": "/assets/books/bd-mrs-penguins-palace/page-008.jpg",
+          "image_alt": "企鹅妈妈站在堆着旧木头、塑料和其他杂物的海滩上，先皱眉张嘴，再转头思考。",
+          "text_zh": "“看看这一地乱七八糟的东西！”她说。\n忽然，企鹅妈妈有了个主意。",
+          "text_original": "“Just look at all this mess,” she said. Then Mrs Penguin had an idea.",
+          "audio_zh": "/assets/books/bd-mrs-penguins-palace/audio/zh/e096b2b9a382296b/page-008.mp3",
+          "audio_original": "/assets/books/bd-mrs-penguins-palace/audio/en/ba6cefd4e410901a/page-008.mp3",
+          "dialogue": {
+            "aspect_ratio": [
+              2,
+              1
+            ],
+            "length": {
+              "en": 69,
+              "zh": 32
+            },
+            "text_sha256": {
+              "en": "045acecdaf706ad172df8ac9aed8ceed44484b56454c4330336c9566524d8454",
+              "zh": "1fcf6a3db89c403c0f422c86eeac3613d7b4219dafa466f81073dc47a1b52f51"
+            },
+            "parts": [
+              {
+                "start": {
+                  "en": 0,
+                  "zh": 0
+                },
+                "end": {
+                  "en": 29,
+                  "zh": 15
+                },
+                "speaker": {
+                  "en": "Mrs Penguin",
+                  "zh": "企鹅妈妈"
+                },
+                "x": 3,
+                "y": 4,
+                "width": 42,
+                "target": [
+                  42,
+                  77
+                ]
+              }
+            ],
+            "text_regions": [
+              [
+                3,
+                4,
+                42,
+                29
+              ]
+            ]
+          }
+        },
+        {
+          "page_number": 9,
+          "image": "/assets/books/bd-mrs-penguins-palace/page-009.jpg",
+          "image_alt": "哥哥抱来一摞木头，姐姐拖着渔网，小咕咕拉着装了塑料的小车，爸爸和妈妈一起忙碌。",
+          "text_zh": "“哥哥，去找木头。”她说。\n“姐姐，去找渔网。\n小咕咕，捡些塑料。\n爸爸，把锤子拿来。”\n他们忙了一整天。",
+          "text_original": "“Boetie, fetch wood,” she said. “Sissie, find nets.” “Gobbles, pick up plastic. Papa, fetch the hammer.” All day they worked.",
+          "audio_zh": "/assets/books/bd-mrs-penguins-palace/audio/zh/e096b2b9a382296b/page-009.mp3",
+          "audio_original": "/assets/books/bd-mrs-penguins-palace/audio/en/ba6cefd4e410901a/page-009.mp3"
+        },
+        {
+          "page_number": 10,
+          "image": "/assets/books/bd-mrs-penguins-palace/page-010.jpg",
+          "image_alt": "左边的姐姐抹着眼泪，哥哥被卷尺缠住，妈妈继续干活；右边的小咕咕趴在沙地上。",
+          "text_zh": "“我累了。”姐姐说。\n“接着干吧。”妈妈说。\n“尺寸不对。”哥哥说。\n“接着干吧。”妈妈说。\n“我还是饿。”小咕咕说。\n“接着干吧。”妈妈说。",
+          "text_original": "“I’m tired,” said Sissie. “Keep working,” said Mama. “The measurements are wrong,” said Boetie. “Keep working,” said Mama. “I’m still hungry,” said Gobbles. “Keep working,” said Mama.",
+          "audio_zh": "/assets/books/bd-mrs-penguins-palace/audio/zh/e096b2b9a382296b/page-010.mp3",
+          "audio_original": "/assets/books/bd-mrs-penguins-palace/audio/en/ba6cefd4e410901a/page-010.mp3",
+          "dialogue": {
+            "aspect_ratio": [
+              2,
+              1
+            ],
+            "length": {
+              "en": 183,
+              "zh": 71
+            },
+            "text_sha256": {
+              "en": "994b96500b29b0032ba5e310181dc9749e807e21f575e7b0418f3dffd81f1ed8",
+              "zh": "76d5438ba4b7f0f96b96ee7849b9c42a592c22c46b767490f47d29fe05b98344"
+            },
+            "parts": [
+              {
+                "start": {
+                  "en": 0,
+                  "zh": 0
+                },
+                "end": {
+                  "en": 12,
+                  "zh": 6
+                },
+                "speaker": {
+                  "en": "Sissie",
+                  "zh": "姐姐"
+                },
+                "x": 3,
+                "y": 2,
+                "width": 27,
+                "target": [
+                  12,
+                  61
+                ]
+              },
+              {
+                "start": {
+                  "en": 26,
+                  "zh": 11
+                },
+                "end": {
+                  "en": 41,
+                  "zh": 18
+                },
+                "speaker": {
+                  "en": "Mama",
+                  "zh": "企鹅妈妈"
+                },
+                "x": 15,
+                "y": 5,
+                "width": 31,
+                "target": [
+                  26,
+                  72
+                ]
+              },
+              {
+                "start": {
+                  "en": 53,
+                  "zh": 23
+                },
+                "end": {
+                  "en": 82,
+                  "zh": 30
+                },
+                "speaker": {
+                  "en": "Boetie",
+                  "zh": "哥哥"
+                },
+                "x": 22,
+                "y": 3,
+                "width": 27,
+                "target": [
+                  40,
+                  52
+                ]
+              },
+              {
+                "start": {
+                  "en": 96,
+                  "zh": 35
+                },
+                "end": {
+                  "en": 111,
+                  "zh": 42
+                },
+                "speaker": {
+                  "en": "Mama",
+                  "zh": "企鹅妈妈"
+                },
+                "x": 15,
+                "y": 5,
+                "width": 31,
+                "target": [
+                  26,
+                  72
+                ]
+              },
+              {
+                "start": {
+                  "en": 123,
+                  "zh": 47
+                },
+                "end": {
+                  "en": 142,
+                  "zh": 54
+                },
+                "speaker": {
+                  "en": "Gobbles",
+                  "zh": "小咕咕"
+                },
+                "x": 53,
+                "y": 3,
+                "width": 43,
+                "target": [
+                  84,
+                  75
+                ]
+              },
+              {
+                "start": {
+                  "en": 157,
+                  "zh": 60
+                },
+                "end": {
+                  "en": 172,
+                  "zh": 67
+                },
+                "speaker": {
+                  "en": "Mama",
+                  "zh": "企鹅妈妈"
+                },
+                "x": 15,
+                "y": 5,
+                "width": 31,
+                "target": [
+                  26,
+                  72
+                ]
+              }
+            ],
+            "text_regions": [
+              [
+                3,
+                2,
+                27,
+                34
+              ],
+              [
+                15,
+                5,
+                31,
+                31
+              ],
+              [
+                22,
+                3,
+                27,
+                34
+              ],
+              [
+                53,
+                3,
+                43,
+                38
+              ]
+            ]
+          }
+        },
+        {
+          "page_number": 11,
+          "image": "/assets/books/bd-mrs-penguins-palace/page-011.jpg",
+          "image_alt": "左边的爸爸微笑着对妈妈说话，右边的家人一起搬运东西，最后围在小咕咕身旁。",
+          "text_zh": "“一定会很棒的。”爸爸说。\n“你们干得真好。”妈妈说。\n他们干呀，干呀，一直干呀……\n终于，房子造好了。",
+          "text_original": "“It’s going to be wonderful,” said Papa. “You’re doing a good job,” said Mama. So they worked and worked and worked and worked... ...and at last the house was finished.",
+          "audio_zh": "/assets/books/bd-mrs-penguins-palace/audio/zh/e096b2b9a382296b/page-011.mp3",
+          "audio_original": "/assets/books/bd-mrs-penguins-palace/audio/en/ba6cefd4e410901a/page-011.mp3",
+          "dialogue": {
+            "aspect_ratio": [
+              2,
+              1
+            ],
+            "length": {
+              "en": 168,
+              "zh": 52
+            },
+            "text_sha256": {
+              "en": "99fb1beecda499e0330fc9926cbab2ddc63b887f777703920a27b6f72ba3d32f",
+              "zh": "d2f7eb73e4982badbfdff55766edc1e1abd7e0336f203e6c91785a614ec0d81e"
+            },
+            "parts": [
+              {
+                "start": {
+                  "en": 0,
+                  "zh": 0
+                },
+                "end": {
+                  "en": 29,
+                  "zh": 9
+                },
+                "speaker": {
+                  "en": "Papa Penguin",
+                  "zh": "企鹅爸爸"
+                },
+                "x": 3,
+                "y": 3,
+                "width": 44,
+                "target": [
+                  21,
+                  60
+                ]
+              },
+              {
+                "start": {
+                  "en": 41,
+                  "zh": 14
+                },
+                "end": {
+                  "en": 67,
+                  "zh": 23
+                },
+                "speaker": {
+                  "en": "Mama",
+                  "zh": "企鹅妈妈"
+                },
+                "x": 3,
+                "y": 3,
+                "width": 44,
+                "target": [
+                  30,
+                  68
+                ]
+              }
+            ],
+            "text_regions": [
+              [
+                3,
+                3,
+                44,
+                26
+              ]
+            ]
+          }
+        },
+        {
+          "page_number": 12,
+          "image": "/assets/books/bd-mrs-penguins-palace/page-012.jpg",
+          "image_alt": "左边是一座用旧物搭成的彩色宫殿，屋顶插着小旗，右边的企鹅一家开心地张开翅膀。",
+          "text_zh": "“欢迎来到你的宫殿。”爸爸说。\n企鹅妈妈拍拍翅膀。\n“谢谢你们。”她说，\n“这就是企鹅妈妈的完美宫殿！”",
+          "text_original": "“Welcome to your palace,” said Papa. Mrs Penguin clapped her flippers. “Thank you,” she said. “It’s Mrs Penguin’s Perfect Palace.”",
+          "audio_zh": "/assets/books/bd-mrs-penguins-palace/audio/zh/e096b2b9a382296b/page-012.mp3",
+          "audio_original": "/assets/books/bd-mrs-penguins-palace/audio/en/ba6cefd4e410901a/page-012.mp3",
+          "dialogue": {
+            "aspect_ratio": [
+              2,
+              1
+            ],
+            "length": {
+              "en": 130,
+              "zh": 52
+            },
+            "text_sha256": {
+              "en": "37161a7227bfa01bb8e50745f89dcebcd38993079da28bd1de57065740dc8dc1",
+              "zh": "57cf6e841e32e03c029d86b5dcdbd534fe12a7cd7426ebb67fe60b4a8099d147"
+            },
+            "parts": [
+              {
+                "start": {
+                  "en": 0,
+                  "zh": 0
+                },
+                "end": {
+                  "en": 25,
+                  "zh": 11
+                },
+                "speaker": {
+                  "en": "Papa Penguin",
+                  "zh": "企鹅爸爸"
+                },
+                "x": 53,
+                "y": 2,
+                "width": 44,
+                "target": [
+                  63,
+                  52
+                ]
+              },
+              {
+                "start": {
+                  "en": 71,
+                  "zh": 26
+                },
+                "end": {
+                  "en": 83,
+                  "zh": 33
+                },
+                "speaker": {
+                  "en": "Mrs Penguin",
+                  "zh": "企鹅妈妈"
+                },
+                "x": 54,
+                "y": 27,
+                "width": 42,
+                "target": [
+                  77,
+                  59
+                ]
+              },
+              {
+                "start": {
+                  "en": 94,
+                  "zh": 37
+                },
+                "end": {
+                  "en": 130,
+                  "zh": 52
+                },
+                "speaker": {
+                  "en": "Mrs Penguin",
+                  "zh": "企鹅妈妈"
+                },
+                "x": 54,
+                "y": 27,
+                "width": 42,
+                "target": [
+                  77,
+                  59
+                ]
+              }
+            ],
+            "text_regions": [
+              [
+                53,
+                2,
+                44,
+                23
+              ],
+              [
+                54,
+                27,
+                42,
+                20
+              ]
             ]
           }
         }
@@ -16186,6 +17874,332 @@
               }
             ]
           }
+        }
+      ]
+    },
+    {
+      "id": "bd-why-is-nita-upside-down",
+      "title_zh": "妮塔为什么倒着看世界？",
+      "title_original": "Why Is Nita Upside Down?",
+      "author": "Roxana Bouwer",
+      "illustrator": "Sarah Bouwer",
+      "description_zh": "妮塔说话有些结巴，觉得自己和大家不一样，躲在长头发后面。新朋友纳维陪她看看游乐场里的孩子：原来每个人都有自己的样子。完整保留十二个画面，包括一页无字游乐场，补有双语观察串词。",
+      "reading_value": "陪孩子说出不自在，看见彼此的不同",
+      "age_ranges": [
+        "3-4",
+        "5-6"
+      ],
+      "categories": [
+        "kindergarten",
+        "emotions"
+      ],
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "cover": "/assets/books/bd-why-is-nita-upside-down/cover.jpg",
+      "page_count": 12,
+      "reading_minutes": 6,
+      "featured_order": 0,
+      "published_at": "2026-11-26T10:20:03Z",
+      "publish_status": "published",
+      "content_version": "materials-f7304123741711ebe940843afc1b3aead4aefc6182694e8b4f6ad5697a7cebd4",
+      "is_demo": false,
+      "license": {
+        "type": "CC BY 4.0 · 原画整理与双语翻译版",
+        "source_url": "https://bookdash.org/books/why-is-nita-upside-down/",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "原作《Why Is Nita Upside Down?》由Book Dash发布，作者Roxana Bouwer，插画Sarah Bouwer，设计Emma Hearne。许可为CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。本版由小小绘本馆AI辅助中文翻译，原插画清理了英文排版，双语文字与角色气泡在阅读器呈现，封面保留原文书名。未重绘原画；不表示原作者或Book Dash为本产品背书。保留原作完整12个正文跨页。第5页原作无字，本版补写中英文游乐场观察串词，其余页保留原作全文。",
+        "review_status": "pending",
+        "commercial_use": true,
+        "self_hosting": true,
+        "translation_allowed": true,
+        "audio_derivative_allowed": true
+      },
+      "voices": {
+        "en": {
+          "provider": "edge-tts",
+          "voice_id": "en-US-JennyNeural",
+          "generated_at": "2026-11-26T10:25:55.704Z",
+          "review_status": "pending"
+        },
+        "zh": {
+          "provider": "edge-tts",
+          "voice_id": "zh-CN-XiaoxiaoNeural",
+          "generated_at": "2026-11-26T10:25:01.326Z",
+          "review_status": "pending"
+        }
+      },
+      "pages": [
+        {
+          "page_number": 1,
+          "image": "/assets/books/bd-why-is-nita-upside-down/page-001.jpg",
+          "image_alt": "妮塔用双腿挂在红色攀爬架上，头朝下，长辫子垂向地面。",
+          "text_zh": "妮塔倒挂在攀爬架上，\n长长的头发轻轻扫着地面。\n树木、青草，还有眼前的一切，\n全都倒了个个儿。",
+          "text_original": "Nita’s hanging upside down, her long hair tickling at the ground. The trees, the grass, the everything is all the wrong way round.",
+          "audio_zh": "/assets/books/bd-why-is-nita-upside-down/audio/zh/32feb2e7d4e66ea9/page-001.mp3",
+          "audio_original": "/assets/books/bd-why-is-nita-upside-down/audio/en/a56921b04921c8ff/page-001.mp3"
+        },
+        {
+          "page_number": 2,
+          "image": "/assets/books/bd-why-is-nita-upside-down/page-002.jpg",
+          "image_alt": "瘦瘦的纳维穿着浅黄色上衣站在游乐场里，微笑着向前看。",
+          "text_zh": "她的脚丫伸向天空，\n小纳维正好从旁边走过。\n他说：“我以前就见过你。\n怎么又倒着挂在这儿呀？”",
+          "text_original": "Her feet, they poke into the sky. Little Navi’s walking by. He says ‘I’ve seen you here before. You’re upside down again! What for?’",
+          "audio_zh": "/assets/books/bd-why-is-nita-upside-down/audio/zh/32feb2e7d4e66ea9/page-002.mp3",
+          "audio_original": "/assets/books/bd-why-is-nita-upside-down/audio/en/a56921b04921c8ff/page-002.mp3",
+          "dialogue": {
+            "aspect_ratio": [
+              1.998730964467005,
+              1
+            ],
+            "length": {
+              "en": 132,
+              "zh": 47
+            },
+            "text_sha256": {
+              "en": "8c495f5c462d421a81c7d23208056d0849626da61acffe900e22b477656c20f4",
+              "zh": "463ecafe2de3969d355c3c274c1a73da49a8c58f3c677287b4e6eb7501f1ebeb"
+            },
+            "parts": [
+              {
+                "start": {
+                  "en": 68,
+                  "zh": 25
+                },
+                "end": {
+                  "en": 132,
+                  "zh": 47
+                },
+                "speaker": {
+                  "en": "Navi",
+                  "zh": "纳维"
+                },
+                "x": 5,
+                "y": 10,
+                "width": 42,
+                "target": [
+                  75,
+                  29
+                ]
+              }
+            ],
+            "text_regions": [
+              [
+                5,
+                10,
+                42,
+                78
+              ]
+            ]
+          }
+        },
+        {
+          "page_number": 3,
+          "image": "/assets/books/bd-why-is-nita-upside-down/page-003.jpg",
+          "image_alt": "妮塔倒挂着，从长辫子后看向前方，左边的黄色对话形状像裂开了一样。",
+          "text_zh": "在妮塔眼里，纳维的脚轻轻飘在空中。\n她想躲到自己的头发后面。\n“我……我说话……话有点难。”她对他说，\n“我和别人不一样，和大家合不来。”",
+          "text_original": "His feet swim lightly in the air. She tries to hide behind her hair. ‘It’s h-h-h-hard to t-t-talk’, she says to him. ‘I’m not the same. I don’t fit in.’",
+          "audio_zh": "/assets/books/bd-why-is-nita-upside-down/audio/zh/32feb2e7d4e66ea9/page-003.mp3",
+          "audio_original": "/assets/books/bd-why-is-nita-upside-down/audio/en/a56921b04921c8ff/page-003.mp3",
+          "dialogue": {
+            "aspect_ratio": [
+              1.998730964467005,
+              1
+            ],
+            "length": {
+              "en": 152,
+              "zh": 69
+            },
+            "text_sha256": {
+              "en": "d55fd832cdb1c9c231a81f349dd0b0d5ccdf6964430bb3fb801e1488ee987a91",
+              "zh": "bd8305f92d30fbb0b24528729d0db430db56a7541ed2de78b086d55c8a408536"
+            },
+            "parts": [
+              {
+                "start": {
+                  "en": 69,
+                  "zh": 31
+                },
+                "end": {
+                  "en": 98,
+                  "zh": 46
+                },
+                "speaker": {
+                  "en": "Nita",
+                  "zh": "妮塔"
+                },
+                "x": 5,
+                "y": 6,
+                "width": 50,
+                "target": [
+                  85,
+                  30
+                ]
+              },
+              {
+                "start": {
+                  "en": 117,
+                  "zh": 52
+                },
+                "end": {
+                  "en": 152,
+                  "zh": 69
+                },
+                "speaker": {
+                  "en": "Nita",
+                  "zh": "妮塔"
+                },
+                "x": 5,
+                "y": 52,
+                "width": 54,
+                "target": [
+                  85,
+                  30
+                ]
+              }
+            ],
+            "text_regions": [
+              [
+                5,
+                6,
+                50,
+                32
+              ],
+              [
+                5,
+                52,
+                54,
+                38
+              ]
+            ]
+          }
+        },
+        {
+          "page_number": 4,
+          "image": "/assets/books/bd-why-is-nita-upside-down/page-004.jpg",
+          "image_alt": "一棵树冠宽大的绿树立在游乐场旁，妮塔和纳维小小的身影坐在树枝上。",
+          "text_zh": "纳维牵起她的手，想帮她看明白。\n他们爬上纳维常去的大树，\n从高处，能看见好多东西。\n两个人静静地坐着，\n望着这里、那里正在玩耍的孩子。",
+          "text_original": "Navi takes her by the hand. He wants to help her understand. They climb to Navi’s look-out spot. From up here they can see a lot. They perch and have a quiet stare at children playing here and there.",
+          "audio_zh": "/assets/books/bd-why-is-nita-upside-down/audio/zh/32feb2e7d4e66ea9/page-004.mp3",
+          "audio_original": "/assets/books/bd-why-is-nita-upside-down/audio/en/a56921b04921c8ff/page-004.mp3"
+        },
+        {
+          "page_number": 5,
+          "image": "/assets/books/bd-why-is-nita-upside-down/page-005.jpg",
+          "image_alt": "孩子们在滑梯、秋千、跷跷板和转盘旁玩耍，有的奔跑，有的安静坐着。",
+          "text_zh": "游乐场里，孩子们各自开心地玩着。",
+          "text_original": "The children play happily in the playground.",
+          "audio_zh": "/assets/books/bd-why-is-nita-upside-down/audio/zh/32feb2e7d4e66ea9/page-005.mp3",
+          "audio_original": "/assets/books/bd-why-is-nita-upside-down/audio/en/a56921b04921c8ff/page-005.mp3"
+        },
+        {
+          "page_number": 6,
+          "image": "/assets/books/bd-why-is-nita-upside-down/page-006.jpg",
+          "image_alt": "阿贝戴着帽子，穿绿色上衣，手里拿着树枝；琪琪脸上有雀斑，拿着棒棒糖。",
+          "text_zh": "这些孩子，样子也都不一样。\n阿贝圆圆的，\n琪琪脸上有小雀斑。",
+          "text_original": "Those kids are not the same at all. Abe’s round. Chi's freckled,",
+          "audio_zh": "/assets/books/bd-why-is-nita-upside-down/audio/zh/32feb2e7d4e66ea9/page-006.mp3",
+          "audio_original": "/assets/books/bd-why-is-nita-upside-down/audio/en/a56921b04921c8ff/page-006.mp3"
+        },
+        {
+          "page_number": 7,
+          "image": "/assets/books/bd-why-is-nita-upside-down/page-007.jpg",
+          "image_alt": "高高瘦瘦的拉拉穿蓝色上衣和黑色长裤，站在白色背景前。",
+          "text_zh": "拉拉长得特别高。",
+          "text_original": "Lala’s extra tall.",
+          "audio_zh": "/assets/books/bd-why-is-nita-upside-down/audio/zh/32feb2e7d4e66ea9/page-007.mp3",
+          "audio_original": "/assets/books/bd-why-is-nita-upside-down/audio/en/a56921b04921c8ff/page-007.mp3"
+        },
+        {
+          "page_number": 8,
+          "image": "/assets/books/bd-why-is-nita-upside-down/page-008.jpg",
+          "image_alt": "左边的班班张开双臂跳起来，右边的露露戴着头巾，低头读书。",
+          "text_zh": "班班活泼好动，喜欢自由地跑跑跳跳，\n露露却爱安安静静地读书。",
+          "text_original": "Bambam’s wild and must be free, while Lulu's reading quietly.",
+          "audio_zh": "/assets/books/bd-why-is-nita-upside-down/audio/zh/32feb2e7d4e66ea9/page-008.mp3",
+          "audio_original": "/assets/books/bd-why-is-nita-upside-down/audio/en/a56921b04921c8ff/page-008.mp3"
+        },
+        {
+          "page_number": 9,
+          "image": "/assets/books/bd-why-is-nita-upside-down/page-009.jpg",
+          "image_alt": "弗蕾娅坐在秋千上，蓬松的长发向身后扬起。",
+          "text_zh": "再看看弗蕾娅，那一头蓬蓬的头发！",
+          "text_original": "Look at Freya's crazy hair.",
+          "audio_zh": "/assets/books/bd-why-is-nita-upside-down/audio/zh/32feb2e7d4e66ea9/page-009.mp3",
+          "audio_original": "/assets/books/bd-why-is-nita-upside-down/audio/en/a56921b04921c8ff/page-009.mp3"
+        },
+        {
+          "page_number": 10,
+          "image": "/assets/books/bd-why-is-nita-upside-down/page-010.jpg",
+          "image_alt": "戴眼镜的西德仰着头，双手举起一把弹弓。",
+          "text_zh": "西德呢，不管到哪儿，都戴着眼镜。",
+          "text_original": "And Sid wears glasses everywhere.",
+          "audio_zh": "/assets/books/bd-why-is-nita-upside-down/audio/zh/32feb2e7d4e66ea9/page-010.mp3",
+          "audio_original": "/assets/books/bd-why-is-nita-upside-down/audio/en/a56921b04921c8ff/page-010.mp3"
+        },
+        {
+          "page_number": 11,
+          "image": "/assets/books/bd-why-is-nita-upside-down/page-011.jpg",
+          "image_alt": "妮塔和纳维坐在粗粗的树枝上，纳维转向妮塔，伸手和她说话。",
+          "text_zh": "“还有我，瘦瘦的，皮包着骨头。\n你就是你，你并不孤单。\n你看，每个人都有一点儿特别，\n说到这一点，你和我也一样。\n这个世界，就像一个大大的游戏。\n大家一起玩，可用不着全都一个样。”",
+          "text_original": "And me, I am just skin and bone. And you are you. You’re not alone. Each human’s sort of strange, you see. That makes you just the same, like me. This world is really one big game. To play, we can’t all be the same.",
+          "audio_zh": "/assets/books/bd-why-is-nita-upside-down/audio/zh/32feb2e7d4e66ea9/page-011.mp3",
+          "audio_original": "/assets/books/bd-why-is-nita-upside-down/audio/en/a56921b04921c8ff/page-011.mp3",
+          "dialogue": {
+            "aspect_ratio": [
+              1.998730964467005,
+              1
+            ],
+            "length": {
+              "en": 215,
+              "zh": 90
+            },
+            "text_sha256": {
+              "en": "a5831c63164a19fdbaad23548dfe48144c2f86a065850d13ea3ed913036255d0",
+              "zh": "d64dcbb004e6a13ef366412397aee60fcf5404940f1cd631a2a36266deabc7cd"
+            },
+            "parts": [
+              {
+                "start": {
+                  "en": 0,
+                  "zh": 0
+                },
+                "end": {
+                  "en": 215,
+                  "zh": 90
+                },
+                "speaker": {
+                  "en": "Navi",
+                  "zh": "纳维"
+                },
+                "x": 4,
+                "y": 5,
+                "width": 43,
+                "target": [
+                  82,
+                  47
+                ]
+              }
+            ],
+            "text_regions": [
+              [
+                4,
+                5,
+                43,
+                87
+              ]
+            ]
+          }
+        },
+        {
+          "page_number": 12,
+          "image": "/assets/books/bd-why-is-nita-upside-down/page-012.jpg",
+          "image_alt": "妮塔站得直直的，穿着紫色上衣，笑着看向前方，长辫子垂在肩旁。",
+          "text_zh": "有了新朋友，妮塔觉得世界不再颠倒了。\n原来倒着躲起来，并没有让她更开心。\n现在，她和大家一起玩啦。",
+          "text_original": "Nita feels the right way round, thanks to the new friend she's found. Upside down was never fun. Now she plays with everyone.",
+          "audio_zh": "/assets/books/bd-why-is-nita-upside-down/audio/zh/32feb2e7d4e66ea9/page-012.mp3",
+          "audio_original": "/assets/books/bd-why-is-nita-upside-down/audio/en/a56921b04921c8ff/page-012.mp3"
         }
       ]
     },
